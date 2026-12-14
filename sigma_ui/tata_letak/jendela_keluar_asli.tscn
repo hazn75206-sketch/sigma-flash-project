@@ -1,0 +1,194 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" uid="uid://bot5a6ogjh1nf" path="res://sigma_ui/atlas/SG_UI_Common_assets.png" id="1"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bfod1"]
+content_margin_left = 18.0
+content_margin_top = 10.0
+content_margin_right = 18.0
+content_margin_bottom = 18.0
+texture = ExtResource("1")
+texture_margin_left = 7.0
+texture_margin_top = 7.0
+texture_margin_right = 9.0
+texture_margin_bottom = 9.0
+region_rect = Rect2(260, 467, 18, 18)
+modulate_color = Color(0.06, 0.07, 0.16, 0.96)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ahl34"]
+content_margin_left = 16.0
+content_margin_top = 6.0
+content_margin_right = 8.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 6.0
+texture_margin_right = 6.0
+region_rect = Rect2(285, 425, 18, 56)
+modulate_color = Color(0.16, 0.42, 0.85, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2vbx3"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 14.0
+texture_margin_top = 13.0
+texture_margin_right = 15.0
+texture_margin_bottom = 16.0
+region_rect = Rect2(927, 321, 31, 33)
+modulate_color = Color(0.9, 0.25, 0.3, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dswcb"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 14.0
+texture_margin_top = 13.0
+texture_margin_right = 15.0
+texture_margin_bottom = 16.0
+region_rect = Rect2(927, 321, 31, 33)
+modulate_color = Color(0.7, 0.2, 0.25, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fisju"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 14.0
+texture_margin_top = 13.0
+texture_margin_right = 15.0
+texture_margin_bottom = 16.0
+region_rect = Rect2(927, 321, 31, 33)
+modulate_color = Color(1, 0.35, 0.4, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c1ch4"]
+atlas = ExtResource("1")
+region = Rect2(196, 369, 20, 20)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_51hyq"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 75.0
+texture_margin_right = 95.0
+region_rect = Rect2(810, 227, 172, 52)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ny4tr"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 57.0
+texture_margin_right = 67.0
+region_rect = Rect2(817, 60, 176, 54)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_huqig"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 75.0
+texture_margin_right = 95.0
+region_rect = Rect2(810, 227, 172, 52)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mmmif"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 75.0
+texture_margin_right = 95.0
+region_rect = Rect2(815, 117, 172, 52)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[node name="_Control_874" type="Control" unique_id=1151646678]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1262268917]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0.03, 0.6)
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=669123837]
+custom_minimum_size = Vector2(440, 230)
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -220.0
+offset_top = -115.0
+offset_right = 220.0
+offset_bottom = 115.0
+scale = Vector2(0.85, 0.85)
+pivot_offset = Vector2(220, 115)
+theme_override_styles/panel = SubResource("StyleBoxTexture_bfod1")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=1210040605]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="PanelContainer" type="PanelContainer" parent="PanelContainer/VBoxContainer" unique_id=120616244]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_ahl34")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/VBoxContainer/PanelContainer" unique_id=1587073668]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/PanelContainer/HBoxContainer" unique_id=1959146183]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 24
+text = "KELUAR"
+vertical_alignment = 1
+
+[node name="Tutup" type="Button" parent="PanelContainer/VBoxContainer/PanelContainer/HBoxContainer" unique_id=1307439392]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_2vbx3")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_dswcb")
+theme_override_styles/hover = SubResource("StyleBoxTexture_fisju")
+icon = SubResource("AtlasTexture_c1ch4")
+icon_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer" unique_id=2099550561]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer" unique_id=1125929941]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 20
+text = "Keluar dari game?"
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer" unique_id=1088642802]
+custom_minimum_size = Vector2(172, 52)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxTexture_51hyq")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ny4tr")
+theme_override_styles/hover = SubResource("StyleBoxTexture_huqig")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_mmmif")
+text = "KELUAR"

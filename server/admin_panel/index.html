@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sigma Admin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Sigma Admin</h1>
+  <div id="userbar" hidden>
+    <span id="who"></span>
+    <button id="btnPass" class="ghost">Ganti password</button>
+    <button id="logout" class="ghost">Keluar</button>
+  </div>
+</header>
+
+<main>
+  <section id="login" class="card login">
+    <h2>Login Admin</h2>
+    <label>Email
+      <input id="email" type="email" autocomplete="username" placeholder="admin@email.com">
+    </label>
+    <label>Password
+      <input id="password" type="password" autocomplete="current-password">
+    </label>
+    <button id="btnLogin">Masuk</button>
+    <p id="loginMsg" class="msg"></p>
+  </section>
+
+  <section id="app" hidden>
+    <div class="layout">
+      <aside class="card list">
+        <div class="row">
+          <input id="search" placeholder="Cari nama / ID">
+          <button id="btnReload" class="ghost">Muat</button>
+        </div>
+        <button id="btnMigrasiId" class="ok" style="width:100%;margin-bottom:10px">Terapkan ID Berurutan</button>
+        <button id="btnResetV" class="ghost" style="width:100%;margin-bottom:10px">Reset Semua V</button>
+        <button id="btnHapusSemua" class="danger" style="width:100%;margin-bottom:10px">Hapus Semua Akun</button>
+        <div id="players" class="players"></div>
+      </aside>
+      <section class="card detail" id="detail">
+        <p class="muted">Pilih pemain dari daftar.</p>
+      </section>
+    </div>
+    <section class="card" id="globalCard">
+      <h2>Pengaturan Global</h2>
+      <p class="muted">Berlaku untuk semua pemain. Bisa diubah tanpa rebuild game.</p>
+      <div class="grid2">
+        <label>Tanggal rilis <input id="g_rilis" placeholder="2026-12-05 07:00"></label>
+        <label>Update mulai <input id="g_up_mulai" placeholder="2026-12-05 06:00"></label>
+        <label>Update ukuran (MB) <input id="g_up_mb" type="number" min="0" value="100"></label>
+        <label style="display:flex;align-items:center;gap:8px;margin-top:20px">
+          <input id="g_up_aktif" type="checkbox" style="width:auto"> Wajib update aktif
+        </label>
+        <label style="display:flex;align-items:center;gap:8px;margin-top:20px">
+          <input id="g_pb_aktif" type="checkbox" style="width:auto"> Perbaikan server aktif
+        </label>
+        <label>Pesan perbaikan <input id="g_pb_ket" placeholder="Server sedang dalam perbaikan"></label>
+        <label>Perbaikan selesai <input id="g_pb_selesai" placeholder="2026-12-31 23:59"></label>
+      </div>
+      <div class="section">
+        <h3>Default unlock pemain baru</h3>
+        <div id="g_unlocks" class="unlocks"></div>
+      </div>
+      <div class="inline" style="margin-top:10px">
+        <button id="btnGlobalSave" class="ok small">Simpan Pengaturan</button>
+        <button id="btnSemuaBuka" class="ok small">Buka semua (semua pemain)</button>
+        <button id="btnSemuaKunci" class="ghost small">Kunci semua (semua pemain)</button>
+      </div>
+    </section>
+  </section>
+</main>
+
+<div id="toast" class="toast" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1308 @@
+{
+ "held": {
+  "held/other/DJMan_LightStick.glb": {
+   "prefab": "Prefab_Male_3P_DJMan_LightStick",
+   "nodes": [
+    "DJMan_LightStick"
+   ]
+  },
+  "held/throwable/Flash.glb": {
+   "prefab": "Prefab_Male_3P_EW_Flash",
+   "nodes": [
+    "Flash",
+    "Model"
+   ]
+  },
+  "held/throwable/Grenade.glb": {
+   "prefab": "Prefab_Male_3P_EW_GlooShield",
+   "nodes": [
+    "Grenade",
+    "Model"
+   ]
+  },
+  "held/throwable/Landmine.glb": {
+   "prefab": "Prefab_Male_3P_EW_Landmine",
+   "nodes": [
+    "Landmine",
+    "Model"
+   ]
+  },
+  "held/throwable/WaterBall_Grenade.glb": {
+   "prefab": "Prefab_Male_3P_EW_WaterBall",
+   "nodes": [
+    "WaterBall_Grenade",
+    "Model"
+   ]
+  },
+  "held/melee/Baseballbat.glb": {
+   "prefab": "Prefab_Male_3P_MW_Baseballbat",
+   "nodes": [
+    "Baseballbat",
+    "Model"
+   ]
+  },
+  "held/melee/Katana.glb": {
+   "prefab": "Prefab_Male_3P_MW_Katana",
+   "nodes": [
+    "Katana",
+    "Model",
+    "MuzzleFlashSocket",
+    "Model (1)",
+    "Colliders",
+    "c1",
+    "c2",
+    "sparkpos",
+    "sparkpos (1)",
+    "sparkpos (2)",
+    "sparkpos (3)"
+   ]
+  },
+  "held/melee/Pan.glb": {
+   "prefab": "Prefab_Male_3P_MW_Pan",
+   "nodes": [
+    "Pan",
+    "Model"
+   ]
+  },
+  "held/melee/Sickle.glb": {
+   "prefab": "Prefab_Male_3P_MW_Sickle",
+   "nodes": [
+    "Sickle",
+    "Model"
+   ]
+  },
+  "held/primary/AN94.glb": {
+   "prefab": "Prefab_Male_3P_PW_AN94",
+   "nodes": [
+    "AN94",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/AR15.glb": {
+   "prefab": "Prefab_Male_3P_PW_AR15",
+   "nodes": [
+    "AR15",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/BM94.glb": {
+   "prefab": "Prefab_Male_3P_PW_BM94",
+   "nodes": [
+    "BM94",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/CG15.glb": {
+   "prefab": "Prefab_Male_3P_PW_CG15",
+   "nodes": [
+    "CG15",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/ChargeShot.glb": {
+   "prefab": "Prefab_Male_3P_PW_ChargeShot",
+   "nodes": [
+    "ChargeShot",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/Crossbow.glb": {
+   "prefab": "Prefab_Male_3P_PW_Crossbow",
+   "nodes": [
+    "Crossbow",
+    "Model"
+   ]
+  },
+  "held/other/Doggun.glb": {
+   "prefab": "Prefab_Male_3P_PW_Doggun",
+   "nodes": [
+    "Doggun",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/FAL.glb": {
+   "prefab": "Prefab_Male_3P_PW_FAL",
+   "nodes": [
+    "FAL",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/FAMAS.glb": {
+   "prefab": "Prefab_Male_3P_PW_FAMAS",
+   "nodes": [
+    "FAMAS",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/G36.glb": {
+   "prefab": "Prefab_Male_3P_PW_G36",
+   "nodes": [
+    "G36",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/Gatling.glb": {
+   "prefab": "Prefab_Male_3P_PW_Gatling",
+   "nodes": [
+    "Gatling",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/other/GrapplingHookGun.glb": {
+   "prefab": "Prefab_Male_3P_PW_GrapplingHookGun",
+   "nodes": [
+    "GrapplingHookGun",
+    "Model",
+    "MuzzleFlashSocket",
+    "HookAmmo"
+   ]
+  },
+  "held/primary/HealingFire.glb": {
+   "prefab": "Prefab_Male_3P_PW_HealingFire",
+   "nodes": [
+    "HealingFire",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/HealingRifle.glb": {
+   "prefab": "Prefab_Male_3P_PW_HealingRifle",
+   "nodes": [
+    "HealingRifle",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/HealingShot.glb": {
+   "prefab": "Prefab_Male_3P_PW_HealingShot",
+   "nodes": [
+    "HealingShot",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/HealingSniper.glb": {
+   "prefab": "Prefab_Male_3P_PW_HealingSniper",
+   "nodes": [
+    "HealingSniper",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/HealingSub.glb": {
+   "prefab": "Prefab_Male_3P_PW_HealingSub",
+   "nodes": [
+    "HealingSub",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/Kar98k.glb": {
+   "prefab": "Prefab_Male_3P_PW_Kar98K",
+   "nodes": [
+    "Kar98k",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/Kord.glb": {
+   "prefab": "Prefab_Male_3P_PW_Kord",
+   "nodes": [
+    "Kord",
+    "Model",
+    "3P_PW_Kord_Bipod",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/M1887.glb": {
+   "prefab": "Prefab_Male_3P_PW_M1887",
+   "nodes": [
+    "M1887",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/M21A5.glb": {
+   "prefab": "Prefab_Male_3P_PW_M21A5",
+   "nodes": [
+    "M21A5",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/M24.glb": {
+   "prefab": "Prefab_Male_3P_PW_M24",
+   "nodes": [
+    "M24",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/M60.glb": {
+   "prefab": "Prefab_Male_3P_PW_M60",
+   "nodes": [
+    "M60",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/MAG7.glb": {
+   "prefab": "Prefab_Male_3P_PW_MAG7",
+   "nodes": [
+    "MAG7",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/MGL140.glb": {
+   "prefab": "Prefab_Male_3P_PW_MGL140",
+   "nodes": [
+    "MGL140",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/other/MP5_Max.glb": {
+   "prefab": "Prefab_Male_3P_PW_MP5_Max",
+   "nodes": [
+    "MP5_Max",
+    "model",
+    "1P_PW_4000_MP5_Rig",
+    "1P_PW_4000_MP5",
+    "MuzzleFlashSocket",
+    "Bone01_MP5",
+    "Bone02_MP5",
+    "Bone03_MP5",
+    "Point001"
+   ]
+  },
+  "held/primary/Mac10.glb": {
+   "prefab": "Prefab_Male_3P_PW_Mac10",
+   "nodes": [
+    "Mac10",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/Machinegun.glb": {
+   "prefab": "Prefab_Male_3P_PW_Machinegun",
+   "nodes": [
+    "Machinegun",
+    "Model",
+    "WP_Bipod",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/P90.glb": {
+   "prefab": "Prefab_Male_3P_PW_P90",
+   "nodes": [
+    "P90",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/PP19.glb": {
+   "prefab": "Prefab_Male_3P_PW_PP19",
+   "nodes": [
+    "PP19",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/SPAS12.glb": {
+   "prefab": "Prefab_Male_3P_PW_SPAS12",
+   "nodes": [
+    "SPAS12",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/ShieldGun.glb": {
+   "prefab": "Prefab_Male_3P_PW_ShieldGun",
+   "nodes": [
+    "ShieldGun",
+    "Model",
+    "MuzzleFlashSocket",
+    "Shield"
+   ]
+  },
+  "held/other/ShieldGun_Shield.glb": {
+   "prefab": "Prefab_Male_3P_PW_ShieldGun_Shield",
+   "nodes": [
+    "ShieldGun_Shield",
+    "Model",
+    "Shield",
+    "VFX_Shield",
+    "Shield",
+    "light (1)",
+    "Particle System (1)",
+    "light",
+    "Particle System (1)",
+    "line",
+    "line (1)",
+    "show",
+    "dun",
+    "dun (1)",
+    "Collider",
+    "Collider (1)",
+    "Collider",
+    "Collider (3)",
+    "Collider (4)"
+   ]
+  },
+  "held/primary/Superheat_Gun.glb": {
+   "prefab": "Prefab_Male_3P_PW_Superheat_Gun",
+   "nodes": [
+    "Superheat_Gun",
+    "Model",
+    "MuzzleFlashSocket",
+    "FF_VFX_Hot",
+    "zml_plane_01",
+    "BO_Graphics92_Add",
+    "BO_Graphics92_Add (1)",
+    "BO_Graphics92_Add (3)",
+    "BO_Graphics92_Add (1)",
+    "BO_Graphics92_Add (3)",
+    "BO_Graphics92_Add (1)",
+    "BO_Graphics92_Add (2)",
+    "BO_Graphics92_Add (3)",
+    "BO_Graphics92_Add (4)",
+    "BO_Graphics92_Add (3)",
+    "BO_Graphics92_Add (3)",
+    "BO_Graphics92_Add (4)"
+   ]
+  },
+  "held/primary/Thompson.glb": {
+   "prefab": "Prefab_Male_3P_PW_Thompson",
+   "nodes": [
+    "Thompson",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/Track_GrenadeLauncher.glb": {
+   "prefab": "Prefab_Male_3P_PW_Track_GrenadeLauncher",
+   "nodes": [
+    "Track_GrenadeLauncher",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/XM8.glb": {
+   "prefab": "Prefab_Male_3P_PW_XM8",
+   "nodes": [
+    "XM8",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/secondary/FireGun.glb": {
+   "prefab": "Prefab_Male_3P_SW_FireGun",
+   "nodes": [
+    "FireGun",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/secondary/Hand_Cannon.glb": {
+   "prefab": "Prefab_Male_3P_SW_Hand_Cannon",
+   "nodes": [
+    "Hand_Cannon",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/secondary/Ice_Gun.glb": {
+   "prefab": "Prefab_Male_3P_SW_Ice_Gun",
+   "nodes": [
+    "Ice_Gun",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/secondary/M1873.glb": {
+   "prefab": "Prefab_Male_3P_SW_M1873",
+   "nodes": [
+    "M1873",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/secondary/M1917.glb": {
+   "prefab": "Prefab_Male_3P_SW_M1917",
+   "nodes": [
+    "M1917",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/secondary/M79.glb": {
+   "prefab": "Prefab_Male_3P_SW_M79",
+   "nodes": [
+    "M79",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/secondary/TecGun.glb": {
+   "prefab": "Prefab_Male_3P_SW_TecGun",
+   "nodes": [
+    "TecGun",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/secondary/TreatmentGun.glb": {
+   "prefab": "Prefab_Male_3P_SW_TreatmentGun",
+   "nodes": [
+    "TreatmentGun",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/secondary/UZI.glb": {
+   "prefab": "Prefab_Male_3P_SW_UZI",
+   "nodes": [
+    "UZI",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/AK47.glb": {
+   "prefab": "Prefab_DTS_AK47_GUN",
+   "nodes": [
+    "AK47",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/AWM.glb": {
+   "prefab": "Prefab_DTS_AWM_Sniper",
+   "nodes": [
+    "AWM",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/secondary/G18.glb": {
+   "prefab": "Prefab_DTS_G18",
+   "nodes": [
+    "G18",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/Groza.glb": {
+   "prefab": "Prefab_DTS_Groza",
+   "nodes": [
+    "Groza",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/throwable/Ice_Grenade.glb": {
+   "prefab": "Prefab_DTS_Ice_Grenade",
+   "nodes": [
+    "Ice_Grenade",
+    "Model"
+   ]
+  },
+  "held/other/KNIFE_3P.glb": {
+   "prefab": "Prefab_DTS_KNIFE_3P",
+   "nodes": [
+    "KNIFE_3P",
+    "Model"
+   ]
+  },
+  "held/primary/M1014.glb": {
+   "prefab": "Prefab_DTS_M1014_GUN",
+   "nodes": [
+    "M1014",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/M14.glb": {
+   "prefab": "Prefab_DTS_M14",
+   "nodes": [
+    "M14",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/M4A1.glb": {
+   "prefab": "Prefab_DTS_M4A1_GUN",
+   "nodes": [
+    "M4A1",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/melee/Machete.glb": {
+   "prefab": "Prefab_DTS_MACHETE",
+   "nodes": [
+    "Machete",
+    "Model"
+   ]
+  },
+  "held/primary/MP40.glb": {
+   "prefab": "Prefab_DTS_MP40",
+   "nodes": [
+    "MP40",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/MP5.glb": {
+   "prefab": "Prefab_DTS_MP5",
+   "nodes": [
+    "MP5",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/SCAR.glb": {
+   "prefab": "Prefab_DTS_SCAR",
+   "nodes": [
+    "SCAR",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/SKS.glb": {
+   "prefab": "Prefab_DTS_SKS_GUN",
+   "nodes": [
+    "SKS",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/throwable/SmokeGrenade.glb": {
+   "prefab": "Prefab_DTS_SmokeGrenade",
+   "nodes": [
+    "SmokeGrenade",
+    "Model"
+   ]
+  },
+  "held/primary/UMP45.glb": {
+   "prefab": "Prefab_DTS_UMP45_SMG",
+   "nodes": [
+    "UMP45",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/secondary/USP45.glb": {
+   "prefab": "Prefab_DTS_USP45_HANDGUN",
+   "nodes": [
+    "USP45",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/VSS.glb": {
+   "prefab": "Prefab_DTS_VSS",
+   "nodes": [
+    "VSS",
+    "Model",
+    "MuzzleFlashSocket"
+   ]
+  },
+  "held/primary/FN2000.glb": {
+   "prefab": "BackWP_FN2000 (offset dinolkan)",
+   "nodes": [
+    "BackWP_FN2000",
+    "Model"
+   ]
+  },
+  "held/primary/MINI.glb": {
+   "prefab": "BackWP_MINI (offset dinolkan)",
+   "nodes": [
+    "BackWP_MINI",
+    "Model"
+   ]
+  },
+  "held/primary/SVD.glb": {
+   "prefab": "BackWP_SVD (offset dinolkan)",
+   "nodes": [
+    "BackWP_SVD",
+    "Model"
+   ]
+  },
+  "held/primary/Vector.glb": {
+   "prefab": "BackWP_VECTOR (offset dinolkan)",
+   "nodes": [
+    "BackWP_VECTOR",
+    "Model"
+   ]
+  },
+  "held/secondary/Eagle.glb": {
+   "prefab": "BackWP_EAGLE (offset dinolkan)",
+   "nodes": [
+    "BackWP_EAGLE",
+    "Model"
+   ]
+  },
+  "held/secondary/M500.glb": {
+   "prefab": "BackWP_M500 (offset dinolkan)",
+   "nodes": [
+    "BackWP_M500",
+    "Model"
+   ]
+  },
+  "held/melee/Katana_Sheathed.glb": {
+   "prefab": "BackWP_Katana (offset dinolkan)",
+   "nodes": [
+    "BackWP_Katana",
+    "Model",
+    "Colliders",
+    "c1",
+    "c2",
+    "sparkpos",
+    "sparkpos (1)",
+    "sparkpos (2)",
+    "sparkpos (3)",
+    "c3"
+   ]
+  },
+  "held/throwable/ThrowingKnife.glb": {
+   "prefab": "BackWP_ThrowingKnife (offset dinolkan)",
+   "nodes": [
+    "BackWP_ThrowingKnife",
+    "Model_01",
+    "model",
+    "Model_02",
+    "Model_03"
+   ]
+  }
+ },
+ "back": {
+  "back/AK47_Back.glb": {
+   "prefab": "BackWP_AK47_GUN"
+  },
+  "back/AN94_Back.glb": {
+   "prefab": "BackWP_AN94"
+  },
+  "back/AR15_Back.glb": {
+   "prefab": "BackWP_AR15"
+  },
+  "back/AUG_Back.glb": {
+   "prefab": "BackWP_AUG"
+  },
+  "back/AWM_Back.glb": {
+   "prefab": "BackWP_AWM_Sniper"
+  },
+  "back/BM94_Back.glb": {
+   "prefab": "BackWP_BM94"
+  },
+  "back/Baseballbat_Back.glb": {
+   "prefab": "BackWP_Baseballbat"
+  },
+  "back/CG15_Back.glb": {
+   "prefab": "BackWP_CG15"
+  },
+  "back/ChargeShot_Back.glb": {
+   "prefab": "BackWP_ChargeShot"
+  },
+  "back/Crossbow_Back.glb": {
+   "prefab": "BackWP_Crossbow"
+  },
+  "back/Doggun_Back.glb": {
+   "prefab": "BackWP_Doggun"
+  },
+  "back/EAGLE_Back.glb": {
+   "prefab": "BackWP_EAGLE"
+  },
+  "back/FAL_Back.glb": {
+   "prefab": "BackWP_FAL"
+  },
+  "back/FAMAS_Back.glb": {
+   "prefab": "BackWP_FAMAS"
+  },
+  "back/FN2000_Back.glb": {
+   "prefab": "BackWP_FN2000"
+  },
+  "back/G18_Back.glb": {
+   "prefab": "BackWP_G18"
+  },
+  "back/G36_Back.glb": {
+   "prefab": "BackWP_G36"
+  },
+  "back/Groza_Back.glb": {
+   "prefab": "BackWP_Groza"
+  },
+  "back/HealingFire_Back.glb": {
+   "prefab": "BackWP_HealingFire"
+  },
+  "back/HealingRifle_Back.glb": {
+   "prefab": "BackWP_HealingRifle"
+  },
+  "back/HealingShot_Back.glb": {
+   "prefab": "BackWP_HealingShot"
+  },
+  "back/HealingSniper_Back.glb": {
+   "prefab": "BackWP_HealingSniper"
+  },
+  "back/HealingSub_Back.glb": {
+   "prefab": "BackWP_HealingSub"
+  },
+  "back/Kar98k_Back.glb": {
+   "prefab": "BackWP_Kar98k"
+  },
+  "back/Katana_Back.glb": {
+   "prefab": "BackWP_Katana"
+  },
+  "back/Kord_Back.glb": {
+   "prefab": "BackWP_Kord"
+  },
+  "back/M1014_Back.glb": {
+   "prefab": "BackWP_M1014"
+  },
+  "back/M14_Back.glb": {
+   "prefab": "BackWP_M14"
+  },
+  "back/M1873_Back.glb": {
+   "prefab": "BackWP_M1873"
+  },
+  "back/M1887_Back.glb": {
+   "prefab": "BackWP_M1887"
+  },
+  "back/M1917_Back.glb": {
+   "prefab": "BackWP_M1917"
+  },
+  "back/M21A5_Back.glb": {
+   "prefab": "BackWP_M21A5"
+  },
+  "back/M24_Back.glb": {
+   "prefab": "BackWP_M24"
+  },
+  "back/M4A1_Back.glb": {
+   "prefab": "BackWP_M4A1_GUN"
+  },
+  "back/M500_Back.glb": {
+   "prefab": "BackWP_M500"
+  },
+  "back/M60_Back.glb": {
+   "prefab": "BackWP_M60"
+  },
+  "back/M79_Back.glb": {
+   "prefab": "BackWP_M79"
+  },
+  "back/MAG7_Back.glb": {
+   "prefab": "BackWP_MAG7"
+  },
+  "back/MGL140_Back.glb": {
+   "prefab": "BackWP_MGL140"
+  },
+  "back/MINI_Back.glb": {
+   "prefab": "BackWP_MINI"
+  },
+  "back/MP40_Back.glb": {
+   "prefab": "BackWP_MP40"
+  },
+  "back/MP5_Back.glb": {
+   "prefab": "BackWP_MP5"
+  },
+  "back/Mac10_Back.glb": {
+   "prefab": "BackWP_Mac10"
+  },
+  "back/Machete_Back.glb": {
+   "prefab": "BackWP_Machete"
+  },
+  "back/Machinegun_Back.glb": {
+   "prefab": "BackWP_Machinegun"
+  },
+  "back/P90_Back.glb": {
+   "prefab": "BackWP_P90"
+  },
+  "back/PP19_Back.glb": {
+   "prefab": "BackWP_PP19"
+  },
+  "back/Pan_Back.glb": {
+   "prefab": "BackWP_Pan"
+  },
+  "back/SCAR_Back.glb": {
+   "prefab": "BackWP_SCAR"
+  },
+  "back/SKS_Back.glb": {
+   "prefab": "BackWP_SKS_GUN"
+  },
+  "back/SPAS12_Back.glb": {
+   "prefab": "BackWP_SPAS12"
+  },
+  "back/SVD_Back.glb": {
+   "prefab": "BackWP_SVD"
+  },
+  "back/ShieldGun_Back.glb": {
+   "prefab": "BackWP_ShieldGun"
+  },
+  "back/Sickle_Back.glb": {
+   "prefab": "BackWP_Sickle"
+  },
+  "back/Superheat_Gun_Back.glb": {
+   "prefab": "BackWP_Superheat_Gun"
+  },
+  "back/Thompson_Back.glb": {
+   "prefab": "BackWP_Thompson"
+  },
+  "back/ThrowingKnife_Back.glb": {
+   "prefab": "BackWP_ThrowingKnife"
+  },
+  "back/Track_GrenadeLauncher_Back.glb": {
+   "prefab": "BackWP_Track_GrenadeLauncher"
+  },
+  "back/UMP45_Back.glb": {
+   "prefab": "BackWP_UMP45_SMG"
+  },
+  "back/USP45_Back.glb": {
+   "prefab": "BackWP_USP45"
+  },
+  "back/UZI_Back.glb": {
+   "prefab": "BackWP_UZI"
+  },
+  "back/VECTOR_Back.glb": {
+   "prefab": "BackWP_VECTOR"
+  },
+  "back/VSS_Back.glb": {
+   "prefab": "BackWP_VSS"
+  },
+  "back/WSP_Back.glb": {
+   "prefab": "BackWP_WSP"
+  },
+  "back/XM8_Back.glb": {
+   "prefab": "BackWP_XM8"
+  }
+ },
+ "pickup": {
+  "pickup/AK47.glb": {
+   "prefab": "PickUp_AK47"
+  },
+  "pickup/AN94.glb": {
+   "prefab": "PickUp_AN94"
+  },
+  "pickup/AR15.glb": {
+   "prefab": "PickUp_AR15"
+  },
+  "pickup/AUG.glb": {
+   "prefab": "PickUp_AUG"
+  },
+  "pickup/AWM.glb": {
+   "prefab": "PickUp_AWM"
+  },
+  "pickup/AWM_GoldGun.glb": {
+   "prefab": "PickUp_AWM_GoldGun"
+  },
+  "pickup/AirdropBar.glb": {
+   "prefab": "PickUp_AirdropBar"
+  },
+  "pickup/Ammo_AR.glb": {
+   "prefab": "PickUp_Ammo_AR"
+  },
+  "pickup/Ammo_BOW.glb": {
+   "prefab": "PickUp_Ammo_BOW"
+  },
+  "pickup/Ammo_HG.glb": {
+   "prefab": "PickUp_Ammo_HG"
+  },
+  "pickup/Ammo_M79.glb": {
+   "prefab": "PickUp_Ammo_M79"
+  },
+  "pickup/Ammo_SG.glb": {
+   "prefab": "PickUp_Ammo_SG"
+  },
+  "pickup/Ammo_SMG.glb": {
+   "prefab": "PickUp_Ammo_SMG"
+  },
+  "pickup/Ammo_SNG.glb": {
+   "prefab": "PickUp_Ammo_SNG"
+  },
+  "pickup/ArmorRepair.glb": {
+   "prefab": "PickUp_ArmorRepair"
+  },
+  "pickup/Armor_0.glb": {
+   "prefab": "PickUp_Armor_0"
+  },
+  "pickup/Armor_1.glb": {
+   "prefab": "PickUp_Armor_1"
+  },
+  "pickup/Armor_2.glb": {
+   "prefab": "PickUp_Armor_2"
+  },
+  "pickup/Armor_3.glb": {
+   "prefab": "PickUp_Armor_3"
+  },
+  "pickup/Armor_5.glb": {
+   "prefab": "PickUp_Armor_5"
+  },
+  "pickup/BM94.glb": {
+   "prefab": "PickUp_BM94"
+  },
+  "pickup/Bag_1.glb": {
+   "prefab": "PickUp_Bag_1"
+  },
+  "pickup/Bag_2.glb": {
+   "prefab": "PickUp_Bag_2"
+  },
+  "pickup/Bag_3.glb": {
+   "prefab": "PickUp_Bag_3"
+  },
+  "pickup/Baseballbat_01.glb": {
+   "prefab": "PickUp_Baseballbat_01"
+  },
+  "pickup/Bipod.glb": {
+   "prefab": "PickUp_Bipod"
+  },
+  "pickup/Bonfire.glb": {
+   "prefab": "PickUp_Bonfire"
+  },
+  "pickup/Brick_Grenade.glb": {
+   "prefab": "PickUp_Brick_Grenade"
+  },
+  "pickup/CG15.glb": {
+   "prefab": "PickUp_CG15"
+  },
+  "pickup/Cardiac.glb": {
+   "prefab": "PickUp_Cardiac"
+  },
+  "pickup/ChargeShot.glb": {
+   "prefab": "PickUp_ChargeShot"
+  },
+  "pickup/Crossbow.glb": {
+   "prefab": "PickUp_Crossbow"
+  },
+  "pickup/DUMMY.glb": {
+   "prefab": "PickUp_DUMMY"
+  },
+  "pickup/Deadloot.glb": {
+   "prefab": "PickUp_Deadloot"
+  },
+  "pickup/Doggun.glb": {
+   "prefab": "PickUp_Doggun"
+  },
+  "pickup/DoubleMagezine.glb": {
+   "prefab": "PickUp_DoubleMagezine"
+  },
+  "pickup/EAGLE.glb": {
+   "prefab": "PickUp_EAGLE"
+  },
+  "pickup/FAK_1.glb": {
+   "prefab": "PickUp_FAK_1"
+  },
+  "pickup/FAL.glb": {
+   "prefab": "PickUp_FAL"
+  },
+  "pickup/FAMAS.glb": {
+   "prefab": "PickUp_FAMAS"
+  },
+  "pickup/FAMAS_GoldGun.glb": {
+   "prefab": "PickUp_FAMAS_GoldGun"
+  },
+  "pickup/FN2000.glb": {
+   "prefab": "PickUp_FN2000"
+  },
+  "pickup/FireGun.glb": {
+   "prefab": "PickUp_FireGun"
+  },
+  "pickup/Flash.glb": {
+   "prefab": "PickUp_Flash"
+  },
+  "pickup/Foregrip_1.glb": {
+   "prefab": "PickUp_Foregrip_1"
+  },
+  "pickup/Foregrip_2.glb": {
+   "prefab": "PickUp_Foregrip_2"
+  },
+  "pickup/Foregrip_3.glb": {
+   "prefab": "PickUp_Foregrip_3"
+  },
+  "pickup/G18.glb": {
+   "prefab": "PickUp_G18"
+  },
+  "pickup/G36.glb": {
+   "prefab": "PickUp_G36"
+  },
+  "pickup/GROZA.glb": {
+   "prefab": "PickUp_GROZA"
+  },
+  "pickup/GROZA_GoldGun.glb": {
+   "prefab": "PickUp_GROZA_GoldGun"
+  },
+  "pickup/Gatling.glb": {
+   "prefab": "PickUp_Gatling"
+  },
+  "pickup/GlooShield.glb": {
+   "prefab": "PickUp_GlooShield"
+  },
+  "pickup/Gold_AWM.glb": {
+   "prefab": "PickUp_Gold_AWM"
+  },
+  "pickup/Gold_Superheat.glb": {
+   "prefab": "PickUp_Gold_Superheat"
+  },
+  "pickup/GrapplingHook.glb": {
+   "prefab": "PickUp_GrapplingHook"
+  },
+  "pickup/GrapplingHookGun.glb": {
+   "prefab": "PickUp_GrapplingHookGun"
+  },
+  "pickup/Grenade.glb": {
+   "prefab": "PickUp_Grenade"
+  },
+  "pickup/GuildWar_Box.glb": {
+   "prefab": "PickUp_GuildWar_Box"
+  },
+  "pickup/Hand_Cannon.glb": {
+   "prefab": "PickUp_Hand_Cannon"
+  },
+  "pickup/HealingFire.glb": {
+   "prefab": "PickUp_HealingFire"
+  },
+  "pickup/HealingRifle.glb": {
+   "prefab": "PickUp_HealingRifle"
+  },
+  "pickup/HealingShot.glb": {
+   "prefab": "PickUp_HealingShot"
+  },
+  "pickup/HealingSniper.glb": {
+   "prefab": "PickUp_HealingSniper"
+  },
+  "pickup/HealingSub.glb": {
+   "prefab": "PickUp_HealingSub"
+  },
+  "pickup/HeatScope.glb": {
+   "prefab": "PickUp_HeatScope"
+  },
+  "pickup/Ice_Grenade.glb": {
+   "prefab": "PickUp_Ice_Grenade"
+  },
+  "pickup/Ice_Gun.glb": {
+   "prefab": "PickUp_Ice_Gun"
+  },
+  "pickup/Inhaler.glb": {
+   "prefab": "PickUp_Inhaler"
+  },
+  "pickup/Kar98K.glb": {
+   "prefab": "PickUp_Kar98K"
+  },
+  "pickup/Kar98K_GoldGun.glb": {
+   "prefab": "PickUp_Kar98K_GoldGun"
+  },
+  "pickup/Katana.glb": {
+   "prefab": "PickUp_Katana"
+  },
+  "pickup/Kord.glb": {
+   "prefab": "PickUp_Kord"
+  },
+  "pickup/Landmine.glb": {
+   "prefab": "PickUp_Landmine"
+  },
+  "pickup/M1014.glb": {
+   "prefab": "PickUp_M1014"
+  },
+  "pickup/M14.glb": {
+   "prefab": "PickUp_M14"
+  },
+  "pickup/M14_GoldGun.glb": {
+   "prefab": "PickUp_M14_GoldGun"
+  },
+  "pickup/M1873.glb": {
+   "prefab": "PickUp_M1873"
+  },
+  "pickup/M1887.glb": {
+   "prefab": "PickUp_M1887"
+  },
+  "pickup/M1917.glb": {
+   "prefab": "PickUp_M1917"
+  },
+  "pickup/M21A5.glb": {
+   "prefab": "PickUp_M21A5"
+  },
+  "pickup/M24.glb": {
+   "prefab": "PickUp_M24"
+  },
+  "pickup/M249_GoldGun.glb": {
+   "prefab": "PickUp_M249_GoldGun"
+  },
+  "pickup/M4A1.glb": {
+   "prefab": "PickUp_M4A1"
+  },
+  "pickup/M4A1_GoldGun.glb": {
+   "prefab": "PickUp_M4A1_GoldGun"
+  },
+  "pickup/M500.glb": {
+   "prefab": "PickUp_M500"
+  },
+  "pickup/M60.glb": {
+   "prefab": "PickUp_M60"
+  },
+  "pickup/M60_GoldGun.glb": {
+   "prefab": "PickUp_M60_GoldGun"
+  },
+  "pickup/M79.glb": {
+   "prefab": "PickUp_M79"
+  },
+  "pickup/MAG7.glb": {
+   "prefab": "PickUp_MAG7"
+  },
+  "pickup/MGL140.glb": {
+   "prefab": "PickUp_MGL140"
+  },
+  "pickup/MINI.glb": {
+   "prefab": "PickUp_MINI"
+  },
+  "pickup/MP40.glb": {
+   "prefab": "PickUp_MP40"
+  },
+  "pickup/MP5.glb": {
+   "prefab": "PickUp_MP5"
+  },
+  "pickup/MP5_GoldGun.glb": {
+   "prefab": "PickUp_MP5_GoldGun"
+  },
+  "pickup/Mac10.glb": {
+   "prefab": "PickUp_Mac10"
+  },
+  "pickup/Machete.glb": {
+   "prefab": "PickUp_Machete"
+  },
+  "pickup/Machinegun.glb": {
+   "prefab": "PickUp_Machinegun"
+  },
+  "pickup/Magazine_1.glb": {
+   "prefab": "PickUp_Magazine_1"
+  },
+  "pickup/Magazine_2.glb": {
+   "prefab": "PickUp_Magazine_2"
+  },
+  "pickup/Magazine_3.glb": {
+   "prefab": "PickUp_Magazine_3"
+  },
+  "pickup/Muzzle_1.glb": {
+   "prefab": "PickUp_Muzzle_1"
+  },
+  "pickup/Muzzle_2.glb": {
+   "prefab": "PickUp_Muzzle_2"
+  },
+  "pickup/Muzzle_3.glb": {
+   "prefab": "PickUp_Muzzle_3"
+  },
+  "pickup/P90.glb": {
+   "prefab": "PickUp_P90"
+  },
+  "pickup/PP19.glb": {
+   "prefab": "PickUp_PP19"
+  },
+  "pickup/PaintSprayer_BIS.glb": {
+   "prefab": "PickUp_PaintSprayer_BIS"
+  },
+  "pickup/PaintSprayer_Booyahday21.glb": {
+   "prefab": "PickUp_PaintSprayer_Booyahday21"
+  },
+  "pickup/Pan.glb": {
+   "prefab": "PickUp_Pan"
+  },
+  "pickup/SCAR.glb": {
+   "prefab": "PickUp_SCAR"
+  },
+  "pickup/SKS.glb": {
+   "prefab": "PickUp_SKS"
+  },
+  "pickup/SPAS12.glb": {
+   "prefab": "PickUp_SPAS12"
+  },
+  "pickup/SVD.glb": {
+   "prefab": "PickUp_SVD"
+  },
+  "pickup/SVD_GoldGun.glb": {
+   "prefab": "PickUp_SVD_GoldGun"
+  },
+  "pickup/Scope_1.glb": {
+   "prefab": "PickUp_Scope_1"
+  },
+  "pickup/Scope_2.glb": {
+   "prefab": "PickUp_Scope_2"
+  },
+  "pickup/Scope_3.glb": {
+   "prefab": "PickUp_Scope_3"
+  },
+  "pickup/ShieldGun.glb": {
+   "prefab": "PickUp_ShieldGun"
+  },
+  "pickup/Sickle.glb": {
+   "prefab": "PickUp_Sickle"
+  },
+  "pickup/Silencer_1.glb": {
+   "prefab": "PickUp_Silencer_1"
+  },
+  "pickup/SmokeGrenade.glb": {
+   "prefab": "PickUp_SmokeGrenade"
+  },
+  "pickup/Stock_1.glb": {
+   "prefab": "PickUp_Stock_1"
+  },
+  "pickup/Stock_2.glb": {
+   "prefab": "PickUp_Stock_2"
+  },
+  "pickup/Stock_3.glb": {
+   "prefab": "PickUp_Stock_3"
+  },
+  "pickup/Superheat_GoldGun.glb": {
+   "prefab": "PickUp_Superheat_GoldGun"
+  },
+  "pickup/Superheat_Gun.glb": {
+   "prefab": "PickUp_Superheat_Gun"
+  },
+  "pickup/TecGun.glb": {
+   "prefab": "PickUp_TecGun"
+  },
+  "pickup/Thompson.glb": {
+   "prefab": "PickUp_Thompson"
+  },
+  "pickup/Track_GrenadeLauncher.glb": {
+   "prefab": "PickUp_Track_GrenadeLauncher"
+  },
+  "pickup/TreasureMap.glb": {
+   "prefab": "PickUp_TreasureMap"
+  },
+  "pickup/TreatmentGun.glb": {
+   "prefab": "PickUp_TreatmentGun"
+  },
+  "pickup/UMP45.glb": {
+   "prefab": "PickUp_UMP45"
+  },
+  "pickup/USP45.glb": {
+   "prefab": "PickUp_USP45"
+  },
+  "pickup/UZI.glb": {
+   "prefab": "PickUp_UZI"
+  },
+  "pickup/VSS.glb": {
+   "prefab": "PickUp_VSS"
+  },
+  "pickup/VSS_GoldGun.glb": {
+   "prefab": "PickUp_VSS_GoldGun"
+  },
+  "pickup/Vector.glb": {
+   "prefab": "PickUp_Vector"
+  },
+  "pickup/WSP.glb": {
+   "prefab": "PickUp_WSP"
+  },
+  "pickup/XM8.glb": {
+   "prefab": "PickUp_XM8"
+  },
+  "pickup/chainmagezine.glb": {
+   "prefab": "PickUp_chainmagezine"
+  }
+ }
+}

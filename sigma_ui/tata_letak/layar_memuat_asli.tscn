@@ -1,0 +1,230 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" uid="uid://c4vpg36xlhl5j" path="res://sigma_ui/atlas/SG_UI_Common_Icon.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bot5a6ogjh1nf" path="res://sigma_ui/atlas/SG_UI_Common_assets.png" id="2"]
+[ext_resource type="FontFile" uid="uid://coi33gw081rmf" path="res://sigma_ui/font/roboto-condensed.bold-italic.ttf" id="3"]
+[ext_resource type="Texture2D" uid="uid://m1842i11ma7j" path="res://sigma_ui/bg/ADlogo.jpg" id="4"]
+[ext_resource type="Texture2D" uid="uid://bxns5m2axaby2" path="res://sigma_ui/atlas/SG_UI_Common_Loading.png" id="5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_g4o14"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rj0nx"]
+atlas = ExtResource("1")
+region = Rect2(655, 117, 34, 32)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4ryth"]
+content_margin_left = 0.0
+content_margin_top = 4.0
+content_margin_right = 0.0
+content_margin_bottom = 4.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.23, 0.78, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kp8hg"]
+content_margin_left = 0.0
+content_margin_top = 4.0
+content_margin_right = 0.0
+content_margin_bottom = 4.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.23, 0.78, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_f6ri1"]
+content_margin_left = 0.0
+content_margin_top = 4.0
+content_margin_right = 0.0
+content_margin_bottom = 4.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.2, 0.25, 0.45, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_og5ky"]
+content_margin_left = 12.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+texture = ExtResource("2")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 4.0
+region_rect = Rect2(345, 372, 12, 12)
+modulate_color = Color(0.23, 0.78, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7vldq"]
+content_margin_left = 12.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+texture = ExtResource("2")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 4.0
+region_rect = Rect2(345, 372, 12, 12)
+modulate_color = Color(0.12, 0.15, 0.3, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_atr1x"]
+bg_color = Color(0.3, 0.4, 0.7, 0.6)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bs3sr"]
+
+[sub_resource type="Theme" id="Theme_2auji"]
+default_font = ExtResource("3")
+default_font_size = 20
+Button/colors/font_color = Color(1, 1, 1, 1)
+Button/colors/font_focus_color = Color(1, 1, 1, 1)
+Button/colors/font_hover_color = Color(1, 1, 1, 1)
+Button/colors/font_outline_color = Color(0.02, 0.03, 0.1, 0.85)
+Button/colors/font_pressed_color = Color(1, 1, 1, 1)
+Button/constants/outline_size = 3
+Button/styles/focus = SubResource("StyleBoxEmpty_g4o14")
+CheckBox/colors/font_outline_color = Color(0.02, 0.03, 0.1, 0.85)
+CheckBox/constants/outline_size = 3
+HSlider/icons/grabber = SubResource("AtlasTexture_rj0nx")
+HSlider/icons/grabber_highlight = SubResource("AtlasTexture_rj0nx")
+HSlider/styles/grabber_area = SubResource("StyleBoxTexture_4ryth")
+HSlider/styles/grabber_area_highlight = SubResource("StyleBoxTexture_kp8hg")
+HSlider/styles/slider = SubResource("StyleBoxTexture_f6ri1")
+Label/colors/font_outline_color = Color(0.02, 0.03, 0.1, 0.85)
+Label/constants/outline_size = 3
+LineEdit/colors/font_outline_color = Color(0.02, 0.03, 0.1, 0.85)
+LineEdit/constants/outline_size = 3
+LineEdit/styles/focus = SubResource("StyleBoxTexture_og5ky")
+LineEdit/styles/normal = SubResource("StyleBoxTexture_7vldq")
+VScrollBar/styles/grabber = SubResource("StyleBoxFlat_atr1x")
+VScrollBar/styles/scroll = SubResource("StyleBoxEmpty_bs3sr")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7wfr4"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0, 0, 0, 0.55)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_lvi32"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(1, 0.85, 0.25, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pxqry"]
+atlas = ExtResource("5")
+region = Rect2(1, 1, 88, 88)
+filter_clip = true
+
+[node name="_Control_1851" type="Control" unique_id=417759226]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_2auji")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1147745805]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 1)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1575443267]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=269827075]
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -86.0
+color = Color(0.02, 0.03, 0.1, 0.75)
+
+[node name="Label" type="Label" parent="." unique_id=1901396028]
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 90.0
+offset_top = -78.0
+offset_bottom = -50.0
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 18
+text = "Tips: Jongkok di balik peti untuk berlindung dari BOT."
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=682865695]
+custom_minimum_size = Vector2(100, 10)
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 90.0
+offset_top = -36.0
+offset_right = -110.0
+offset_bottom = -26.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxTexture_7wfr4")
+theme_override_styles/fill = SubResource("StyleBoxTexture_lvi32")
+show_percentage = false
+
+[node name="Label2" type="Label" parent="." unique_id=95316346]
+layout_mode = 0
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -96.0
+offset_top = -44.0
+theme_override_colors/font_color = Color(1, 0.85, 0.25, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 18
+text = "0%"
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=1865231840]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 18.0
+offset_top = -72.0
+offset_right = 74.0
+offset_bottom = -16.0
+pivot_offset = Vector2(28, 28)
+mouse_filter = 2
+texture = SubResource("AtlasTexture_pxqry")
+expand_mode = 1
+stretch_mode = 5

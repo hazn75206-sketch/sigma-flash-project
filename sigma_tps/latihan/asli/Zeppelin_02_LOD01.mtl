@@ -1,0 +1,11 @@
+# Exported from Godot Engine
+
+newmtl Zeppelin_01B
+Kd 1.0 1.0 1.0
+Ks 0.0 0.0 0.0
+map_Kd tex_Zeppelin_01B.png
+
+newmtl Zeppelin_02_01A
+Kd 1.0 1.0 1.0
+Ks 0.0 0.0 0.0
+map_Kd tex_Zeppelin_02_01A.png

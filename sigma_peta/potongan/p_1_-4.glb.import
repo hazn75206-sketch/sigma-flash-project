@@ -1,0 +1,329 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://dpckon8cgf56i"
+path="res://.godot/imported/p_1_-4.glb-280f1d4116c96ec0ac27a013c05cab8e.scn"
+
+[deps]
+
+source_file="res://sigma_peta/potongan/p_1_-4.glb"
+dest_files=["res://.godot/imported/p_1_-4.glb-280f1d4116c96ec0ac27a013c05cab8e.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="p_1_-4"
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=0
+meshes/lightmap_texel_size=0.0
+meshes/force_disable_compression=true
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"nodes": {
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (1)3/cap26": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (1)3/cap26/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (13)3/cap35": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (13)3/cap35/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (14)3/cap36": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (14)3/cap36/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (2)3/cap27": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (2)3/cap27/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (3)3/cap28": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (3)3/cap28/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (4)3/cap29": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (4)3/cap29/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (5)3/cap30": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (5)3/cap30/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (6)3/cap31": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (6)3/cap31/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (7)3/cap32": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (7)3/cap32/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (8)3/cap33": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (8)3/cap33/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (9)3/cap34": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule (9)3/cap34/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule3/cap25": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn3/Capsule3/cap25/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (1)4/cap38": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (1)4/cap38/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (13)4/cap47": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (13)4/cap47/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (14)4/cap48": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (14)4/cap48/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (2)4/cap39": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (2)4/cap39/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (3)4/cap40": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (3)4/cap40/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (4)4/cap41": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (4)4/cap41/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (5)4/cap42": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (5)4/cap42/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (6)4/cap43": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (6)4/cap43/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (7)4/cap44": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (7)4/cap44/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (8)4/cap45": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (8)4/cap45/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (9)4/cap46": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule (9)4/cap46/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule4/cap37": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-14/L_Col_Dyn4/Capsule4/cap37/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (1)/cap2": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (1)/cap2/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (13)/cap11": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (13)/cap11/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (14)/cap12": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (14)/cap12/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (2)/cap3": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (2)/cap3/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (3)/cap4": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (3)/cap4/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (4)/cap5": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (4)/cap5/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (5)/cap6": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (5)/cap6/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (6)/cap7": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (6)/cap7/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (7)/cap8": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (7)/cap8/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (8)/cap9": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (8)/cap9/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (9)/cap10": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule (9)/cap10/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule/cap": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn/Capsule/cap/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (1)2/cap14": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (1)2/cap14/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (13)2/cap23": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (13)2/cap23/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (14)2/cap24": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (14)2/cap24/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (2)2/cap15": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (2)2/cap15/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (3)2/cap16": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (3)2/cap16/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (4)2/cap17": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (4)2/cap17/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (5)2/cap18": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (5)2/cap18/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (6)2/cap19": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (6)2/cap19/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (7)2/cap20": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (7)2/cap20/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (8)2/cap21": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (8)2/cap21/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (9)2/cap22": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule (9)2/cap22/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule2/cap13": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-15/L_Col_Dyn2/Capsule2/cap13/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

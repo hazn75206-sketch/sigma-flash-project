@@ -1,0 +1,1567 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" uid="uid://bot5a6ogjh1nf" path="res://sigma_ui/atlas/SG_UI_Common_assets.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bo0jm0tx55lui" path="res://sigma_ui/atlas/SG_UI_Pack_Extra.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://c4vpg36xlhl5j" path="res://sigma_ui/atlas/SG_UI_Common_Icon.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://d3hl21xpikcm2" path="res://sigma_ui/atlas/SG_UI_Pack_Vault.png" id="4"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vteh5"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 52.0
+texture_margin_right = 7.0
+region_rect = Rect2(124, 193, 116, 54)
+modulate_color = Color(0.02, 0.03, 0.1, 0.6)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6rwv2"]
+atlas = ExtResource("2")
+region = Rect2(576, 880, 280, 72)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1lheo"]
+atlas = ExtResource("2")
+region = Rect2(763, 470, 110, 110)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ehq2"]
+atlas = ExtResource("3")
+region = Rect2(982, 95, 35, 38)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5wh2o"]
+atlas = ExtResource("3")
+region = Rect2(906, 124, 34, 34)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ngjip"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 52.0
+texture_margin_right = 7.0
+region_rect = Rect2(124, 193, 116, 54)
+modulate_color = Color(0.05, 0.06, 0.15, 0.9)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3p6kq"]
+atlas = ExtResource("3")
+region = Rect2(512, 229, 28, 26)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hofme"]
+atlas = ExtResource("3")
+region = Rect2(673, 1, 46, 46)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6xvpl"]
+atlas = ExtResource("1")
+region = Rect2(990, 151, 33, 29)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wwhdj"]
+content_margin_left = 16.0
+content_margin_top = 4.0
+content_margin_right = 12.0
+content_margin_bottom = 4.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.25, 0.82, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wtod0"]
+content_margin_left = 16.0
+content_margin_top = 4.0
+content_margin_right = 12.0
+content_margin_bottom = 4.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.07, 0.09, 0.22, 0.9)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i2dj4"]
+content_margin_left = 16.0
+content_margin_top = 4.0
+content_margin_right = 12.0
+content_margin_bottom = 4.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.07, 0.09, 0.22, 0.9)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_p8i4w"]
+content_margin_left = 16.0
+content_margin_top = 4.0
+content_margin_right = 12.0
+content_margin_bottom = 4.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.07, 0.09, 0.22, 0.9)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_f75cf"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.15, 0.62, 0.98, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_g2fna"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.9, 0.91, 0.95, 0.97)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2ujrc"]
+atlas = ExtResource("1")
+region = Rect2(1, 233, 92, 150)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nw3qm"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.3, 0.62, 0.95, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k0qnv"]
+atlas = ExtResource("2")
+region = Rect2(247, 694, 66, 92)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ff6yj"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.3, 0.62, 0.95, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lscih"]
+atlas = ExtResource("2")
+region = Rect2(884, 791, 118, 81)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_obayb"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.3, 0.62, 0.95, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_38x7g"]
+atlas = ExtResource("2")
+region = Rect2(227, 470, 86, 112)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_b60et"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.3, 0.62, 0.95, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lvrjw"]
+atlas = ExtResource("2")
+region = Rect2(222, 215, 120, 126)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cmm6c"]
+atlas = ExtResource("3")
+region = Rect2(569, 53, 46, 54)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_w7di5"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.3, 0.62, 0.95, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_imb8u"]
+atlas = ExtResource("2")
+region = Rect2(561, 586, 121, 96)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oalxr"]
+atlas = ExtResource("3")
+region = Rect2(978, 211, 31, 25)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_o4k6d"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.3, 0.62, 0.95, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vyjld"]
+atlas = ExtResource("2")
+region = Rect2(0, 470, 119, 114)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_s51op"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.3, 0.62, 0.95, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pdcud"]
+atlas = ExtResource("2")
+region = Rect2(315, 694, 125, 87)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5t21u"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.3, 0.62, 0.95, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q0kxt"]
+atlas = ExtResource("2")
+region = Rect2(875, 470, 116, 109)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dm2tm"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.3, 0.62, 0.95, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vl7ot"]
+atlas = ExtResource("2")
+region = Rect2(314, 0, 92, 128)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xhoas"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.3, 0.62, 0.95, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yuljh"]
+atlas = ExtResource("4")
+region = Rect2(532, 1050, 36, 34)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_uu8q2"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.32, 0.55, 0.8, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ww08"]
+atlas = ExtResource("2")
+region = Rect2(234, 343, 116, 124)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_sl32b"]
+content_margin_left = 4.0
+content_margin_top = 0.0
+content_margin_right = 4.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0, 0, 0, 0.6)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6r8ld"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.32, 0.55, 0.8, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5lft0"]
+atlas = ExtResource("2")
+region = Rect2(0, 694, 118, 95)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x16cy"]
+content_margin_left = 4.0
+content_margin_top = 0.0
+content_margin_right = 4.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0, 0, 0, 0.6)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jb0g5"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.32, 0.55, 0.8, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_om7ns"]
+atlas = ExtResource("2")
+region = Rect2(704, 215, 107, 125)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ywfqn"]
+content_margin_left = 4.0
+content_margin_top = 0.0
+content_margin_right = 4.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0, 0, 0, 0.6)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vhk0j"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.45, 0.95, 0.75, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4s8td"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0, 0, 0, 0)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e65dv"]
+atlas = ExtResource("4")
+region = Rect2(570, 1050, 31, 33)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1vmsy"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0, 0, 0, 0)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eu3tr"]
+atlas = ExtResource("4")
+region = Rect2(717, 1050, 37, 31)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nyj3b"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0, 0, 0, 0)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vc6bm"]
+atlas = ExtResource("4")
+region = Rect2(230, 1050, 36, 36)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_knp2d"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.93, 0.94, 0.97, 0.96)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1hvi4"]
+content_margin_left = 6.0
+content_margin_top = 1.0
+content_margin_right = 6.0
+content_margin_bottom = 1.0
+texture = ExtResource("1")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.2, 0.55, 0.95, 1)
+
+[node name="_Control_1006" type="Control" unique_id=1661610352]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Control" type="Control" parent="." unique_id=948004276]
+custom_minimum_size = Vector2(300, 40)
+anchors_preset = 0
+scale = Vector2(1.3, 1.3)
+mouse_filter = 2
+
+[node name="Panel" type="Panel" parent="Control" unique_id=1492748738]
+custom_minimum_size = Vector2(110, 34)
+layout_mode = 0
+offset_left = 150.0
+offset_top = 3.0
+offset_right = 260.0
+offset_bottom = 37.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_vteh5")
+
+[node name="TextureRect" type="TextureRect" parent="Control" unique_id=1800740805]
+custom_minimum_size = Vector2(160, 40)
+layout_mode = 0
+offset_right = 160.0
+offset_bottom = 40.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_6rwv2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control" unique_id=577085974]
+custom_minimum_size = Vector2(38, 38)
+layout_mode = 0
+offset_left = 2.0
+offset_top = 1.0
+offset_right = 40.0
+offset_bottom = 39.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_1lheo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="Control" unique_id=602946503]
+layout_mode = 0
+offset_left = 44.0
+offset_right = 102.0
+offset_bottom = 17.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 13
+text = "Sigma5239"
+
+[node name="Label2" type="Label" parent="Control" unique_id=623993632]
+layout_mode = 0
+offset_left = 116.0
+offset_top = 20.0
+offset_right = 138.0
+offset_bottom = 35.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 12
+text = "Lv. 1"
+
+[node name="TextureRect3" type="TextureRect" parent="Control" unique_id=1418761866]
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 0
+offset_left = 164.0
+offset_top = 9.0
+offset_right = 186.0
+offset_bottom = 31.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_4ehq2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label3" type="Label" parent="Control" unique_id=58441107]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 9.0
+offset_right = 222.0
+offset_bottom = 27.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "1200"
+
+[node name="TextureButton" type="TextureButton" parent="Control" unique_id=633941007]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 0
+offset_left = 270.0
+offset_top = 5.0
+offset_right = 298.0
+offset_bottom = 33.0
+texture_normal = SubResource("AtlasTexture_5wh2o")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=492927667]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -16.0
+offset_top = 6.0
+offset_right = -16.0
+offset_bottom = 6.0
+grow_horizontal = 0
+theme_override_constants/separation = 14
+
+[node name="Button" type="Button" parent="HBoxContainer" unique_id=819718291]
+custom_minimum_size = Vector2(70, 36)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_ngjip")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ngjip")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ngjip")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ngjip")
+theme_override_styles/focus = SubResource("StyleBoxTexture_ngjip")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/Button" unique_id=2139481134]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/Button/HBoxContainer" unique_id=1734116770]
+modulate = Color(0.55, 1, 0.35, 1)
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_3p6kq")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="HBoxContainer/Button/HBoxContainer" unique_id=1792539454]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_hofme")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="HBoxContainer" unique_id=558186509]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 24
+text = "VAULT"
+
+[node name="TextureButton" type="TextureButton" parent="HBoxContainer" unique_id=2114579639]
+modulate = Color(1, 0.3, 0.3, 1)
+custom_minimum_size = Vector2(34, 30)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_6xvpl")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=852901031]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 84.0
+offset_right = 10.0
+offset_bottom = 84.0
+theme_override_constants/separation = 6
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1452168324]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.05, 0.12, 0.3, 1)
+theme_override_colors/font_pressed_color = Color(0.05, 0.12, 0.3, 1)
+theme_override_colors/font_hover_color = Color(0.05, 0.12, 0.3, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxTexture_wwhdj")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_wwhdj")
+theme_override_styles/hover = SubResource("StyleBoxTexture_wwhdj")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_wwhdj")
+theme_override_styles/focus = SubResource("StyleBoxTexture_wwhdj")
+text = "  FASHION"
+alignment = 0
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=1448278938]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxTexture_wtod0")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_wtod0")
+theme_override_styles/hover = SubResource("StyleBoxTexture_wtod0")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_wtod0")
+theme_override_styles/focus = SubResource("StyleBoxTexture_wtod0")
+text = "  COLLECTION"
+alignment = 0
+
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=1676592734]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxTexture_i2dj4")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_i2dj4")
+theme_override_styles/hover = SubResource("StyleBoxTexture_i2dj4")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_i2dj4")
+theme_override_styles/focus = SubResource("StyleBoxTexture_i2dj4")
+text = "  PROFILE"
+alignment = 0
+
+[node name="Button4" type="Button" parent="VBoxContainer" unique_id=793213222]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxTexture_p8i4w")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_p8i4w")
+theme_override_styles/hover = SubResource("StyleBoxTexture_p8i4w")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_p8i4w")
+theme_override_styles/focus = SubResource("StyleBoxTexture_p8i4w")
+text = "  VEHICLE"
+alignment = 0
+
+[node name="Control2" type="Control" parent="." unique_id=1968038639]
+custom_minimum_size = Vector2(380, 470)
+anchors_preset = 0
+offset_left = 172.0
+offset_top = 76.0
+offset_right = 172.0
+offset_bottom = 76.0
+mouse_filter = 2
+
+[node name="Panel" type="Panel" parent="Control2" unique_id=742878890]
+custom_minimum_size = Vector2(54, 470)
+layout_mode = 0
+offset_right = 54.0
+offset_bottom = 470.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_f75cf")
+
+[node name="Panel2" type="Panel" parent="Control2" unique_id=1304968714]
+custom_minimum_size = Vector2(326, 470)
+layout_mode = 0
+offset_left = 54.0
+offset_right = 380.0
+offset_bottom = 470.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_g2fna")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/Panel2" unique_id=209078461]
+modulate = Color(0.35, 0.6, 1, 0.3)
+custom_minimum_size = Vector2(46, 75)
+layout_mode = 0
+offset_left = 278.0
+offset_top = 392.0
+offset_right = 324.0
+offset_bottom = 467.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_2ujrc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Control2/Panel2" unique_id=1945512778]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 322.0
+offset_bottom = 464.0
+horizontal_scroll_mode = 0
+
+[node name="GridContainer" type="GridContainer" parent="Control2/Panel2/ScrollContainer" unique_id=1638603876]
+layout_mode = 2
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
+columns = 3
+
+[node name="Button" type="Button" parent="Control2/Panel2/ScrollContainer/GridContainer" unique_id=143828549]
+custom_minimum_size = Vector2(98, 94)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_nw3qm")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_nw3qm")
+theme_override_styles/hover = SubResource("StyleBoxTexture_nw3qm")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_nw3qm")
+theme_override_styles/focus = SubResource("StyleBoxTexture_nw3qm")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button" unique_id=2033290363]
+modulate = Color(1, 1, 1, 0.12)
+custom_minimum_size = Vector2(58.800003, 94)
+layout_mode = 0
+offset_left = 39.2
+offset_right = 98.0
+offset_bottom = 94.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_2ujrc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button" unique_id=2113303001]
+custom_minimum_size = Vector2(86, 82)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 92.0
+offset_bottom = 88.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_k0qnv")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button2" type="Button" parent="Control2/Panel2/ScrollContainer/GridContainer" unique_id=1889462068]
+custom_minimum_size = Vector2(98, 94)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_ff6yj")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ff6yj")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ff6yj")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ff6yj")
+theme_override_styles/focus = SubResource("StyleBoxTexture_ff6yj")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button2" unique_id=1054747305]
+modulate = Color(1, 1, 1, 0.12)
+custom_minimum_size = Vector2(58.800003, 94)
+layout_mode = 0
+offset_left = 39.2
+offset_right = 98.0
+offset_bottom = 94.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_2ujrc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button2" unique_id=1874229928]
+custom_minimum_size = Vector2(86, 82)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 92.0
+offset_bottom = 88.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_lscih")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button3" type="Button" parent="Control2/Panel2/ScrollContainer/GridContainer" unique_id=1951488422]
+custom_minimum_size = Vector2(98, 94)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_obayb")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_obayb")
+theme_override_styles/hover = SubResource("StyleBoxTexture_obayb")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_obayb")
+theme_override_styles/focus = SubResource("StyleBoxTexture_obayb")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button3" unique_id=1485360752]
+modulate = Color(1, 1, 1, 0.12)
+custom_minimum_size = Vector2(58.800003, 94)
+layout_mode = 0
+offset_left = 39.2
+offset_right = 98.0
+offset_bottom = 94.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_2ujrc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button3" unique_id=106817622]
+custom_minimum_size = Vector2(86, 82)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 92.0
+offset_bottom = 88.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_38x7g")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button4" type="Button" parent="Control2/Panel2/ScrollContainer/GridContainer" unique_id=9897201]
+custom_minimum_size = Vector2(98, 94)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_b60et")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_b60et")
+theme_override_styles/hover = SubResource("StyleBoxTexture_b60et")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_b60et")
+theme_override_styles/focus = SubResource("StyleBoxTexture_b60et")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button4" unique_id=354401430]
+modulate = Color(1, 1, 1, 0.12)
+custom_minimum_size = Vector2(58.800003, 94)
+layout_mode = 0
+offset_left = 39.2
+offset_right = 98.0
+offset_bottom = 94.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_2ujrc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button4" unique_id=2136581032]
+custom_minimum_size = Vector2(86, 82)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 92.0
+offset_bottom = 88.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_lvrjw")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button4" unique_id=124562889]
+custom_minimum_size = Vector2(20, 24)
+layout_mode = 0
+offset_left = 74.0
+offset_top = 4.0
+offset_right = 94.0
+offset_bottom = 28.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_cmm6c")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button5" type="Button" parent="Control2/Panel2/ScrollContainer/GridContainer" unique_id=1669341115]
+custom_minimum_size = Vector2(98, 94)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_w7di5")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_w7di5")
+theme_override_styles/hover = SubResource("StyleBoxTexture_w7di5")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_w7di5")
+theme_override_styles/focus = SubResource("StyleBoxTexture_w7di5")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button5" unique_id=1339762543]
+modulate = Color(1, 1, 1, 0.12)
+custom_minimum_size = Vector2(58.800003, 94)
+layout_mode = 0
+offset_left = 39.2
+offset_right = 98.0
+offset_bottom = 94.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_2ujrc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button5" unique_id=181774891]
+custom_minimum_size = Vector2(86, 82)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 92.0
+offset_bottom = 88.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_imb8u")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button5" unique_id=2017680501]
+modulate = Color(1, 0.85, 0.25, 1)
+custom_minimum_size = Vector2(18, 15)
+layout_mode = 0
+offset_left = 78.0
+offset_top = 77.0
+offset_right = 96.0
+offset_bottom = 92.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_oalxr")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button6" type="Button" parent="Control2/Panel2/ScrollContainer/GridContainer" unique_id=1424401895]
+custom_minimum_size = Vector2(98, 94)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_o4k6d")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_o4k6d")
+theme_override_styles/hover = SubResource("StyleBoxTexture_o4k6d")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_o4k6d")
+theme_override_styles/focus = SubResource("StyleBoxTexture_o4k6d")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button6" unique_id=1261084991]
+modulate = Color(1, 1, 1, 0.12)
+custom_minimum_size = Vector2(58.800003, 94)
+layout_mode = 0
+offset_left = 39.2
+offset_right = 98.0
+offset_bottom = 94.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_2ujrc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button6" unique_id=217482492]
+custom_minimum_size = Vector2(86, 82)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 92.0
+offset_bottom = 88.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_vyjld")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button6" unique_id=593652523]
+custom_minimum_size = Vector2(20, 24)
+layout_mode = 0
+offset_left = 74.0
+offset_top = 4.0
+offset_right = 94.0
+offset_bottom = 28.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_cmm6c")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button7" type="Button" parent="Control2/Panel2/ScrollContainer/GridContainer" unique_id=1795512703]
+custom_minimum_size = Vector2(98, 94)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_s51op")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_s51op")
+theme_override_styles/hover = SubResource("StyleBoxTexture_s51op")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_s51op")
+theme_override_styles/focus = SubResource("StyleBoxTexture_s51op")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button7" unique_id=121331441]
+modulate = Color(1, 1, 1, 0.12)
+custom_minimum_size = Vector2(58.800003, 94)
+layout_mode = 0
+offset_left = 39.2
+offset_right = 98.0
+offset_bottom = 94.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_2ujrc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button7" unique_id=281049180]
+custom_minimum_size = Vector2(86, 82)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 92.0
+offset_bottom = 88.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_pdcud")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button7" unique_id=1519319704]
+custom_minimum_size = Vector2(20, 24)
+layout_mode = 0
+offset_left = 74.0
+offset_top = 4.0
+offset_right = 94.0
+offset_bottom = 28.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_cmm6c")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button8" type="Button" parent="Control2/Panel2/ScrollContainer/GridContainer" unique_id=1491683621]
+custom_minimum_size = Vector2(98, 94)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_5t21u")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_5t21u")
+theme_override_styles/hover = SubResource("StyleBoxTexture_5t21u")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_5t21u")
+theme_override_styles/focus = SubResource("StyleBoxTexture_5t21u")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button8" unique_id=891876560]
+modulate = Color(1, 1, 1, 0.12)
+custom_minimum_size = Vector2(58.800003, 94)
+layout_mode = 0
+offset_left = 39.2
+offset_right = 98.0
+offset_bottom = 94.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_2ujrc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button8" unique_id=235925220]
+custom_minimum_size = Vector2(86, 82)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 92.0
+offset_bottom = 88.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_q0kxt")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button8" unique_id=188662560]
+custom_minimum_size = Vector2(20, 24)
+layout_mode = 0
+offset_left = 74.0
+offset_top = 4.0
+offset_right = 94.0
+offset_bottom = 28.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_cmm6c")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button9" type="Button" parent="Control2/Panel2/ScrollContainer/GridContainer" unique_id=301628418]
+custom_minimum_size = Vector2(98, 94)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_dm2tm")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_dm2tm")
+theme_override_styles/hover = SubResource("StyleBoxTexture_dm2tm")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_dm2tm")
+theme_override_styles/focus = SubResource("StyleBoxTexture_dm2tm")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button9" unique_id=1396663458]
+modulate = Color(1, 1, 1, 0.12)
+custom_minimum_size = Vector2(58.800003, 94)
+layout_mode = 0
+offset_left = 39.2
+offset_right = 98.0
+offset_bottom = 94.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_2ujrc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button9" unique_id=1325059792]
+custom_minimum_size = Vector2(86, 82)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 92.0
+offset_bottom = 88.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_vl7ot")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button9" unique_id=1993683084]
+custom_minimum_size = Vector2(20, 24)
+layout_mode = 0
+offset_left = 74.0
+offset_top = 4.0
+offset_right = 94.0
+offset_bottom = 28.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_cmm6c")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button10" type="Button" parent="Control2/Panel2/ScrollContainer/GridContainer" unique_id=1220193769]
+custom_minimum_size = Vector2(98, 94)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_xhoas")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_xhoas")
+theme_override_styles/hover = SubResource("StyleBoxTexture_xhoas")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_xhoas")
+theme_override_styles/focus = SubResource("StyleBoxTexture_xhoas")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button10" unique_id=2107347825]
+modulate = Color(1, 1, 1, 0.12)
+custom_minimum_size = Vector2(58.800003, 94)
+layout_mode = 0
+offset_left = 39.2
+offset_right = 98.0
+offset_bottom = 94.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_2ujrc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button10" unique_id=519083338]
+custom_minimum_size = Vector2(86, 82)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 92.0
+offset_bottom = 88.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_yuljh")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button10" unique_id=1187282530]
+custom_minimum_size = Vector2(20, 24)
+layout_mode = 0
+offset_left = 74.0
+offset_top = 4.0
+offset_right = 94.0
+offset_bottom = 28.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_cmm6c")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button11" type="Button" parent="Control2/Panel2/ScrollContainer/GridContainer" unique_id=111878985]
+custom_minimum_size = Vector2(98, 94)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_uu8q2")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_uu8q2")
+theme_override_styles/hover = SubResource("StyleBoxTexture_uu8q2")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_uu8q2")
+theme_override_styles/focus = SubResource("StyleBoxTexture_uu8q2")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button11" unique_id=1414561890]
+modulate = Color(1, 1, 1, 0.12)
+custom_minimum_size = Vector2(58.800003, 94)
+layout_mode = 0
+offset_left = 39.2
+offset_right = 98.0
+offset_bottom = 94.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_2ujrc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button11" unique_id=2056517718]
+custom_minimum_size = Vector2(86, 82)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 92.0
+offset_bottom = 88.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_3ww08")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PanelContainer" type="PanelContainer" parent="Control2/Panel2/ScrollContainer/GridContainer/Button11" unique_id=879266051]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 37.6
+offset_right = 4.0
+offset_bottom = 37.6
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_sl32b")
+
+[node name="Label" type="Label" parent="Control2/Panel2/ScrollContainer/GridContainer/Button11/PanelContainer" unique_id=1022008246]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 11
+text = "Unable to Equip"
+
+[node name="Button12" type="Button" parent="Control2/Panel2/ScrollContainer/GridContainer" unique_id=1093963890]
+custom_minimum_size = Vector2(98, 94)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_6r8ld")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_6r8ld")
+theme_override_styles/hover = SubResource("StyleBoxTexture_6r8ld")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_6r8ld")
+theme_override_styles/focus = SubResource("StyleBoxTexture_6r8ld")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button12" unique_id=1909363570]
+modulate = Color(1, 1, 1, 0.12)
+custom_minimum_size = Vector2(58.800003, 94)
+layout_mode = 0
+offset_left = 39.2
+offset_right = 98.0
+offset_bottom = 94.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_2ujrc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button12" unique_id=99883405]
+custom_minimum_size = Vector2(86, 82)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 92.0
+offset_bottom = 88.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_5lft0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PanelContainer" type="PanelContainer" parent="Control2/Panel2/ScrollContainer/GridContainer/Button12" unique_id=1981275940]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 37.6
+offset_right = 4.0
+offset_bottom = 37.6
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_x16cy")
+
+[node name="Label" type="Label" parent="Control2/Panel2/ScrollContainer/GridContainer/Button12/PanelContainer" unique_id=936878553]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 11
+text = "Unable to Equip"
+
+[node name="Button13" type="Button" parent="Control2/Panel2/ScrollContainer/GridContainer" unique_id=510800062]
+custom_minimum_size = Vector2(98, 94)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_jb0g5")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jb0g5")
+theme_override_styles/hover = SubResource("StyleBoxTexture_jb0g5")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_jb0g5")
+theme_override_styles/focus = SubResource("StyleBoxTexture_jb0g5")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button13" unique_id=1896510438]
+modulate = Color(1, 1, 1, 0.12)
+custom_minimum_size = Vector2(58.800003, 94)
+layout_mode = 0
+offset_left = 39.2
+offset_right = 98.0
+offset_bottom = 94.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_2ujrc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control2/Panel2/ScrollContainer/GridContainer/Button13" unique_id=1509849120]
+custom_minimum_size = Vector2(86, 82)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 92.0
+offset_bottom = 88.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_om7ns")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PanelContainer" type="PanelContainer" parent="Control2/Panel2/ScrollContainer/GridContainer/Button13" unique_id=104982265]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 37.6
+offset_right = 4.0
+offset_bottom = 37.6
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_ywfqn")
+
+[node name="Label" type="Label" parent="Control2/Panel2/ScrollContainer/GridContainer/Button13/PanelContainer" unique_id=37812758]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 11
+text = "Unable to Equip"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control2" unique_id=674871670]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 6.0
+offset_right = 49.0
+offset_bottom = 456.0
+theme_override_constants/separation = 8
+
+[node name="Button" type="Button" parent="Control2/VBoxContainer" unique_id=1658052965]
+custom_minimum_size = Vector2(44, 40)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_vhk0j")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_vhk0j")
+theme_override_styles/hover = SubResource("StyleBoxTexture_vhk0j")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_vhk0j")
+theme_override_styles/focus = SubResource("StyleBoxTexture_vhk0j")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/VBoxContainer/Button" unique_id=1155652477]
+custom_minimum_size = Vector2(30, 26)
+layout_mode = 0
+offset_left = 7.0
+offset_top = 7.0
+offset_right = 37.0
+offset_bottom = 33.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_yuljh")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="Control2/VBoxContainer/Button" unique_id=1357826094]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 24.0
+offset_right = 34.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 11
+text = "13"
+
+[node name="Button2" type="Button" parent="Control2/VBoxContainer" unique_id=367589111]
+custom_minimum_size = Vector2(44, 40)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_4s8td")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_4s8td")
+theme_override_styles/hover = SubResource("StyleBoxTexture_4s8td")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_4s8td")
+theme_override_styles/focus = SubResource("StyleBoxTexture_4s8td")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/VBoxContainer/Button2" unique_id=2123441875]
+custom_minimum_size = Vector2(30, 26)
+layout_mode = 0
+offset_left = 7.0
+offset_top = 7.0
+offset_right = 37.0
+offset_bottom = 33.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_e65dv")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="Control2/VBoxContainer/Button2" unique_id=629441119]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 24.0
+offset_right = 34.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 11
+text = "17"
+
+[node name="Button3" type="Button" parent="Control2/VBoxContainer" unique_id=2089623150]
+custom_minimum_size = Vector2(44, 40)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_1vmsy")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_1vmsy")
+theme_override_styles/hover = SubResource("StyleBoxTexture_1vmsy")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_1vmsy")
+theme_override_styles/focus = SubResource("StyleBoxTexture_1vmsy")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/VBoxContainer/Button3" unique_id=1177888681]
+custom_minimum_size = Vector2(30, 26)
+layout_mode = 0
+offset_left = 7.0
+offset_top = 7.0
+offset_right = 37.0
+offset_bottom = 33.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_eu3tr")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="Control2/VBoxContainer/Button3" unique_id=685823216]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 24.0
+offset_right = 34.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 11
+text = "17"
+
+[node name="Button4" type="Button" parent="Control2/VBoxContainer" unique_id=736407924]
+custom_minimum_size = Vector2(44, 40)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_nyj3b")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_nyj3b")
+theme_override_styles/hover = SubResource("StyleBoxTexture_nyj3b")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_nyj3b")
+theme_override_styles/focus = SubResource("StyleBoxTexture_nyj3b")
+
+[node name="TextureRect" type="TextureRect" parent="Control2/VBoxContainer/Button4" unique_id=2060597841]
+custom_minimum_size = Vector2(30, 26)
+layout_mode = 0
+offset_left = 7.0
+offset_top = 7.0
+offset_right = 37.0
+offset_bottom = 33.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_vc6bm")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="Control2/VBoxContainer/Button4" unique_id=475021037]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 24.0
+offset_right = 34.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 11
+text = "16"
+
+[node name="Control3" type="Control" parent="." unique_id=1836933107]
+anchors_preset = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 560.0
+offset_top = -150.0
+offset_right = 560.0
+offset_bottom = -150.0
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="Control3" unique_id=1390287565]
+custom_minimum_size = Vector2(190, 0)
+layout_mode = 0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_knp2d")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control3/PanelContainer" unique_id=1713464990]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="Control3/PanelContainer/VBoxContainer" unique_id=1517117670]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_1hvi4")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control3/PanelContainer/VBoxContainer/PanelContainer" unique_id=882675217]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Control3/PanelContainer/VBoxContainer/PanelContainer/HBoxContainer" unique_id=525293392]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 15
+text = "KYLE (Shirt)"
+
+[node name="MarginContainer" type="MarginContainer" parent="Control3/PanelContainer/VBoxContainer" unique_id=1427696968]
+layout_mode = 2
+theme_override_constants/margin_left = 7
+theme_override_constants/margin_right = 5
+
+[node name="Label" type="Label" parent="Control3/PanelContainer/VBoxContainer/MarginContainer" unique_id=167898271]
+custom_minimum_size = Vector2(178, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.18, 0.2, 0.3, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 13
+text = "Penjaga berperisai yang selalu melindungi timnya."
+autowrap_mode = 3

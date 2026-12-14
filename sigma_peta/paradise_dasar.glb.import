@@ -1,0 +1,748 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://c6luonxpo0cva"
+path="res://.godot/imported/paradise_dasar.glb-3a235f7837b98715800adebf8d527a1a.scn"
+
+[deps]
+
+source_file="res://sigma_peta/paradise_dasar.glb"
+dest_files=["res://.godot/imported/paradise_dasar.glb-3a235f7837b98715800adebf8d527a1a.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="paradise_dasar"
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=false
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"meshes": {
+"paradise_dasar_CementFactory_ground_02_LOD0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 1,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"paradise_dasar_Combined Mesh (root_ scene)13": {
+"generate/lightmap_uv": 0,
+"generate/lods": 1,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"paradise_dasar_Combined Mesh (root_ scene)14": {
+"generate/lightmap_uv": 0,
+"generate/lods": 1,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"paradise_dasar_Concrete_Ground_Bass": {
+"generate/lightmap_uv": 0,
+"generate/lods": 1,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"paradise_dasar_Inside_Metal_Stairs_Column_LOD0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 1,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"paradise_dasar_Main_Large_Terrain01": {
+"generate/lightmap_uv": 0,
+"generate/lods": 1,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"paradise_dasar_Main_Large_Terrain02": {
+"generate/lightmap_uv": 0,
+"generate/lods": 1,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"paradise_dasar_Main_Large_Terrain03": {
+"generate/lightmap_uv": 0,
+"generate/lods": 1,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"paradise_dasar_Main_Large_Terrain04": {
+"generate/lightmap_uv": 0,
+"generate/lods": 1,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"paradise_dasar_Main_Large_Terrain05": {
+"generate/lightmap_uv": 0,
+"generate/lods": 1,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"paradise_dasar_Main_Large_Terrain06": {
+"generate/lightmap_uv": 0,
+"generate/lods": 1,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"paradise_dasar_Main_Large_Terrain07": {
+"generate/lightmap_uv": 0,
+"generate/lods": 1,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"paradise_dasar_Main_Large_Terrain08": {
+"generate/lightmap_uv": 0,
+"generate/lods": 1,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"paradise_dasar_River_Water_A": {
+"generate/lightmap_uv": 0,
+"generate/lods": 1,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"paradise_dasar_SeaPlane": {
+"generate/lightmap_uv": 0,
+"generate/lods": 1,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"paradise_dasar_airport_road": {
+"generate/lightmap_uv": 0,
+"generate/lods": 1,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"paradise_dasar_pCylinder1": {
+"generate/lightmap_uv": 0,
+"generate/lods": 1,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+}
+},
+"nodes": {
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (11)/Col7/Col (1)4/box35": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (11)/Col7/Col (1)4/box35/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (11)/Col7/Col (2)4/box36": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (11)/Col7/Col (2)4/box36/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (11)/Col7/Col (3)4/box37": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (11)/Col7/Col (3)4/box37/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (11)/Col7/Col (4)4/box38": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (11)/Col7/Col (4)4/box38/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (11)/Col7/Col8/box34": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (11)/Col7/Col8/box34/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (12)/Col/Col (1)/box20": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (12)/Col/Col (1)/box20/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (12)/Col/Col (2)/box21": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (12)/Col/Col (2)/box21/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (12)/Col/Col (3)/box22": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (12)/Col/Col (3)/box22/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (12)/Col/Col (4)/box23": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (12)/Col/Col (4)/box23/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (12)/Col/Col2/box19": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (12)/Col/Col2/box19/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (13)/Col3/Col (1)2/box25": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (13)/Col3/Col (1)2/box25/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (13)/Col3/Col (2)2/box26": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (13)/Col3/Col (2)2/box26/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (13)/Col3/Col (3)2/box27": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (13)/Col3/Col (3)2/box27/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (13)/Col3/Col (4)2/box28": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (13)/Col3/Col (4)2/box28/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (13)/Col3/Col4/box24": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (13)/Col3/Col4/box24/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (14)/Col5/Col (1)3/box30": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (14)/Col5/Col (1)3/box30/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (14)/Col5/Col (2)3/box31": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (14)/Col5/Col (2)3/box31/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (14)/Col5/Col (3)3/box32": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (14)/Col5/Col (3)3/box32/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (14)/Col5/Col (4)3/box33": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (14)/Col5/Col (4)3/box33/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (14)/Col5/Col6/box29": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (14)/Col5/Col6/box29/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (15)/Col9/Col (1)5/box40": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (15)/Col9/Col (1)5/box40/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (15)/Col9/Col (2)5/box41": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (15)/Col9/Col (2)5/box41/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (15)/Col9/Col (3)5/box42": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (15)/Col9/Col (3)5/box42/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (15)/Col9/Col (4)5/box43": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (15)/Col9/Col (4)5/box43/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (15)/Col9/Col10/box39": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_DTS_CementFactory_ground_01 (15)/Col9/Col10/box39/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Floor1/Box001/mesh22": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Floor1/Box001/mesh22/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Floor1/Object001/mesh23": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Floor1/Object001/mesh23/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Floor1/Object002/mesh24": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Floor1/Object002/mesh24/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Floor1/Object003/mesh25": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Floor1/Object003/mesh25/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Floor1/Object004/mesh26": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Floor1/Object004/mesh26/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (1)/box4": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (1)/box4/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (10)/box13": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (10)/box13/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (11)/box14": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (11)/box14/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (12)/box15": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (12)/box15/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (13)/box16": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (13)/box16/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (14)/box17": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (14)/box17/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (15)/box18": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (15)/box18/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (2)/box5": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (2)/box5/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (3)/box6": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (3)/box6/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (4)/box7": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (4)/box7/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (5)/box8": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (5)/box8/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (6)/box9": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (6)/box9/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (7)/box10": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (7)/box10/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (8)/box11": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (8)/box11/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (9)/box12": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col (9)/box12/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col/box3": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Inside_Metal_Stairs_Column (2)/Inside_Metal_Stairs_Column_LOD0/Col /col/box3/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Mail_HouseBaseGround (1)/Mail_HouseBaseGround_LOD02/box2": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Mail_HouseBaseGround (1)/Mail_HouseBaseGround_LOD02/box2/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Mail_HouseBaseGround/Mail_HouseBaseGround_LOD0/box": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Mail_HouseBaseGround/Mail_HouseBaseGround_LOD0/box/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_02/COL/Cube (1)/box45": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_02/COL/Cube (1)/box45/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_02/COL/Cube (2)/box46": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_02/COL/Cube (2)/box46/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_02/COL/Cube (3)/box47": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_02/COL/Cube (3)/box47/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_02/COL/Cube (4)/box48": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_02/COL/Cube (4)/box48/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_02/COL/Cube (5)/box49": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_02/COL/Cube (5)/box49/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_02/COL/Cube (6)/box50": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_02/COL/Cube (6)/box50/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_02/COL/Cube (7)/box51": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_02/COL/Cube (7)/box51/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_02/COL/Cube/box44": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_02/COL/Cube/box44/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_022/COL2/Cube (1)2/box53": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_022/COL2/Cube (1)2/box53/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_022/COL2/Cube (2)2/box54": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_022/COL2/Cube (2)2/box54/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_022/COL2/Cube (3)2/box55": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_022/COL2/Cube (3)2/box55/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_022/COL2/Cube (4)2/box56": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_022/COL2/Cube (4)2/box56/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_022/COL2/Cube (5)2/box57": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_022/COL2/Cube (5)2/box57/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_022/COL2/Cube (6)2/box58": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_022/COL2/Cube (6)2/box58/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_022/COL2/Cube (7)2/box59": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_022/COL2/Cube (7)2/box59/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_022/COL2/Cube2/box52": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_022/COL2/Cube2/box52/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_Groud/COL3/Cube (1)3/box61": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_Groud/COL3/Cube (1)3/box61/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_Groud/COL3/Cube3/box60": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_Groud/COL3/Cube3/box60/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_Groud2/COL4/Cube (1)4/box63": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_Groud2/COL4/Cube (1)4/box63/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_Groud2/COL4/Cube4/box62": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/scene_not_in_streamer/P_Road_Town_Groud2/COL4/Cube4/box62/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (1)6/box65": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (1)6/box65/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (10)/box73": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (10)/box73/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (11)/box74": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (11)/box74/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (12)/box75": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (12)/box75/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (13)/box76": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (13)/box76/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (14)/box77": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (14)/box77/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (15)/box78": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (15)/box78/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (16)/box79": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (16)/box79/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (17)/box80": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (17)/box80/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (18)/box81": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (18)/box81/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (2)6/box66": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (2)6/box66/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (3)6/box67": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (3)6/box67/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (4)6/box68": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (4)6/box68/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (6)/box69": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (6)/box69/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (7)/box70": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (7)/box70/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (8)/box71": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (8)/box71/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (9)/box72": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col (9)/box72/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col11/box64": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/OB_BLocks_Collision/Col FactoryBasement/Col11/box64/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/WaterZone/DamWater/waterland2/box87": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/WaterZone/DamWater/waterland2/box87/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/WaterZone/Sea/Ewall/box83": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/WaterZone/Sea/Ewall/box83/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/WaterZone/Sea/Nwall/box86": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/WaterZone/Sea/Nwall/box86/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/WaterZone/Sea/Swall/box85": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/WaterZone/Sea/Swall/box85/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/WaterZone/Sea/Wwall/box84": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/WaterZone/Sea/Wwall/box84/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:scene_not_in_streamer3/WaterZone/Sea/waterland/box82": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:scene_not_in_streamer3/WaterZone/Sea/waterland/box82/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

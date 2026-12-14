@@ -1,0 +1,217 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" uid="uid://bot5a6ogjh1nf" path="res://sigma_ui/atlas/SG_UI_Common_assets.png" id="1"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rwwwl"]
+content_margin_left = 18.0
+content_margin_top = 10.0
+content_margin_right = 18.0
+content_margin_bottom = 18.0
+texture = ExtResource("1")
+texture_margin_left = 7.0
+texture_margin_top = 7.0
+texture_margin_right = 9.0
+texture_margin_bottom = 9.0
+region_rect = Rect2(260, 467, 18, 18)
+modulate_color = Color(0.06, 0.07, 0.16, 0.96)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mtsmq"]
+content_margin_left = 16.0
+content_margin_top = 6.0
+content_margin_right = 8.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 6.0
+texture_margin_right = 6.0
+region_rect = Rect2(285, 425, 18, 56)
+modulate_color = Color(0.16, 0.42, 0.85, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yyv3r"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 14.0
+texture_margin_top = 13.0
+texture_margin_right = 15.0
+texture_margin_bottom = 16.0
+region_rect = Rect2(927, 321, 31, 33)
+modulate_color = Color(0.9, 0.25, 0.3, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x00c1"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 14.0
+texture_margin_top = 13.0
+texture_margin_right = 15.0
+texture_margin_bottom = 16.0
+region_rect = Rect2(927, 321, 31, 33)
+modulate_color = Color(0.7, 0.2, 0.25, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wnhn8"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 14.0
+texture_margin_top = 13.0
+texture_margin_right = 15.0
+texture_margin_bottom = 16.0
+region_rect = Rect2(927, 321, 31, 33)
+modulate_color = Color(1, 0.35, 0.4, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c1ch4"]
+atlas = ExtResource("1")
+region = Rect2(196, 369, 20, 20)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_phdeg"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hl2lk"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l7kv8"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6bxeu"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[node name="_Control_432" type="Control" unique_id=608773387]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1091370940]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0.03, 0.6)
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=828020575]
+custom_minimum_size = Vector2(560, 420)
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -280.0
+offset_top = -210.0
+offset_right = 280.0
+offset_bottom = 210.0
+scale = Vector2(0.85, 0.85)
+pivot_offset = Vector2(280, 210)
+theme_override_styles/panel = SubResource("StyleBoxTexture_rwwwl")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=1621670460]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="PanelContainer" type="PanelContainer" parent="PanelContainer/VBoxContainer" unique_id=1708424488]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_mtsmq")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/VBoxContainer/PanelContainer" unique_id=2068152105]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/PanelContainer/HBoxContainer" unique_id=407675074]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 24
+text = "CHAT"
+vertical_alignment = 1
+
+[node name="Tutup" type="Button" parent="PanelContainer/VBoxContainer/PanelContainer/HBoxContainer" unique_id=1159653167]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_yyv3r")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_x00c1")
+theme_override_styles/hover = SubResource("StyleBoxTexture_wnhn8")
+icon = SubResource("AtlasTexture_c1ch4")
+icon_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer" unique_id=515915018]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="ScrollContainer" type="ScrollContainer" parent="PanelContainer/VBoxContainer/VBoxContainer" unique_id=1753449740]
+custom_minimum_size = Vector2(520, 260)
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer" unique_id=1365112141]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="RichTextLabel" type="RichTextLabel" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=872768665]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 17
+bbcode_enabled = true
+text = "[color=#ffd94d]Sistem:[/color] Selamat datang di chat Sigma! Teman BOT satu regu ikut membalas."
+fit_content = true
+scroll_active = false
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer" unique_id=651140031]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="LineEdit" type="LineEdit" parent="PanelContainer/VBoxContainer/VBoxContainer/HBoxContainer" unique_id=1142380246]
+custom_minimum_size = Vector2(380, 46)
+layout_mode = 2
+placeholder_text = "Tulis pesan..."
+max_length = 80
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/HBoxContainer" unique_id=1725992102]
+custom_minimum_size = Vector2(120, 46)
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_phdeg")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_hl2lk")
+theme_override_styles/hover = SubResource("StyleBoxTexture_l7kv8")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_6bxeu")
+text = "KIRIM"

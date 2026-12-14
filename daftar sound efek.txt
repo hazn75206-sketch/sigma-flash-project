@@ -1,0 +1,4 @@
+1 efek munculnya pop up keluar
+SFX_UI_Click_Lobby_Popup
+2 popup klaim sesuatu
+SFX_UI_PopUp_Gain

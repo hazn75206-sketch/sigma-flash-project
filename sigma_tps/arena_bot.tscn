@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://bjfho33t0roa6" path="res://sigma_tps/arena_bot.gd" id="1"]
+
+[node name="ArenaBot" type="Node3D" unique_id=1011065858]
+script = ExtResource("1")

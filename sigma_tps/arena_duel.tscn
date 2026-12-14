@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://de3v8wys7x220" path="res://sigma_tps/arena_duel.gd" id="1"]
+
+[node name="ArenaDuel" type="Node3D" unique_id=239794016]
+script = ExtResource("1")

@@ -1,0 +1,2077 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://bl3qdkctlc2sn"
+path="res://.godot/imported/pulau_tunggu.glb-6c2ac5ea3d3b4dec043c9a71004fc4de.scn"
+
+[deps]
+
+source_file="res://sigma_tps/terjun/pulau_tunggu.glb"
+dest_files=["res://.godot/imported/pulau_tunggu.glb-6c2ac5ea3d3b4dec043c9a71004fc4de.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="pulau_tunggu"
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+mesh_library/create_categories_from_hierarchy=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"nodes": {
+"PATH:Scene/COL/Cube (1)/box154": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (1)/box154/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (10)/box163": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (10)/box163/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (11)/box164": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (11)/box164/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (12)/box165": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (12)/box165/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (13)/box166": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (13)/box166/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (14)/box167": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (14)/box167/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (15)/box175": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (15)/box175/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (19)/box168": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (19)/box168/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (2)/box155": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (2)/box155/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (20)/box169": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (20)/box169/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (21)/box170": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (21)/box170/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (22)/box171": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (22)/box171/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (23)/box172": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (23)/box172/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (24)/box173": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (24)/box173/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (25)/box174": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (25)/box174/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (3)/box156": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (3)/box156/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (4)/box157": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (4)/box157/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (5)/box158": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (5)/box158/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (6)/box159": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (6)/box159/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (7)/box160": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (7)/box160/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (8)/box161": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (8)/box161/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube (9)/box162": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube (9)/box162/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/COL/Cube/box153": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/COL/Cube/box153/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider001/box17": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider001/box17/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider002/box": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider002/box/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider003/box2": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider003/box2/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider004/box3": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider004/box3/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider005/box4": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider005/box4/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider006/box5": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider006/box5/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider007/box6": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider007/box6/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider008/box7": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider008/box7/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider009/box8": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider009/box8/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider010/box9": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider010/box9/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider011/box10": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider011/box10/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider012/box11": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider012/box11/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider013/box12": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider013/box12/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider014/box13": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider014/box13/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider015/box14": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider015/box14/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider016/box15": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider016/box15/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider017/box16": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider017/box16/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider018/box18": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider018/box18/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider019/box19": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider019/box19/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider020/cap40": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider020/cap40/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider021/cap": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider021/cap/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider022/cap39": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider022/cap39/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider023/cap38": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider023/cap38/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider024/cap37": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider024/cap37/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider025/cap36": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider025/cap36/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider026/cap35": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider026/cap35/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider027/cap34": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider027/cap34/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider028/cap33": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider028/cap33/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider029/cap32": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider029/cap32/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider030/cap31": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider030/cap31/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider031/cap30": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider031/cap30/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider032/cap29": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider032/cap29/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider033/cap28": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider033/cap28/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider034/cap27": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider034/cap27/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider035/cap26": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider035/cap26/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider036/cap25": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider036/cap25/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider037/cap24": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider037/cap24/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider038/cap23": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider038/cap23/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider039/cap22": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider039/cap22/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider040/cap21": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider040/cap21/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider041/cap20": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider041/cap20/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider042/cap19": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider042/cap19/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider043/cap18": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider043/cap18/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider044/cap17": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider044/cap17/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider045/cap16": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider045/cap16/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider046/cap15": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider046/cap15/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider047/cap14": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider047/cap14/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider048/cap13": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider048/cap13/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider049/cap12": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider049/cap12/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider050/cap11": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider050/cap11/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider051/cap10": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider051/cap10/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider052/cap9": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider052/cap9/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider053/cap8": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider053/cap8/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider054/cap7": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider054/cap7/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider055/cap6": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider055/cap6/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider056/cap5": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider056/cap5/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider057/cap4": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider057/cap4/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider058/cap3": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider058/cap3/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider059/cap2": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Base001/Col/Digitaluniverse_Base001_Collider059/cap2/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider001/box73": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider001/box73/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider002/box72": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider002/box72/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider003/box71": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider003/box71/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider004/box70": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider004/box70/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider005/box69": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider005/box69/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider006/box68": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider006/box68/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider007/box67": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider007/box67/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider008/box66": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider008/box66/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider009/box65": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider009/box65/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider010/box64": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider010/box64/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0100/cap57": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0100/cap57/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0101/cap56": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0101/cap56/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0102/cap55": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0102/cap55/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0103/cap54": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0103/cap54/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0104/cap53": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0104/cap53/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0105/cap52": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0105/cap52/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0106/cap51": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0106/cap51/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0107/cap50": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0107/cap50/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0108/cap49": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0108/cap49/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0109/cap48": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0109/cap48/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider011/box63": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider011/box63/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0110/cap47": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0110/cap47/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0111/cap46": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0111/cap46/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0112/cap45": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0112/cap45/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0113/cap44": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0113/cap44/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0114/cap43": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0114/cap43/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0115/cap42": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0115/cap42/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0116/cap41": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider0116/cap41/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider012/box62": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider012/box62/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider013/box61": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider013/box61/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider014/box60": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider014/box60/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider015/box59": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider015/box59/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider016/box58": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider016/box58/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider017/box57": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider017/box57/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider018/box56": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider018/box56/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider019/box55": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider019/box55/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider020/box54": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider020/box54/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider021/box53": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider021/box53/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider022/box52": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider022/box52/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider023/box51": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider023/box51/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider024/box50": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider024/box50/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider025/box49": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider025/box49/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider026/box48": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider026/box48/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider027/box47": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider027/box47/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider028/box46": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider028/box46/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider029/box45": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider029/box45/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider030/box44": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider030/box44/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider031/box43": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider031/box43/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider032/box42": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider032/box42/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider033/box41": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider033/box41/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider034/box40": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider034/box40/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider035/box39": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider035/box39/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider036/box38": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider036/box38/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider037/box37": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider037/box37/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider038/box36": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider038/box36/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider039/box35": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider039/box35/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider040/box34": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider040/box34/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider041/box33": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider041/box33/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider042/box32": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider042/box32/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider043/box31": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider043/box31/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider044/box30": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider044/box30/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider045/box29": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider045/box29/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider046/box28": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider046/box28/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider047/box27": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider047/box27/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider048/box26": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider048/box26/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider049/box25": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider049/box25/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider050/box24": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider050/box24/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider051/box23": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider051/box23/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider052/box22": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider052/box22/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider053/box21": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider053/box21/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider054/box20": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider054/box20/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider055/cap102": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider055/cap102/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider056/cap101": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider056/cap101/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider057/cap100": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider057/cap100/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider058/cap99": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider058/cap99/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider059/cap98": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider059/cap98/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider060/cap97": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider060/cap97/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider061/cap96": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider061/cap96/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider062/cap95": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider062/cap95/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider063/cap94": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider063/cap94/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider064/cap93": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider064/cap93/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider065/cap92": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider065/cap92/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider066/cap91": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider066/cap91/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider067/cap90": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider067/cap90/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider068/cap89": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider068/cap89/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider069/cap88": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider069/cap88/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider070/cap87": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider070/cap87/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider071/cap86": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider071/cap86/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider072/cap85": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider072/cap85/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider073/cap84": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider073/cap84/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider074/cap83": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider074/cap83/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider075/cap82": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider075/cap82/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider076/cap81": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider076/cap81/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider077/cap80": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider077/cap80/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider078/cap79": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider078/cap79/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider079/cap78": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider079/cap78/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider080/cap77": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider080/cap77/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider081/cap76": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider081/cap76/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider082/cap75": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider082/cap75/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider083/cap74": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider083/cap74/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider084/cap73": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider084/cap73/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider085/cap72": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider085/cap72/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider086/cap71": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider086/cap71/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider087/cap70": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider087/cap70/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider088/cap69": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider088/cap69/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider089/cap68": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider089/cap68/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider090/cap67": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider090/cap67/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider091/cap66": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider091/cap66/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider092/cap65": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider092/cap65/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider093/cap64": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider093/cap64/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider094/cap63": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider094/cap63/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider095/cap62": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider095/cap62/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider096/cap61": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider096/cap61/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider097/cap60": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider097/cap60/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider098/cap59": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider098/cap59/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider099/cap58": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform001/Col2/Digitaluniverse_Platform001_Collider099/cap58/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider001/cap125": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider001/cap125/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider002/cap126": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider002/cap126/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider003/cap124": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider003/cap124/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider004/cap122": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider004/cap122/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider005/cap123": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider005/cap123/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider006/cap130": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider006/cap130/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider007/cap131": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider007/cap131/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider008/cap129": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider008/cap129/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider009/cap127": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider009/cap127/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider010/cap128": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider010/cap128/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider011/cap121": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider011/cap121/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider012/cap114": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider012/cap114/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider013/cap115": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider013/cap115/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider014/cap113": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider014/cap113/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider015/cap111": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider015/cap111/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider016/cap112": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider016/cap112/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider017/cap119": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider017/cap119/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider018/cap120": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider018/cap120/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider019/cap118": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider019/cap118/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider020/cap116": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider020/cap116/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider021/cap117": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider021/cap117/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider022/box119": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider022/box119/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider023/box120": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider023/box120/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider024/box118": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider024/box118/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider025/box116": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider025/box116/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider026/box117": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider026/box117/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider027/box88": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider027/box88/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider028/box109": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider028/box109/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider029/box103": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider029/box103/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider030/box121": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider030/box121/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider031/box110": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider031/box110/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider032/cap136": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider032/cap136/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider033/cap135": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider033/cap135/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider034/cap137": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider034/cap137/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider035/cap134": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider035/cap134/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider036/cap132": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider036/cap132/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider037/cap133": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider037/cap133/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider038/box114": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider038/box114/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider039/box115": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider039/box115/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider040/box113": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider040/box113/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider041/box111": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider041/box111/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider042/box112": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider042/box112/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider043/cap103": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider043/cap103/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider044/box87": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider044/box87/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider045/box123": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider045/box123/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider046/box86": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider046/box86/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider047/box84": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider047/box84/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider048/box85": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider048/box85/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider049/box92": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider049/box92/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider050/box93": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider050/box93/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider051/box91": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider051/box91/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider052/box89": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider052/box89/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider053/box90": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider053/box90/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider054/box83": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider054/box83/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider055/box76": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider055/box76/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider056/box77": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider056/box77/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider057/box75": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider057/box75/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider058/box74": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider058/box74/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider059/cap104": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider059/cap104/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider060/box81": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider060/box81/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider061/box82": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider061/box82/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider062/box80": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider062/box80/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider063/box78": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider063/box78/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider064/box79": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider064/box79/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider065/box108": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider065/box108/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider066/cap105": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider066/cap105/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider067/box107": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider067/box107/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider068/box105": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider068/box105/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider069/box106": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider069/box106/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider070/cap109": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider070/cap109/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider071/cap110": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider071/cap110/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider072/cap108": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider072/cap108/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider073/cap106": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider073/cap106/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider074/cap107": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider074/cap107/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider075/box104": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider075/box104/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider076/box97": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider076/box97/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider077/box98": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider077/box98/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider078/box96": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider078/box96/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider079/box94": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider079/box94/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider080/box95": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider080/box95/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider081/box102": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider081/box102/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider082/box122": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider082/box122/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider083/box101": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider083/box101/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider084/box99": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider084/box99/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider085/box100": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform002/Col3/Digitaluniverse_Platform002_Collider085/box100/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider001/box124": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider001/box124/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider002/box125": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider002/box125/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider003/box126": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider003/box126/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider004/box127": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider004/box127/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider005/box128": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider005/box128/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider006/box129": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider006/box129/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider007/box130": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider007/box130/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider008/box131": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider008/box131/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider009/box132": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider009/box132/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider010/box133": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider010/box133/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider011/box134": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider011/box134/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider012/box135": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider012/box135/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider013/box136": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider013/box136/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider014/box137": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider014/box137/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider015/box138": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider015/box138/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider016/box139": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider016/box139/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider017/box140": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider017/box140/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider018/box141": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider018/box141/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider019/box142": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider019/box142/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider020/box143": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider020/box143/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider021/box144": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider021/box144/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider022/cap138": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Platform003/Col4/Digitaluniverse_Platform003_Collider022/cap138/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider001/cap163": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider001/cap163/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider002/cap162": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider002/cap162/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider003/cap161": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider003/cap161/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider004/cap160": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider004/cap160/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider005/cap159": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider005/cap159/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider006/cap158": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider006/cap158/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider007/cap157": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider007/cap157/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider008/cap156": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider008/cap156/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider009/cap155": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider009/cap155/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider010/cap154": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider010/cap154/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider011/cap153": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider011/cap153/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider012/cap152": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider012/cap152/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider013/cap151": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider013/cap151/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider014/cap150": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider014/cap150/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider015/cap149": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider015/cap149/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider016/cap148": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider016/cap148/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider017/cap147": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider017/cap147/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider018/cap146": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider018/cap146/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider019/cap145": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider019/cap145/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider020/cap144": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider020/cap144/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider021/cap143": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider021/cap143/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider022/cap142": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider022/cap142/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider023/cap141": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider023/cap141/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider024/cap140": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider024/cap140/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider025/cap139": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider025/cap139/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider026/box152": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider026/box152/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider027/box151": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider027/box151/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider028/box150": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider028/box150/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider029/box149": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider029/box149/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider030/box148": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider030/box148/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider031/box147": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider031/box147/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider032/box146": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider032/box146/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider033/box145": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:Scene/Digitaluniverse_Shelf001/Col5/Digitaluniverse_Shelf001_Collider033/box145/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=0

@@ -1,0 +1,739 @@
+{
+ "map": "BombMap03",
+ "zona_ai": [],
+ "mode": {
+  "latihan_bot": [
+   {
+    "nama": "BotSpawnPoint (6)",
+    "grup": "PlayerBotSpawnPoints 10003",
+    "pos": [
+     29.61,
+     13.88,
+     6.03
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (4)",
+    "grup": "PlayerBotSpawnPoints 10003",
+    "pos": [
+     20.56,
+     13.88,
+     19.15
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (1)",
+    "grup": "PlayerBotSpawnPoints 10001",
+    "pos": [
+     9.72,
+     13.54,
+     -31.95
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (7)",
+    "grup": "PlayerBotSpawnPoints 10003",
+    "pos": [
+     33.98,
+     13.88,
+     13.71
+    ]
+   },
+   {
+    "nama": "PlayerBotSpawnPoints 10003",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     27.27,
+     13.88,
+     10.11
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint",
+    "grup": "PlayerBotSpawnPoints 10001",
+    "pos": [
+     12.77,
+     13.54,
+     -32.76
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint",
+    "grup": "PlayerBotSpawnPoints 10002",
+    "pos": [
+     38.5,
+     13.54,
+     -36.45
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (1)",
+    "grup": "PlayerBotSpawnPoints 10002",
+    "pos": [
+     38.15,
+     13.54,
+     -38.82
+    ]
+   },
+   {
+    "nama": "SpawnAreaFences",
+    "grup": "scene_streamer",
+    "pos": [
+     16.54,
+     8.77,
+     777.17
+    ]
+   },
+   {
+    "nama": "PlayerBotSpawnPoints 10001",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     12.57,
+     13.54,
+     -31.57
+    ]
+   },
+   {
+    "nama": "PlayerBotSpawnPoints 10004",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     47.38,
+     13.54,
+     -34.66
+    ]
+   },
+   {
+    "nama": "Spawner",
+    "grup": "GameZoneInfo",
+    "pos": [
+     -9.3,
+     16.7,
+     -1.4
+    ]
+   },
+   {
+    "nama": "PlayerTeam1SpawnPoints",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     7.9,
+     16.81,
+     9.8
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (2)",
+    "grup": "PlayerBotSpawnPoints 10002",
+    "pos": [
+     37.86,
+     13.54,
+     -33.71
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (8)",
+    "grup": "PlayerBotSpawnPoints 10003",
+    "pos": [
+     16.88,
+     15.19,
+     6.97
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (9)",
+    "grup": "PlayerBotSpawnPoints 10003",
+    "pos": [
+     24.5,
+     13.88,
+     -0.7
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (1)",
+    "grup": "PlayerBotSpawnPoints 10004",
+    "pos": [
+     44.0,
+     13.54,
+     -38.82
+    ]
+   },
+   {
+    "nama": "PlayerSpawnPoints",
+    "grup": "Spawner",
+    "pos": [
+     7.9,
+     16.81,
+     9.8
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (2)",
+    "grup": "PlayerBotSpawnPoints 10004",
+    "pos": [
+     43.71,
+     13.54,
+     -33.71
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (2)",
+    "grup": "PlayerBotSpawnPoints 10001",
+    "pos": [
+     6.27,
+     13.54,
+     -32.69
+    ]
+   },
+   {
+    "nama": "Points",
+    "grup": "PlayerTeam1SpawnPoints",
+    "pos": [
+     7.9,
+     23.21,
+     9.8
+    ]
+   },
+   {
+    "nama": "PlayerBotSpawnPoints 10002",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     41.53,
+     13.54,
+     -34.66
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint",
+    "grup": "PlayerBotSpawnPoints 10004",
+    "pos": [
+     44.35,
+     13.54,
+     -36.45
+    ]
+   },
+   {
+    "nama": "PlayerSpawnPoint",
+    "grup": "Team_A",
+    "pos": [
+     25.95,
+     13.96,
+     -15.99
+    ]
+   }
+  ],
+  "latihan_bot_2": [
+   {
+    "nama": "SavePoint104",
+    "grup": "Spawner",
+    "pos": [
+     7.9,
+     16.81,
+     9.8
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (6)",
+    "grup": "RangeBotSpawnPoints 10003",
+    "pos": [
+     27.46,
+     13.4,
+     1.86
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (2)",
+    "grup": "PlayerBotSpawnPoints 10012",
+    "pos": [
+     24.21,
+     13.25,
+     -37.4
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint",
+    "grup": "RangeBotSpawnPoints 10003",
+    "pos": [
+     26.16,
+     13.4,
+     3.17
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (1)",
+    "grup": "PlayerBotSpawnPoints 10023",
+    "pos": [
+     34.99,
+     13.25,
+     -27.86
+    ]
+   },
+   {
+    "nama": "PlayerBotSpawnPoints 10032",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (4)",
+    "grup": "RangeBotSpawnPoints 10003",
+    "pos": [
+     25.51,
+     13.4,
+     5.71
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (1)",
+    "grup": "RangeBotSpawnPoints 10044",
+    "pos": [
+     28.7,
+     13.5,
+     -2.64
+    ]
+   },
+   {
+    "nama": "SavePoint103",
+    "grup": "Spawner",
+    "pos": [
+     7.9,
+     16.81,
+     9.8
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (7)",
+    "grup": "RangeBotSpawnPoints 10003",
+    "pos": [
+     26.88,
+     13.4,
+     5.36
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (1)",
+    "grup": "PlayerBotSpawnPoints 10033",
+    "pos": [
+     40.51,
+     13.25,
+     -23.34
+    ]
+   },
+   {
+    "nama": "PlayerBotSpawnPoints 10033",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (1)",
+    "grup": "RangeBotSpawnPoints 10003",
+    "pos": [
+     24.2,
+     13.4,
+     5.6
+    ]
+   },
+   {
+    "nama": "PlayerBotSpawnPoints 10022",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nama": "savepoint",
+    "grup": "SavePoint102",
+    "pos": [
+     23.3,
+     13.54,
+     -35.81
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (1)",
+    "grup": "PlayerBotSpawnPoints 10013",
+    "pos": [
+     30.62,
+     13.25,
+     -34.4
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (2)",
+    "grup": "RangeBotSpawnPoints 10003",
+    "pos": [
+     22.17,
+     13.4,
+     5.64
+    ]
+   },
+   {
+    "nama": "savepoint",
+    "grup": "SavePoint104",
+    "pos": [
+     12.52,
+     13.24,
+     -11.67
+    ]
+   },
+   {
+    "nama": "RangeBotSpawnPoints 10003",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (1)",
+    "grup": "RangeBotSpawnPoints 10041",
+    "pos": [
+     24.94,
+     13.5,
+     1.22
+    ]
+   },
+   {
+    "nama": "RangeBotSpawnPoints 10042",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint",
+    "grup": "PlayerBotSpawnPoints 10011",
+    "pos": [
+     24.74,
+     13.33,
+     -33.29
+    ]
+   },
+   {
+    "nama": "SpawnAreaFences",
+    "grup": "scene_streamer",
+    "pos": [
+     16.54,
+     8.77,
+     777.17
+    ]
+   },
+   {
+    "nama": "RangeBotSpawnPoints 10043",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nama": "PlayerBotSpawnPoints 10011",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nama": "RangeBotSpawnPoints 10044",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nama": "PlayerBotSpawnPoints 10031",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nama": "PlayerBotSpawnPoints 10013",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nama": "RangeBotSpawnPoints 10041",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint",
+    "grup": "PlayerBotSpawnPoints 10032",
+    "pos": [
+     40.51,
+     13.25,
+     -27.34
+    ]
+   },
+   {
+    "nama": "savepoint",
+    "grup": "SavePoint103",
+    "pos": [
+     25.38,
+     13.54,
+     -15.38
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (1)",
+    "grup": "RangeBotSpawnPoints 10043",
+    "pos": [
+     20.94,
+     13.5,
+     2.83
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (1)",
+    "grup": "RangeBotSpawnPoints 10044",
+    "pos": [
+     34.18,
+     13.5,
+     -0.3
+    ]
+   },
+   {
+    "nama": "Spawner",
+    "grup": "GameZoneInfo",
+    "pos": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nama": "PlayerTeam1SpawnPoints",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     9.83,
+     13.45,
+     -60.44
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (2)",
+    "grup": "PlayerBotSpawnPoints 10021",
+    "pos": [
+     34.99,
+     13.25,
+     -31.66
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (8)",
+    "grup": "RangeBotSpawnPoints 10003",
+    "pos": [
+     23.34,
+     13.4,
+     1.65
+    ]
+   },
+   {
+    "nama": "PlayerBotSpawnPoints 10023",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (1)",
+    "grup": "RangeBotSpawnPoints 10043",
+    "pos": [
+     26.94,
+     13.5,
+     -0.09
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (9)",
+    "grup": "RangeBotSpawnPoints 10003",
+    "pos": [
+     26.15,
+     13.4,
+     1.62
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (1)",
+    "grup": "RangeBotSpawnPoints 10043",
+    "pos": [
+     28.94,
+     13.5,
+     2.83
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (1)",
+    "grup": "RangeBotSpawnPoints 10043",
+    "pos": [
+     22.94,
+     13.5,
+     0.01
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (1)",
+    "grup": "RangeBotSpawnPoints 10043",
+    "pos": [
+     24.94,
+     13.5,
+     3.74
+    ]
+   },
+   {
+    "nama": "PlayerSpawnPoints",
+    "grup": "Spawner",
+    "pos": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (1)",
+    "grup": "RangeBotSpawnPoints 10044",
+    "pos": [
+     30.09,
+     13.5,
+     3.47
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (2)",
+    "grup": "PlayerBotSpawnPoints 10031",
+    "pos": [
+     40.51,
+     13.25,
+     -31.34
+    ]
+   },
+   {
+    "nama": "SavePoint102",
+    "grup": "Spawner",
+    "pos": [
+     7.9,
+     16.81,
+     9.8
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint",
+    "grup": "PlayerBotSpawnPoints 10022",
+    "pos": [
+     34.99,
+     13.25,
+     -28.66
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (1)",
+    "grup": "RangeBotSpawnPoints 10042",
+    "pos": [
+     24.35,
+     13.5,
+     1.68
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (5)",
+    "grup": "RangeBotSpawnPoints 10003",
+    "pos": [
+     24.86,
+     13.4,
+     2.17
+    ]
+   },
+   {
+    "nama": "PlayerBotSpawnPoints 10012",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nama": "Points",
+    "grup": "PlayerTeam1SpawnPoints",
+    "pos": [
+     9.83,
+     13.45,
+     -60.44
+    ]
+   },
+   {
+    "nama": "PlayerBotSpawnPoints 10021",
+    "grup": "PlayerSpawnPoints",
+    "pos": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nama": "SavePoint101",
+    "grup": "Spawner",
+    "pos": [
+     7.9,
+     16.81,
+     9.8
+    ]
+   },
+   {
+    "nama": "savepoint",
+    "grup": "SavePoint101",
+    "pos": [
+     8.99,
+     13.84,
+     -50.87
+    ]
+   },
+   {
+    "nama": "BotSpawnPoint (3)",
+    "grup": "RangeBotSpawnPoints 10003",
+    "pos": [
+     21.9,
+     13.4,
+     3.99
+    ]
+   },
+   {
+    "nama": "PlayerSpawnPoint",
+    "grup": "Team_A",
+    "pos": [
+     9.83,
+     13.45,
+     -60.44
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,3612 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://dckjfxbavcpi3"
+path="res://.godot/imported/duel_peta.glb-4555b0eafec74b1e9d9d7487ea79489a.scn"
+
+[deps]
+
+source_file="res://sigma_duel/duel_peta.glb"
+dest_files=["res://.godot/imported/duel_peta.glb-4555b0eafec74b1e9d9d7487ea79489a.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="duel_peta"
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+mesh_library/create_categories_from_hierarchy=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"meshes": {
+"duel_peta_PVP_RiverTown_Bridge_01_LOD0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 2,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"duel_peta_PVP_RiverTown_Building_05_A_LOD0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 2,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"duel_peta_PVP_RiverTown_Building_05_A_LOD0_029": {
+"generate/lightmap_uv": 0,
+"generate/lods": 2,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"duel_peta_PVP_RiverTown_Building_A_LOD0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 2,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"duel_peta_PVP_RiverTown_Glass_LOD0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 2,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"duel_peta_PVP_RiverTown_Ground_02_B_LOD0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 2,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"duel_peta_PVP_RiverTown_Ground_03_LOD0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 2,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"duel_peta_PVP_RiverTown_Ground_03_LOD0_029": {
+"generate/lightmap_uv": 0,
+"generate/lods": 2,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"duel_peta_PVP_RiverTown_Pipeline_01_LOD0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 2,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"duel_peta_PVP_RiverTown_Plate_01": {
+"generate/lightmap_uv": 0,
+"generate/lods": 2,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"duel_peta_PVP_RiverTown_Plate_01_008": {
+"generate/lightmap_uv": 0,
+"generate/lods": 2,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"duel_peta_PVP_RiverTown_Plate_01_010": {
+"generate/lightmap_uv": 0,
+"generate/lods": 2,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+},
+"duel_peta_PVP_RiverTown_Plate_01_029": {
+"generate/lightmap_uv": 0,
+"generate/lods": 2,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+}
+},
+"nodes": {
+"PATH:LS_x7_z-4/L_BounceTire_fixed (2)/Tire_01/mesh24": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_BounceTire_fixed (2)/Tire_01/mesh24/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_01/PVP_RiverTown_Box_01/Col20/Col (1)9/box91": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_01/PVP_RiverTown_Box_01/Col20/Col (1)9/box91/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_01/PVP_RiverTown_Box_01/Col20/Col (2)8/box92": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_01/PVP_RiverTown_Box_01/Col20/Col (2)8/box92/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_01/PVP_RiverTown_Box_01/Col20/Col (3)7/box93": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_01/PVP_RiverTown_Box_01/Col20/Col (3)7/box93/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_01/PVP_RiverTown_Box_01/Col20/Col (4)6/box94": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_01/PVP_RiverTown_Box_01/Col20/Col (4)6/box94/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_01/PVP_RiverTown_Box_01/Col20/Col (5)6/box95": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_01/PVP_RiverTown_Box_01/Col20/Col (5)6/box95/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_01/PVP_RiverTown_Box_01/Col20/Col (6)6/box96": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_01/PVP_RiverTown_Box_01/Col20/Col (6)6/box96/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_01/PVP_RiverTown_Box_01/Col20/Col21/box90": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_01/PVP_RiverTown_Box_01/Col20/Col21/box90/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (1)6/box51": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (1)6/box51/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (10)4/box60": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (10)4/box60/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (11)3/box61": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (11)3/box61/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (12)2/box62": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (12)2/box62/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (13)2/box63": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (13)2/box63/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (14)/box64": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (14)/box64/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (15)/mesh2": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (15)/mesh2/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (16)2/mesh3": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (16)2/mesh3/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (17)2/mesh4": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (17)2/mesh4/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (18)2/mesh5": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (18)2/mesh5/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (19)/mesh6": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (19)/mesh6/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (2)5/box52": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (2)5/box52/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (20)2/mesh7": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (20)2/mesh7/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (21)2/mesh8": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (21)2/mesh8/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (3)4/box53": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (3)4/box53/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (4)4/box54": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (4)4/box54/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (5)4/box55": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (5)4/box55/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (6)4/box56": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (6)4/box56/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (7)5/box57": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (7)5/box57/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (8)4/box58": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (8)4/box58/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (9)4/box59": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col (9)4/box59/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col10/box50": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col10/box50/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col11/mesh": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col11/mesh/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col9/box49": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Box_04 (5)/PVP_RiverTown_Box_04/Col8/Col9/box49/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (1)19/box389": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (1)19/box389/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (10)13/box398": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (10)13/box398/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (2)18/box390": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (2)18/box390/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (3)17/box391": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (3)17/box391/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (4)15/box392": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (4)15/box392/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (5)14/box393": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (5)14/box393/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (6)14/box394": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (6)14/box394/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (7)14/box395": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (7)14/box395/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (8)13/box396": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (8)13/box396/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (9)13/box397": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col (9)13/box397/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col70/box388": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_01/PVP_RiverTown_Bridge_01/Col69/Col70/box388/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (1)21/box424": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (1)21/box424/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (10)15/box433": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (10)15/box433/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (11)13/box434": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (11)13/box434/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (12)12/box435": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (12)12/box435/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (13)12/box436": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (13)12/box436/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (14)12/box437": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (14)12/box437/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (15)12/box438": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (15)12/box438/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (16)13/box439": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (16)13/box439/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (17)13/box440": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (17)13/box440/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (2)20/box425": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (2)20/box425/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (3)19/box426": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (3)19/box426/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (4)17/box427": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (4)17/box427/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (5)16/box428": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (5)16/box428/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (6)16/box429": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (6)16/box429/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (7)16/box430": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (7)16/box430/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (8)15/box431": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (8)15/box431/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (9)15/box432": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col (9)15/box432/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col75/box423": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Bridge_02/PVP_RiverTown_Bridge_02/Col74/Col75/box423/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (1)12/box148": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (1)12/box148/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (10)7/box157": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (10)7/box157/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (11)6/box158": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (11)6/box158/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (12)5/box159": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (12)5/box159/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (13)5/box160": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (13)5/box160/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (14)5/box161": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (14)5/box161/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (15)5/box162": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (15)5/box162/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (16)6/box163": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (16)6/box163/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (17)6/box164": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (17)6/box164/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (18)5/box165": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (18)5/box165/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (19)4/box166": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (19)4/box166/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (2)11/box149": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (2)11/box149/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (20)5/box167": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (20)5/box167/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (21)4/box168": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (21)4/box168/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (22)3/box169": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (22)3/box169/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (23)3/box170": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (23)3/box170/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (24)2/box171": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (24)2/box171/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (25)2/box172": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (25)2/box172/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (26)2/box173": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (26)2/box173/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (27)2/box174": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (27)2/box174/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (28)2/box175": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (28)2/box175/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (29)2/box176": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (29)2/box176/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (3)10/box150": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (3)10/box150/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (30)2/box177": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (30)2/box177/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (31)2/box178": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (31)2/box178/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (32)2/box179": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (32)2/box179/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (33)2/box180": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (33)2/box180/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (34)2/box181": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (34)2/box181/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (35)2/box182": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (35)2/box182/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (36)2/box183": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (36)2/box183/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (37)/box184": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (37)/box184/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (38)/box185": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (38)/box185/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (39)/box186": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (39)/box186/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (4)8/box151": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (4)8/box151/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (40)/box187": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (40)/box187/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (5)8/box152": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (5)8/box152/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (6)8/box153": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (6)8/box153/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (7)8/box154": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (7)8/box154/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (8)7/box155": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (8)7/box155/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (9)7/box156": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col (9)7/box156/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col29/box147": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building/PVP_RiverTown_Building/Col28/Col29/box147/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (1)13/box189": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (1)13/box189/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (10)8/box198": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (10)8/box198/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (11)7/box199": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (11)7/box199/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (12)6/box200": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (12)6/box200/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (13)6/box201": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (13)6/box201/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (14)6/box202": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (14)6/box202/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (15)6/box203": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (15)6/box203/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (16)7/box204": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (16)7/box204/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (17)7/box205": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (17)7/box205/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (18)6/box206": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (18)6/box206/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (19)5/box207": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (19)5/box207/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (2)12/box190": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (2)12/box190/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (20)6/box208": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (20)6/box208/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (21)5/box209": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (21)5/box209/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (22)4/box210": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (22)4/box210/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (23)4/box211": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (23)4/box211/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (24)3/box212": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (24)3/box212/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (25)3/box213": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (25)3/box213/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (26)3/box214": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (26)3/box214/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (27)3/box215": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (27)3/box215/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (28)3/box216": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (28)3/box216/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (29)3/box217": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (29)3/box217/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (3)11/box191": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (3)11/box191/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (30)3/box218": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (30)3/box218/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (31)3/box219": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (31)3/box219/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (32)3/box220": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (32)3/box220/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (33)3/box221": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (33)3/box221/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (34)3/box222": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (34)3/box222/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (35)3/box223": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (35)3/box223/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (36)3/box224": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (36)3/box224/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (37)2/box225": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (37)2/box225/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (38)2/box226": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (38)2/box226/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (39)2/box227": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (39)2/box227/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (4)9/box192": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (4)9/box192/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (40)2/box228": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (40)2/box228/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (41)/box229": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (41)/box229/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (42)/box230": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (42)/box230/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (43)/box231": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (43)/box231/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (44)/box232": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (44)/box232/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (45)/box233": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (45)/box233/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (46)/box234": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (46)/box234/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (47)/box235": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (47)/box235/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (48)/box236": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (48)/box236/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (49)/box237": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (49)/box237/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (5)9/box193": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (5)9/box193/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (50)/box238": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (50)/box238/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (51)/box239": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (51)/box239/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (52)/box240": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (52)/box240/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (53)/box241": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (53)/box241/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (54)/box242": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (54)/box242/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (55)/box243": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (55)/box243/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (56)/box244": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (56)/box244/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (57)/box245": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (57)/box245/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (58)/box246": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (58)/box246/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (59)/box247": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (59)/box247/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (6)9/box194": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (6)9/box194/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (60)/box248": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (60)/box248/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (61)/box249": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (61)/box249/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (62)/box250": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (62)/box250/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (63)/box251": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (63)/box251/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (64)/box252": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (64)/box252/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (7)9/box195": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (7)9/box195/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (8)8/box196": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (8)8/box196/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (9)8/box197": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col (9)8/box197/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col31/box188": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_01/PVP_RiverTown_Building_01/Col30/Col31/box188/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_02/PVP_RiverTown_Building_02/Col32/Col33/mesh9": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_02/PVP_RiverTown_Building_02/Col32/Col33/mesh9/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_02/PVP_RiverTown_Building_02/Col32/Col34/box253": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_02/PVP_RiverTown_Building_02/Col32/Col34/box253/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (1)14/box255": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (1)14/box255/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (10)9/box264": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (10)9/box264/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (11)8/box265": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (11)8/box265/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (12)7/box266": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (12)7/box266/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (13)7/box267": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (13)7/box267/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (14)7/box268": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (14)7/box268/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (15)7/box269": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (15)7/box269/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (16)8/box270": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (16)8/box270/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (17)8/box271": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (17)8/box271/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (18)7/box272": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (18)7/box272/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (19)6/box273": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (19)6/box273/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (2)13/box256": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (2)13/box256/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (20)7/box274": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (20)7/box274/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (21)6/box275": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (21)6/box275/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (22)5/box276": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (22)5/box276/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (23)5/box277": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (23)5/box277/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (3)12/box257": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (3)12/box257/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (4)10/box258": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (4)10/box258/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (5)10/box259": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (5)10/box259/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (6)10/box260": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (6)10/box260/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (7)10/box261": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (7)10/box261/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (8)9/box262": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (8)9/box262/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (9)9/box263": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col (9)9/box263/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col36/box254": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_03/PVP_RiverTown_Building_03/Col35/Col36/box254/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (1)15/box279": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (1)15/box279/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (10)10/box288": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (10)10/box288/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (11)9/box289": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (11)9/box289/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (12)8/box290": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (12)8/box290/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (13)8/box291": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (13)8/box291/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (14)8/box292": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (14)8/box292/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (15)8/box293": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (15)8/box293/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (16)9/box294": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (16)9/box294/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (17)9/box295": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (17)9/box295/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (18)8/box296": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (18)8/box296/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (19)7/box297": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (19)7/box297/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (2)14/box280": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (2)14/box280/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (20)8/box298": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (20)8/box298/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (21)7/box299": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (21)7/box299/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (22)6/box300": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (22)6/box300/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (23)6/box301": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (23)6/box301/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (24)4/box302": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (24)4/box302/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (25)4/box303": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (25)4/box303/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (26)4/box304": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (26)4/box304/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (27)4/box305": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (27)4/box305/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (28)4/box306": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (28)4/box306/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (29)4/box307": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (29)4/box307/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (3)13/box281": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (3)13/box281/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (30)4/box308": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (30)4/box308/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (31)4/box309": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (31)4/box309/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (32)4/box310": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (32)4/box310/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (33)4/box311": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (33)4/box311/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (4)11/box282": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (4)11/box282/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (5)11/box283": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (5)11/box283/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (6)11/box284": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (6)11/box284/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (7)11/box285": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (7)11/box285/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (8)10/box286": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (8)10/box286/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (9)10/box287": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col (9)10/box287/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col38/box278": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_04_01/Col37/Col38/box278/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (1)10/box99": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (1)10/box99/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (1)11/box131": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (1)11/box131/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (10)6/box108": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (10)6/box108/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (11)5/box109": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (11)5/box109/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (12)4/box110": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (12)4/box110/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (13)4/box111": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (13)4/box111/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (14)3/box112": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (14)3/box112/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (14)4/box134": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (14)4/box134/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (15)3/box113": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (15)3/box113/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (15)4/box135": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (15)4/box135/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (16)4/box114": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (16)4/box114/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (16)5/box136": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (16)5/box136/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (17)4/box115": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (17)4/box115/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (17)5/box137": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (17)5/box137/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (18)3/box116": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (18)3/box116/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (18)4/box138": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (18)4/box138/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (19)2/box117": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (19)2/box117/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (19)3/box139": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (19)3/box139/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (2)10/box132": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (2)10/box132/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (2)9/box100": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (2)9/box100/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (20)3/box118": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (20)3/box118/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (20)4/box140": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (20)4/box140/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (21)3/box141": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (21)3/box141/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (22)2/box142": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (22)2/box142/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (23)2/box143": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (23)2/box143/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (24)/box144": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (24)/box144/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (25)/box121": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (25)/box121/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (26)/box122": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (26)/box122/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (27)/box123": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (27)/box123/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (28)/box124": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (28)/box124/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (29)/box125": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (29)/box125/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (3)8/box101": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (3)8/box101/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (3)9/box133": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (3)9/box133/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (30)/box126": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (30)/box126/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (31)/box127": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (31)/box127/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (32)/box128": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (32)/box128/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (33)/box129": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (33)/box129/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (34)/box130": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (34)/box130/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (35)/box145": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (35)/box145/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (36)/box146": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (36)/box146/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (4)7/box102": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (4)7/box102/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (5)7/box103": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (5)7/box103/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (6)7/box104": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (6)7/box104/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (7)7/box105": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (7)7/box105/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (8)6/box106": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (8)6/box106/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (9)6/box107": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col (9)6/box107/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col25/box98": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col25/box98/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col26/box119": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col26/box119/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col27/box120": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_05/Col24/Col27/box120/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (1)20/box400": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (1)20/box400/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (10)14/box410": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (10)14/box410/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (11)12/box411": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (11)12/box411/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (12)11/box412": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (12)11/box412/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (13)11/box413": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (13)11/box413/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (14)11/box414": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (14)11/box414/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (15)11/box415": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (15)11/box415/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (16)12/box416": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (16)12/box416/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (17)12/box417": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (17)12/box417/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (18)11/box418": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (18)11/box418/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (19)10/box419": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (19)10/box419/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (2)19/box401": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (2)19/box401/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (20)11/box420": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (20)11/box420/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (21)10/box421": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (21)10/box421/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (22)9/box422": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (22)9/box422/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (3)18/box402": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (3)18/box402/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (4)16/box404": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (4)16/box404/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (5)15/box405": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (5)15/box405/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (6)15/box406": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (6)15/box406/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (7)15/box407": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (7)15/box407/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (8)14/box408": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (8)14/box408/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (9)14/box409": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col (9)14/box409/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col72/box399": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col72/box399/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col73/box403": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_06/PVP_RiverTown_Building_06/Col71/Col73/box403/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_07/PVP_RiverTown_Building_07/Col39/Col40/box312": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Building_07/PVP_RiverTown_Building_07/Col39/Col40/box312/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ceiling/PVP_RiverTown_Ceiling/Col41/Col (1)16/box314": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ceiling/PVP_RiverTown_Ceiling/Col41/Col (1)16/box314/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ceiling/PVP_RiverTown_Ceiling/Col41/Col (2)15/box315": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ceiling/PVP_RiverTown_Ceiling/Col41/Col (2)15/box315/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ceiling/PVP_RiverTown_Ceiling/Col41/Col (3)14/box316": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ceiling/PVP_RiverTown_Ceiling/Col41/Col (3)14/box316/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ceiling/PVP_RiverTown_Ceiling/Col41/Col (4)12/box317": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ceiling/PVP_RiverTown_Ceiling/Col41/Col (4)12/box317/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ceiling/PVP_RiverTown_Ceiling/Col41/Col42/box313": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ceiling/PVP_RiverTown_Ceiling/Col41/Col42/box313/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (1)2/box2": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (1)2/box2/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (10)/box6": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (10)/box6/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (11)/box7": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (11)/box7/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (12)/box8": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (12)/box8/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (13)/box9": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (13)/box9/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (2)/box10": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (2)/box10/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (7)/box3": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (7)/box3/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (8)/box4": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (8)/box4/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (9)/box5": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col (9)/box5/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col/box": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_01_01/Col (1)/Col/box/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (1)4/box20": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (1)4/box20/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (10)2/box35": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (10)2/box35/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (11)2/box29": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (11)2/box29/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (16)/box31": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (16)/box31/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (17)/box36": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (17)/box36/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (18)/box37": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (18)/box37/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (2)3/box28": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (2)3/box28/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (20)/box32": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (20)/box32/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (21)/box33": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (21)/box33/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (22)/box30": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (22)/box30/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (23)/box34": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (23)/box34/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (3)2/box21": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (3)2/box21/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (4)2/box22": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (4)2/box22/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (5)2/box23": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (5)2/box23/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (6)2/box24": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (6)2/box24/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (7)3/box25": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (7)3/box25/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (8)2/box26": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (8)2/box26/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (9)2/box27": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col (9)2/box27/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col5/box19": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_02/PVP_RiverTown_Ground_02/Col4/Col5/box19/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_03/PVP_RiverTown_Ground_03/Col2/Col (1)3/box12": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_03/PVP_RiverTown_Ground_03/Col2/Col (1)3/box12/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_03/PVP_RiverTown_Ground_03/Col2/Col (2)2/box13": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_03/PVP_RiverTown_Ground_03/Col2/Col (2)2/box13/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_03/PVP_RiverTown_Ground_03/Col2/Col (3)/box14": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_03/PVP_RiverTown_Ground_03/Col2/Col (3)/box14/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_03/PVP_RiverTown_Ground_03/Col2/Col (4)/box15": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_03/PVP_RiverTown_Ground_03/Col2/Col (4)/box15/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_03/PVP_RiverTown_Ground_03/Col2/Col (5)/box16": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_03/PVP_RiverTown_Ground_03/Col2/Col (5)/box16/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_03/PVP_RiverTown_Ground_03/Col2/Col (6)/box17": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_03/PVP_RiverTown_Ground_03/Col2/Col (6)/box17/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_03/PVP_RiverTown_Ground_03/Col2/Col (7)2/box18": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_03/PVP_RiverTown_Ground_03/Col2/Col (7)2/box18/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_03/PVP_RiverTown_Ground_03/Col2/Col3/box11": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Ground_03/PVP_RiverTown_Ground_03/Col2/Col3/box11/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (1)7/box68": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (1)7/box68/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (1)8/box83": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (1)8/box83/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (10)5/box78": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (10)5/box78/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (11)4/box79": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (11)4/box79/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (12)3/box80": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (12)3/box80/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (13)3/box81": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (13)3/box81/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (14)2/box86": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (14)2/box86/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (15)2/box87": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (15)2/box87/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (16)3/box88": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (16)3/box88/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (17)3/box89": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (17)3/box89/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (2)6/box70": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (2)6/box70/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (2)7/box84": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (2)7/box84/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (3)5/box71": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (3)5/box71/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (3)6/box85": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (3)6/box85/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (4)5/box72": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (4)5/box72/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (5)5/box73": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (5)5/box73/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (6)5/box74": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (6)5/box74/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (7)6/box75": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (7)6/box75/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (8)5/box76": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (8)5/box76/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (9)5/box77": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col (9)5/box77/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col17/box67": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col17/box67/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col18/box69": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col18/box69/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col19/box82": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Obstacle_01/PVP_RiverTown_Obstacle_01/Col16/Col19/box82/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (1)5/box39": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (1)5/box39/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (10)3/box48": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (10)3/box48/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (2)4/box40": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (2)4/box40/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (3)3/box41": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (3)3/box41/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (4)3/box42": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (4)3/box42/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (5)3/box43": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (5)3/box43/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (6)3/box44": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (6)3/box44/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (7)4/box45": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (7)4/box45/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (8)3/box46": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (8)3/box46/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (9)3/box47": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col (9)3/box47/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col7/box38": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Pipeline/PVP_RiverTown_Pipeline/Col6/Col7/box38/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Plate_01 (1)/PVP_RiverTown_Plate_01/Col12/Col13/box65": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Plate_01 (1)/PVP_RiverTown_Plate_01/Col12/Col13/box65/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Plate_01 (4)/PVP_RiverTown_Plate_013/Col22/Col23/box97": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Plate_01 (4)/PVP_RiverTown_Plate_013/Col22/Col23/box97/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Plate_01/PVP_RiverTown_Plate_012/Col14/Col15/box66": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Plate_01/PVP_RiverTown_Plate_012/Col14/Col15/box66/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001 (1)/CommonOuter_Fusion_Van001_LOD0/COL/CommonOuter_FusionVan001_COL01/mesh11": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001 (1)/CommonOuter_Fusion_Van001_LOD0/COL/CommonOuter_FusionVan001_COL01/mesh11/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001 (1)/CommonOuter_Fusion_Van001_LOD0/COL/CommonOuter_FusionVan001_COL02/mesh12": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001 (1)/CommonOuter_Fusion_Van001_LOD0/COL/CommonOuter_FusionVan001_COL02/mesh12/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001 (1)/CommonOuter_Fusion_Van001_LOD0/COL/CommonOuter_FusionVan001_COL03/mesh13": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001 (1)/CommonOuter_Fusion_Van001_LOD0/COL/CommonOuter_FusionVan001_COL03/mesh13/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001 (1)/CommonOuter_Fusion_Van001_LOD0/COL/CommonOuter_FusionVan001_COL04/mesh14": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001 (1)/CommonOuter_Fusion_Van001_LOD0/COL/CommonOuter_FusionVan001_COL04/mesh14/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001 (1)/CommonOuter_Fusion_Van001_LOD0/COL/CommonOuter_FusionVan001_COL05/mesh15": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001 (1)/CommonOuter_Fusion_Van001_LOD0/COL/CommonOuter_FusionVan001_COL05/mesh15/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001 (1)/CommonOuter_Fusion_Van001_LOD0/COL/CommonOuter_FusionVan001_COL06/mesh16": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001 (1)/CommonOuter_Fusion_Van001_LOD0/COL/CommonOuter_FusionVan001_COL06/mesh16/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001/CommonOuter_Fusion_Van001_LOD02/COL2/CommonOuter_FusionVan001_COL012/mesh18": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001/CommonOuter_Fusion_Van001_LOD02/COL2/CommonOuter_FusionVan001_COL012/mesh18/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001/CommonOuter_Fusion_Van001_LOD02/COL2/CommonOuter_FusionVan001_COL022/mesh19": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001/CommonOuter_Fusion_Van001_LOD02/COL2/CommonOuter_FusionVan001_COL022/mesh19/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001/CommonOuter_Fusion_Van001_LOD02/COL2/CommonOuter_FusionVan001_COL032/mesh20": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001/CommonOuter_Fusion_Van001_LOD02/COL2/CommonOuter_FusionVan001_COL032/mesh20/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001/CommonOuter_Fusion_Van001_LOD02/COL2/CommonOuter_FusionVan001_COL042/mesh21": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001/CommonOuter_Fusion_Van001_LOD02/COL2/CommonOuter_FusionVan001_COL042/mesh21/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001/CommonOuter_Fusion_Van001_LOD02/COL2/CommonOuter_FusionVan001_COL052/mesh22": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001/CommonOuter_Fusion_Van001_LOD02/COL2/CommonOuter_FusionVan001_COL052/mesh22/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001/CommonOuter_Fusion_Van001_LOD02/COL2/CommonOuter_FusionVan001_COL062/mesh23": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Van001/CommonOuter_Fusion_Van001_LOD02/COL2/CommonOuter_FusionVan001_COL062/mesh23/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (1)17/box320": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (1)17/box320/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (10)11/box329": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (10)11/box329/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (11)10/box330": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (11)10/box330/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (12)9/box331": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (12)9/box331/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (13)9/box332": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (13)9/box332/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (14)9/box318": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (14)9/box318/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (15)9/box333": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (15)9/box333/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (16)10/box334": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (16)10/box334/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (17)10/box335": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (17)10/box335/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (18)9/box336": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (18)9/box336/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (19)8/box337": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (19)8/box337/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (2)16/box321": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (2)16/box321/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (20)9/box338": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (20)9/box338/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (21)8/box339": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (21)8/box339/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (22)7/box340": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (22)7/box340/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (23)7/box341": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (23)7/box341/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (24)5/box342": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (24)5/box342/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (3)15/box322": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (3)15/box322/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (4)13/box323": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (4)13/box323/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (5)12/box324": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (5)12/box324/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (6)12/box325": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (6)12/box325/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (7)12/box326": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (7)12/box326/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (8)11/box327": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (8)11/box327/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (9)11/box328": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col (9)11/box328/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col44/box319": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall/PVP_RiverTown_Wall/Col43/Col44/box319/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col48/box367": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col48/box367/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col49/box368": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col49/box368/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col50/box369": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col50/box369/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col51/box370": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col51/box370/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col52/box371": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col52/box371/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col53/box372": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col53/box372/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col54/box373": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col54/box373/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col55/box374": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col55/box374/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col56/box375": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col56/box375/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col57/box376": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col57/box376/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col58/box377": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col58/box377/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col59/box378": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col59/box378/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col60/box379": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col60/box379/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col61/box380": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col61/box380/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col62/box381": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col62/box381/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col63/box382": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col63/box382/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col64/box383": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col64/box383/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col65/box384": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col65/box384/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col66/box385": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col66/box385/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col67/box386": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col67/box386/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col68/box387": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_01/PVP_RiverTown_Wall_01/Col47/Col68/box387/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (1)18/box345": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (1)18/box345/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (10)12/box354": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (10)12/box354/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (11)11/box355": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (11)11/box355/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (12)10/box356": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (12)10/box356/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (13)10/box357": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (13)10/box357/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (14)10/box343": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (14)10/box343/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (15)10/box358": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (15)10/box358/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (16)11/box359": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (16)11/box359/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (17)11/box360": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (17)11/box360/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (18)10/box361": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (18)10/box361/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (19)9/box362": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (19)9/box362/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (2)17/box346": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (2)17/box346/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (20)10/box363": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (20)10/box363/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (21)9/box364": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (21)9/box364/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (22)8/box365": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (22)8/box365/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (23)8/box366": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (23)8/box366/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (3)16/box347": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (3)16/box347/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (4)14/box348": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (4)14/box348/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (5)13/box349": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (5)13/box349/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (6)13/box350": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (6)13/box350/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (7)13/box351": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (7)13/box351/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (8)12/box352": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (8)12/box352/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (9)12/box353": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col (9)12/box353/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col46/box344": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-4/L_PVP_RiverTown_Wall_Reverse/PVP_RiverTown_Wall2/Col45/Col46/box344/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_BounceTire_fixed (1)/Tire_012/mesh33": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_BounceTire_fixed (1)/Tire_012/mesh33/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_02 (1)/PVP_RiverTown_Building_022/Col82/Col83/mesh25": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_02 (1)/PVP_RiverTown_Building_022/Col82/Col83/mesh25/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_02 (1)/PVP_RiverTown_Building_022/Col82/Col84/box460": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_02 (1)/PVP_RiverTown_Building_022/Col82/Col84/box460/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (1)24/box462": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (1)24/box462/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (10)17/box471": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (10)17/box471/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (11)15/box472": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (11)15/box472/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (12)14/box473": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (12)14/box473/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (13)14/box474": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (13)14/box474/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (14)13/box475": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (14)13/box475/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (15)13/box476": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (15)13/box476/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (16)14/box477": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (16)14/box477/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (17)14/box478": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (17)14/box478/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (18)12/box479": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (18)12/box479/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (19)11/box480": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (19)11/box480/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (2)23/box463": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (2)23/box463/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (20)12/box481": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (20)12/box481/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (21)11/box482": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (21)11/box482/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (22)10/box483": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (22)10/box483/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (23)9/box484": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (23)9/box484/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (24)6/box485": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (24)6/box485/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (25)5/box486": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (25)5/box486/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (26)5/box487": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (26)5/box487/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (27)5/box488": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (27)5/box488/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (28)5/box489": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (28)5/box489/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (29)5/box490": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (29)5/box490/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (3)21/box464": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (3)21/box464/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (30)5/box491": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (30)5/box491/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (31)5/box492": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (31)5/box492/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (32)5/box493": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (32)5/box493/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (33)5/box494": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (33)5/box494/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (4)19/box465": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (4)19/box465/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (5)18/box466": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (5)18/box466/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (6)18/box467": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (6)18/box467/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (7)19/box468": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (7)19/box468/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (8)17/box469": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (8)17/box469/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (9)17/box470": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col (9)17/box470/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col86/box461": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_04/Col85/Col86/box461/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (1)25/box496": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (1)25/box496/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (1)26/box528": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (1)26/box528/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (10)18/box505": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (10)18/box505/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (11)16/box506": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (11)16/box506/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (12)15/box507": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (12)15/box507/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (13)15/box508": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (13)15/box508/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (14)14/box509": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (14)14/box509/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (14)15/box531": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (14)15/box531/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (15)14/box510": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (15)14/box510/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (15)15/box532": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (15)15/box532/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (16)15/box511": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (16)15/box511/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (16)16/box533": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (16)16/box533/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (17)15/box512": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (17)15/box512/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (17)16/box534": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (17)16/box534/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (18)13/box513": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (18)13/box513/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (18)14/box535": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (18)14/box535/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (19)12/box514": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (19)12/box514/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (19)13/box536": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (19)13/box536/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (2)24/box497": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (2)24/box497/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (2)25/box529": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (2)25/box529/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (20)13/box515": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (20)13/box515/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (20)14/box537": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (20)14/box537/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (21)12/box538": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (21)12/box538/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (22)11/box539": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (22)11/box539/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (23)10/box540": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (23)10/box540/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (24)7/box541": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (24)7/box541/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (25)6/box518": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (25)6/box518/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (26)6/box519": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (26)6/box519/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (27)6/box520": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (27)6/box520/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (28)6/box521": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (28)6/box521/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (29)6/box522": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (29)6/box522/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (3)22/box498": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (3)22/box498/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (3)23/box530": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (3)23/box530/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (30)6/box523": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (30)6/box523/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (31)6/box524": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (31)6/box524/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (32)6/box525": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (32)6/box525/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (33)6/box526": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (33)6/box526/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (34)4/box527": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (34)4/box527/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (35)4/box542": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (35)4/box542/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (36)4/box543": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (36)4/box543/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (4)20/box499": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (4)20/box499/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (5)19/box500": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (5)19/box500/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (6)19/box501": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (6)19/box501/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (7)20/box502": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (7)20/box502/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (8)18/box503": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (8)18/box503/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (9)18/box504": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col (9)18/box504/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col88/box495": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col88/box495/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col89/box516": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col89/box516/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col90/box517": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_05_01/Col87/Col90/box517/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_08/PVP_RiverTown_Building_08/Col91/Col92/box544": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Building_08/PVP_RiverTown_Building_08/Col91/Col92/box544/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (1)22/box442": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (1)22/box442/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (10)16/box446": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (10)16/box446/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (11)14/box447": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (11)14/box447/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (12)13/box448": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (12)13/box448/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (13)13/box449": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (13)13/box449/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (2)21/box450": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (2)21/box450/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (7)17/box443": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (7)17/box443/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (8)16/box444": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (8)16/box444/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (9)16/box445": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col (9)16/box445/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col77/box441": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_01/PVP_RiverTown_Ground_012/Col76/Col77/box441/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_03_01/Col78/Col (1)23/box452": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_03_01/Col78/Col (1)23/box452/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_03_01/Col78/Col (2)22/box453": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_03_01/Col78/Col (2)22/box453/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_03_01/Col78/Col (3)20/box454": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_03_01/Col78/Col (3)20/box454/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_03_01/Col78/Col (4)18/box455": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_03_01/Col78/Col (4)18/box455/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_03_01/Col78/Col (5)17/box456": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_03_01/Col78/Col (5)17/box456/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_03_01/Col78/Col (6)17/box457": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_03_01/Col78/Col (6)17/box457/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_03_01/Col78/Col (7)18/box458": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_03_01/Col78/Col (7)18/box458/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_03_01/Col78/Col79/box451": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Ground_03_01/Col78/Col79/box451/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Plate_01 (3)/PVP_RiverTown_Plate_014/Col80/Col81/box459": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Plate_01 (3)/PVP_RiverTown_Plate_014/Col80/Col81/box459/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Van001 (2)/CommonOuter_Fusion_Van001_LOD03/COL3/CommonOuter_FusionVan001_COL013/mesh27": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Van001 (2)/CommonOuter_Fusion_Van001_LOD03/COL3/CommonOuter_FusionVan001_COL013/mesh27/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Van001 (2)/CommonOuter_Fusion_Van001_LOD03/COL3/CommonOuter_FusionVan001_COL023/mesh28": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Van001 (2)/CommonOuter_Fusion_Van001_LOD03/COL3/CommonOuter_FusionVan001_COL023/mesh28/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Van001 (2)/CommonOuter_Fusion_Van001_LOD03/COL3/CommonOuter_FusionVan001_COL033/mesh29": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Van001 (2)/CommonOuter_Fusion_Van001_LOD03/COL3/CommonOuter_FusionVan001_COL033/mesh29/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Van001 (2)/CommonOuter_Fusion_Van001_LOD03/COL3/CommonOuter_FusionVan001_COL043/mesh30": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Van001 (2)/CommonOuter_Fusion_Van001_LOD03/COL3/CommonOuter_FusionVan001_COL043/mesh30/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Van001 (2)/CommonOuter_Fusion_Van001_LOD03/COL3/CommonOuter_FusionVan001_COL053/mesh31": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Van001 (2)/CommonOuter_Fusion_Van001_LOD03/COL3/CommonOuter_FusionVan001_COL053/mesh31/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Van001 (2)/CommonOuter_Fusion_Van001_LOD03/COL3/CommonOuter_FusionVan001_COL063/mesh32": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x7_z-5/L_PVP_RiverTown_Van001 (2)/CommonOuter_Fusion_Van001_LOD03/COL3/CommonOuter_FusionVan001_COL063/mesh32/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=0

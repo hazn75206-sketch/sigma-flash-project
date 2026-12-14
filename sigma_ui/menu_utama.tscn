@@ -1,0 +1,301 @@
+[gd_scene format=3 uid="uid://ds62v76mcyeew"]
+
+[ext_resource type="Texture2D" uid="uid://c4vpg36xlhl5j" path="res://sigma_ui/atlas/SG_UI_Common_Icon.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bot5a6ogjh1nf" path="res://sigma_ui/atlas/SG_UI_Common_assets.png" id="2"]
+[ext_resource type="FontFile" uid="uid://coi33gw081rmf" path="res://sigma_ui/font/roboto-condensed.bold-italic.ttf" id="3"]
+[ext_resource type="Script" uid="uid://basebwaxhlok6" path="res://sigma_ui/menu_utama.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://c6yk3ox8bg3kl" path="res://sigma_ui/bg/SG_start_bg.jpg" id="5"]
+[ext_resource type="FontFile" uid="uid://qstxkk58556m" path="res://sigma_ui/font/GFF-Latin-Bold.ttf" id="6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cddwr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_roq8m"]
+atlas = ExtResource("1")
+region = Rect2(655, 117, 34, 32)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_83nh4"]
+content_margin_left = 0.0
+content_margin_top = 4.0
+content_margin_right = 0.0
+content_margin_bottom = 4.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.23, 0.78, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nw41h"]
+content_margin_left = 0.0
+content_margin_top = 4.0
+content_margin_right = 0.0
+content_margin_bottom = 4.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.23, 0.78, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kouc1"]
+content_margin_left = 0.0
+content_margin_top = 4.0
+content_margin_right = 0.0
+content_margin_bottom = 4.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.2, 0.25, 0.45, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qmu0g"]
+content_margin_left = 12.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+texture = ExtResource("2")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 4.0
+region_rect = Rect2(345, 372, 12, 12)
+modulate_color = Color(0.23, 0.78, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_njuw3"]
+content_margin_left = 12.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+texture = ExtResource("2")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 4.0
+region_rect = Rect2(345, 372, 12, 12)
+modulate_color = Color(0.12, 0.15, 0.3, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8nnj5"]
+bg_color = Color(0.3, 0.4, 0.7, 0.6)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_t2sri"]
+
+[sub_resource type="Theme" id="Theme_w5eg3"]
+default_font = ExtResource("3")
+default_font_size = 20
+Button/colors/font_color = Color(1, 1, 1, 1)
+Button/colors/font_focus_color = Color(1, 1, 1, 1)
+Button/colors/font_hover_color = Color(1, 1, 1, 1)
+Button/colors/font_outline_color = Color(0.02, 0.03, 0.1, 0.85)
+Button/colors/font_pressed_color = Color(1, 1, 1, 1)
+Button/constants/outline_size = 3
+Button/styles/focus = SubResource("StyleBoxEmpty_cddwr")
+CheckBox/colors/font_outline_color = Color(0.02, 0.03, 0.1, 0.85)
+CheckBox/constants/outline_size = 3
+HSlider/icons/grabber = SubResource("AtlasTexture_roq8m")
+HSlider/icons/grabber_highlight = SubResource("AtlasTexture_roq8m")
+HSlider/styles/grabber_area = SubResource("StyleBoxTexture_83nh4")
+HSlider/styles/grabber_area_highlight = SubResource("StyleBoxTexture_nw41h")
+HSlider/styles/slider = SubResource("StyleBoxTexture_kouc1")
+Label/colors/font_outline_color = Color(0.02, 0.03, 0.1, 0.85)
+Label/constants/outline_size = 3
+LineEdit/colors/font_outline_color = Color(0.02, 0.03, 0.1, 0.85)
+LineEdit/constants/outline_size = 3
+LineEdit/styles/focus = SubResource("StyleBoxTexture_qmu0g")
+LineEdit/styles/normal = SubResource("StyleBoxTexture_njuw3")
+VScrollBar/styles/grabber = SubResource("StyleBoxFlat_8nnj5")
+VScrollBar/styles/scroll = SubResource("StyleBoxEmpty_t2sri")
+
+[sub_resource type="Gradient" id="Gradient_71p2g"]
+colors = PackedColorArray(0.02, 0.02, 0.1, 0, 0.02, 0.02, 0.1, 0.85)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_gy64m"]
+gradient = SubResource("Gradient_71p2g")
+fill_to = Vector2(0, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_logout_normal"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.92, 0.92, 0.93, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_logout_pressed"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.85, 0.85, 0.86, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_logout_hover"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(1, 1, 1, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_logout"]
+atlas = ExtResource("2")
+region = Rect2(327, 426, 17, 27)
+filter_clip = true
+
+[node name="MenuUtama" type="Control" unique_id=1039288068]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_w5eg3")
+script = ExtResource("4")
+
+[node name="Latar" type="TextureRect" parent="." unique_id=1089913610]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("5")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Gradasi" type="TextureRect" parent="." unique_id=641612882]
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -260.0
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_gy64m")
+expand_mode = 1
+
+[node name="Judul" type="VBoxContainer" parent="." unique_id=328499830]
+layout_mode = 0
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 70.0
+offset_top = -300.0
+offset_right = 70.0
+offset_bottom = -300.0
+mouse_filter = 2
+theme_override_constants/separation = -18
+
+[node name="Sigma" type="Label" parent="Judul" unique_id=2053955012]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.85, 0.25, 1)
+theme_override_colors/font_shadow_color = Color(0.2, 0.75, 1, 0.9)
+theme_override_colors/font_outline_color = Color(0.1, 0.08, 0.35, 1)
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 8
+theme_override_constants/outline_size = 22
+theme_override_font_sizes/font_size = 128
+text = "SIGMA:"
+
+[node name="Frontline" type="Label" parent="Judul" unique_id=97579379]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.85, 0.25, 1)
+theme_override_colors/font_shadow_color = Color(0.2, 0.75, 1, 0.9)
+theme_override_colors/font_outline_color = Color(0.1, 0.08, 0.35, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 6
+theme_override_constants/outline_size = 18
+theme_override_font_sizes/font_size = 84
+text = "FRONTLINE"
+
+[node name="Sub" type="Label" parent="Judul" unique_id=1982843718]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.08, 0.35, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 34
+text = "FIRE CONTROL"
+
+[node name="Ketuk" type="Label" parent="." unique_id=497168884]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -109.5
+offset_top = -93.0
+offset_right = 109.5
+offset_bottom = -70.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 30
+text = "KETUK LAYAR UNTUK MULAI"
+horizontal_alignment = 1
+
+[node name="NamaMasuk" type="Label" parent="." unique_id=1184994879]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 2
+anchor_left = 0.0
+anchor_top = 1.0
+anchor_right = 0.0
+anchor_bottom = 1.0
+offset_left = -20.5
+offset_top = -86.0
+offset_right = 186.5
+offset_bottom = -63.0
+grow_horizontal = 1
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "Pemain"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="log_out" type="Button" parent="." unique_id=1657950168]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 15.0
+offset_top = -61.0
+offset_right = 151.0
+offset_bottom = -26.0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.08, 0.08, 0.09, 1)
+theme_override_colors/font_focus_color = Color(0.08, 0.08, 0.09, 1)
+theme_override_colors/font_pressed_color = Color(0.08, 0.08, 0.09, 1)
+theme_override_colors/font_hover_color = Color(0.08, 0.08, 0.09, 1)
+theme_override_colors/icon_normal_color = Color(0.08, 0.08, 0.09, 1)
+theme_override_colors/icon_focus_color = Color(0.08, 0.08, 0.09, 1)
+theme_override_colors/icon_pressed_color = Color(0.08, 0.08, 0.09, 1)
+theme_override_colors/icon_hover_color = Color(0.08, 0.08, 0.09, 1)
+theme_override_constants/h_separation = 8
+theme_override_fonts/font = ExtResource("6")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxTexture_logout_normal")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_logout_pressed")
+theme_override_styles/hover = SubResource("StyleBoxTexture_logout_hover")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_cddwr")
+text = "LOG OUT"
+icon = SubResource("AtlasTexture_logout")
+expand_icon = true

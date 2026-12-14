@@ -1,0 +1,450 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://qq16y6o0hl6w" path="res://sigma_tps/arena_latihan.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ca13lmqsjdujj" path="res://sigma_peta/terrain/Terrain_Ground_01_D.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dlebqsace1hb0" path="res://sigma_peta/tex/Seamless_asphalt_v1.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://cwrqmaxc77y5x" path="res://sigma_tps/latihan/peti_kayu.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cvwfneqbmtdbg" path="res://sigma_tps/latihan/beton.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://brsiv4txqv40y" path="res://sigma_tps/latihan/bata.png" id="6"]
+[ext_resource type="Script" uid="uid://dwg407ebinr0i" path="res://sigma_tps/loot_tps.gd" id="7"]
+[ext_resource type="Script" uid="uid://c5swr2k6a1top" path="res://sigma_tps/target_latihan.gd" id="8"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ousan"]
+sky_top_color = Color(0.35, 0.55, 0.85, 1)
+sky_horizon_color = Color(0.75, 0.82, 0.9, 1)
+ground_horizon_color = Color(0.75, 0.82, 0.9, 1)
+
+[sub_resource type="Sky" id="Sky_vnfle"]
+sky_material = SubResource("ProceduralSkyMaterial_ousan")
+
+[sub_resource type="Environment" id="Environment_vf2om"]
+background_mode = 2
+sky = SubResource("Sky_vnfle")
+ambient_light_source = 2
+ambient_light_color = Color(0.62, 0.65, 0.7, 1)
+ambient_light_energy = 0.7
+tonemap_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f7pkg"]
+albedo_color = Color(0.5, 0.55, 0.42, 1)
+albedo_texture = ExtResource("2")
+metallic_specular = 0.2
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_wxuvq"]
+size = Vector3(60, 0.2, 60)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uhg7m"]
+size = Vector3(60, 0.2, 60)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aafvu"]
+albedo_color = Color(0.55, 0.55, 0.58, 1)
+albedo_texture = ExtResource("3")
+metallic_specular = 0.2
+uv1_scale = Vector3(0.15, 0.15, 0.15)
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_b7r10"]
+size = Vector3(14, 0.04, 7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5y1af"]
+size = Vector3(14, 0.04, 7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_afy1t"]
+albedo_color = Color(0.85, 0.8, 0.75, 1)
+albedo_texture = ExtResource("4")
+metallic_specular = 0.2
+uv1_scale = Vector3(1.6, 1.6, 1.6)
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_5wyre"]
+size = Vector3(0.6, 0.6, 0.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o0t08"]
+size = Vector3(0.6, 0.6, 0.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_hhgdq"]
+size = Vector3(0.6, 0.6, 0.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oac7e"]
+size = Vector3(0.6, 0.6, 0.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ryf8o"]
+size = Vector3(0.6, 0.6, 0.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p8tr2"]
+size = Vector3(0.6, 0.6, 0.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0dnam"]
+size = Vector3(0.6, 0.6, 0.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bwrpr"]
+size = Vector3(0.6, 0.6, 0.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_kdc1m"]
+size = Vector3(0.6, 0.6, 0.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tj65t"]
+size = Vector3(0.6, 0.6, 0.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8cc3u"]
+size = Vector3(0.6, 0.6, 0.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_els7q"]
+size = Vector3(0.6, 0.6, 0.6)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_56lxy"]
+albedo_color = Color(0.8, 0.8, 0.82, 1)
+albedo_texture = ExtResource("5")
+metallic_specular = 0.2
+uv1_scale = Vector3(0.6, 0.6, 0.6)
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_lfx0j"]
+size = Vector3(6, 1.2, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6in7n"]
+size = Vector3(6, 1.2, 0.3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7c832"]
+size = Vector3(0.3, 1.2, 5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ea6hd"]
+size = Vector3(0.3, 1.2, 5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_pe8s7"]
+size = Vector3(1.5, 0.15, 3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_anwju"]
+size = Vector3(1.5, 0.15, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8awb4"]
+size = Vector3(2.5, 0.75, 2.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_eta5j"]
+size = Vector3(2.5, 0.75, 2.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2sv7v"]
+albedo_color = Color(0.82, 0.82, 0.85, 1)
+albedo_texture = ExtResource("6")
+metallic_specular = 0.2
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_ct3dq"]
+size = Vector3(40, 1.5, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f1o4i"]
+size = Vector3(40, 1.5, 0.3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_868yq"]
+size = Vector3(40, 1.5, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fqju1"]
+size = Vector3(40, 1.5, 0.3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_726oq"]
+size = Vector3(40, 1.5, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5yuh0"]
+size = Vector3(40, 1.5, 0.3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_w700n"]
+size = Vector3(40, 1.5, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3wpid"]
+size = Vector3(40, 1.5, 0.3)
+
+[node name="ArenaLatihan" type="Node3D" unique_id=47953230]
+script = ExtResource("1")
+
+[node name="Dunia" type="Node3D" parent="." unique_id=2028405769]
+
+[node name="Lingkungan" type="WorldEnvironment" parent="Dunia" unique_id=1211732624]
+environment = SubResource("Environment_vf2om")
+
+[node name="Matahari" type="DirectionalLight3D" parent="Dunia" unique_id=992447438]
+transform = Transform3D(0.81915206, -0.43938506, 0.36868784, 0, 0.64278764, 0.76604444, -0.57357645, -0.62750685, 0.5265408, 0, 0, 0)
+shadow_enabled = true
+directional_shadow_max_distance = 30.0
+
+[node name="Lantai" type="StaticBody3D" parent="Dunia" unique_id=1523327886]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Dunia/Lantai" unique_id=1443349710]
+material_override = SubResource("StandardMaterial3D_f7pkg")
+mesh = SubResource("BoxMesh_wxuvq")
+
+[node name="Collision" type="CollisionShape3D" parent="Dunia/Lantai" unique_id=1455799388]
+shape = SubResource("BoxShape3D_uhg7m")
+
+[node name="LantaiAspal" type="StaticBody3D" parent="Dunia" unique_id=909828707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0.02, 1.5)
+
+[node name="Mesh" type="MeshInstance3D" parent="Dunia/LantaiAspal" unique_id=2136307157]
+material_override = SubResource("StandardMaterial3D_aafvu")
+mesh = SubResource("BoxMesh_b7r10")
+
+[node name="Collision" type="CollisionShape3D" parent="Dunia/LantaiAspal" unique_id=141999]
+shape = SubResource("BoxShape3D_5y1af")
+
+[node name="Peti" type="StaticBody3D" parent="Dunia" unique_id=272427321]
+transform = Transform3D(0.9950042, 0, 0.09983342, 0, 1, 0, -0.09983342, 0, 0.9950042, -2, 0.3, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Dunia/Peti" unique_id=1784413789]
+material_override = SubResource("StandardMaterial3D_afy1t")
+mesh = SubResource("BoxMesh_5wyre")
+
+[node name="Collision" type="CollisionShape3D" parent="Dunia/Peti" unique_id=402541053]
+shape = SubResource("BoxShape3D_o0t08")
+
+[node name="Peti2" type="StaticBody3D" parent="Dunia" unique_id=1217383591]
+transform = Transform3D(0.9393727, 0, 0.3428978, 0, 1, 0, -0.3428978, 0, 0.9393727, 2.5, 0.3, -1)
+
+[node name="Mesh" type="MeshInstance3D" parent="Dunia/Peti2" unique_id=2057661963]
+material_override = SubResource("StandardMaterial3D_afy1t")
+mesh = SubResource("BoxMesh_hhgdq")
+
+[node name="Collision" type="CollisionShape3D" parent="Dunia/Peti2" unique_id=1697053411]
+shape = SubResource("BoxShape3D_oac7e")
+
+[node name="Peti3" type="StaticBody3D" parent="Dunia" unique_id=50516310]
+transform = Transform3D(0.9800666, 0, 0.19866933, 0, 1, 0, -0.19866933, 0, 0.9800666, -4, 0.3, -5)
+
+[node name="Mesh" type="MeshInstance3D" parent="Dunia/Peti3" unique_id=937539934]
+material_override = SubResource("StandardMaterial3D_afy1t")
+mesh = SubResource("BoxMesh_ryf8o")
+
+[node name="Collision" type="CollisionShape3D" parent="Dunia/Peti3" unique_id=1845258022]
+shape = SubResource("BoxShape3D_p8tr2")
+
+[node name="Peti4" type="StaticBody3D" parent="Dunia" unique_id=1987674418]
+transform = Transform3D(0.90044713, 0, 0.43496552, 0, 1, 0, -0.43496552, 0, 0.90044713, 4, 0.3, -6)
+
+[node name="Mesh" type="MeshInstance3D" parent="Dunia/Peti4" unique_id=366037778]
+material_override = SubResource("StandardMaterial3D_afy1t")
+mesh = SubResource("BoxMesh_0dnam")
+
+[node name="Collision" type="CollisionShape3D" parent="Dunia/Peti4" unique_id=761894796]
+shape = SubResource("BoxShape3D_bwrpr")
+
+[node name="Peti5" type="StaticBody3D" parent="Dunia" unique_id=1106451412]
+transform = Transform3D(0.99875027, 0, 0.04997917, 0, 1, 0, -0.04997917, 0, 0.99875027, 0, 0.3, -3.5)
+
+[node name="Mesh" type="MeshInstance3D" parent="Dunia/Peti5" unique_id=259046081]
+material_override = SubResource("StandardMaterial3D_afy1t")
+mesh = SubResource("BoxMesh_kdc1m")
+
+[node name="Collision" type="CollisionShape3D" parent="Dunia/Peti5" unique_id=1156716967]
+shape = SubResource("BoxShape3D_tj65t")
+
+[node name="Peti6" type="StaticBody3D" parent="Dunia" unique_id=601655994]
+transform = Transform3D(0.9553365, 0, 0.29552022, 0, 1, 0, -0.29552022, 0, 0.9553365, -2, 0.9, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Dunia/Peti6" unique_id=2134993173]
+material_override = SubResource("StandardMaterial3D_afy1t")
+mesh = SubResource("BoxMesh_8cc3u")
+
+[node name="Collision" type="CollisionShape3D" parent="Dunia/Peti6" unique_id=1975519338]
+shape = SubResource("BoxShape3D_els7q")
+
+[node name="Dinding" type="StaticBody3D" parent="Dunia" unique_id=195003655]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0.6, -10)
+
+[node name="Mesh" type="MeshInstance3D" parent="Dunia/Dinding" unique_id=406913021]
+material_override = SubResource("StandardMaterial3D_56lxy")
+mesh = SubResource("BoxMesh_lfx0j")
+
+[node name="Collision" type="CollisionShape3D" parent="Dunia/Dinding" unique_id=2018521987]
+shape = SubResource("BoxShape3D_6in7n")
+
+[node name="Dinding2" type="StaticBody3D" parent="Dunia" unique_id=1830852410]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0.6, -3)
+
+[node name="Mesh" type="MeshInstance3D" parent="Dunia/Dinding2" unique_id=349519880]
+material_override = SubResource("StandardMaterial3D_56lxy")
+mesh = SubResource("BoxMesh_7c832")
+
+[node name="Collision" type="CollisionShape3D" parent="Dunia/Dinding2" unique_id=166281092]
+shape = SubResource("BoxShape3D_ea6hd")
+
+[node name="Tanjakan" type="StaticBody3D" parent="Dunia" unique_id=1259960306]
+transform = Transform3D(1, 0, 0, 0, 0.9702957, 0.2419219, 0, -0.2419219, 0.9702957, 5, 0.35, 3)
+
+[node name="Mesh" type="MeshInstance3D" parent="Dunia/Tanjakan" unique_id=536977009]
+material_override = SubResource("StandardMaterial3D_56lxy")
+mesh = SubResource("BoxMesh_pe8s7")
+
+[node name="Collision" type="CollisionShape3D" parent="Dunia/Tanjakan" unique_id=190234706]
+shape = SubResource("BoxShape3D_anwju")
+
+[node name="Panggung" type="StaticBody3D" parent="Dunia" unique_id=534050722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0.375, 5.6)
+
+[node name="Mesh" type="MeshInstance3D" parent="Dunia/Panggung" unique_id=1957913567]
+material_override = SubResource("StandardMaterial3D_56lxy")
+mesh = SubResource("BoxMesh_8awb4")
+
+[node name="Collision" type="CollisionShape3D" parent="Dunia/Panggung" unique_id=566488488]
+shape = SubResource("BoxShape3D_eta5j")
+
+[node name="Pagar" type="StaticBody3D" parent="Dunia" unique_id=54206557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 20)
+
+[node name="Mesh" type="MeshInstance3D" parent="Dunia/Pagar" unique_id=510380424]
+material_override = SubResource("StandardMaterial3D_2sv7v")
+mesh = SubResource("BoxMesh_ct3dq")
+
+[node name="Collision" type="CollisionShape3D" parent="Dunia/Pagar" unique_id=101795899]
+shape = SubResource("BoxShape3D_f1o4i")
+
+[node name="Pagar2" type="StaticBody3D" parent="Dunia" unique_id=1192177586]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 20, 0.75, 1.2246468e-15)
+
+[node name="Mesh" type="MeshInstance3D" parent="Dunia/Pagar2" unique_id=1405489737]
+material_override = SubResource("StandardMaterial3D_2sv7v")
+mesh = SubResource("BoxMesh_868yq")
+
+[node name="Collision" type="CollisionShape3D" parent="Dunia/Pagar2" unique_id=1081210548]
+shape = SubResource("BoxShape3D_fqju1")
+
+[node name="Pagar3" type="StaticBody3D" parent="Dunia" unique_id=1611879979]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.4492936e-15, 0.75, -20)
+
+[node name="Mesh" type="MeshInstance3D" parent="Dunia/Pagar3" unique_id=286800302]
+material_override = SubResource("StandardMaterial3D_2sv7v")
+mesh = SubResource("BoxMesh_726oq")
+
+[node name="Collision" type="CollisionShape3D" parent="Dunia/Pagar3" unique_id=1057513409]
+shape = SubResource("BoxShape3D_5yuh0")
+
+[node name="Pagar4" type="StaticBody3D" parent="Dunia" unique_id=1107926819]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -20, 0.75, -3.67394e-15)
+
+[node name="Mesh" type="MeshInstance3D" parent="Dunia/Pagar4" unique_id=1552394486]
+material_override = SubResource("StandardMaterial3D_2sv7v")
+mesh = SubResource("BoxMesh_w700n")
+
+[node name="Collision" type="CollisionShape3D" parent="Dunia/Pagar4" unique_id=981289759]
+shape = SubResource("BoxShape3D_3wpid")
+
+[node name="Target" type="Node3D" parent="." unique_id=1856501786]
+
+[node name="Rak_SCAR" type="Area3D" parent="Target" unique_id=1151013911]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.7, 0, 1.6)
+script = ExtResource("7")
+isi = "primary/SCAR"
+rak = true
+
+[node name="Rak_AK47" type="Area3D" parent="Target" unique_id=779176351]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.65, 0, 1.6)
+script = ExtResource("7")
+isi = "primary/AK47"
+rak = true
+
+[node name="Rak_M4A1" type="Area3D" parent="Target" unique_id=2106181782]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6, 0, 1.6)
+script = ExtResource("7")
+isi = "primary/M4A1"
+rak = true
+
+[node name="Rak_UMP45" type="Area3D" parent="Target" unique_id=791126756]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.55, 0, 1.6)
+script = ExtResource("7")
+isi = "primary/UMP45"
+rak = true
+
+[node name="Rak_MP40" type="Area3D" parent="Target" unique_id=367743297]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, 1.6)
+script = ExtResource("7")
+isi = "primary/MP40"
+rak = true
+
+[node name="Rak_M1014" type="Area3D" parent="Target" unique_id=1499621596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 0, 1.6)
+script = ExtResource("7")
+isi = "primary/M1014"
+rak = true
+
+[node name="Rak_SVD" type="Area3D" parent="Target" unique_id=755388323]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6, 0, 1.6)
+script = ExtResource("7")
+isi = "primary/SVD"
+rak = true
+
+[node name="Rak_AWM" type="Area3D" parent="Target" unique_id=449018733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 0, 1.6)
+script = ExtResource("7")
+isi = "primary/AWM"
+rak = true
+
+[node name="Rak_USP45" type="Area3D" parent="Target" unique_id=168126576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7, 0, 1.6)
+script = ExtResource("7")
+isi = "secondary/USP45"
+rak = true
+
+[node name="Rak_Eagle" type="Area3D" parent="Target" unique_id=2019991513]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.75, 0, 1.6)
+script = ExtResource("7")
+isi = "secondary/Eagle"
+rak = true
+
+[node name="Rak_Katana" type="Area3D" parent="Target" unique_id=1934306993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6, 0, 2.9)
+script = ExtResource("7")
+isi = "melee/Katana"
+rak = true
+
+[node name="Rak_Machete" type="Area3D" parent="Target" unique_id=816097955]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.55, 0, 2.9)
+script = ExtResource("7")
+isi = "melee/Machete"
+rak = true
+
+[node name="Rak_Sickle" type="Area3D" parent="Target" unique_id=1573063517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, 2.9)
+script = ExtResource("7")
+isi = "melee/Sickle"
+rak = true
+
+[node name="Rak_Pan" type="Area3D" parent="Target" unique_id=1169068935]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 0, 2.9)
+script = ExtResource("7")
+isi = "melee/Pan"
+rak = true
+
+[node name="Rak_Baseballbat" type="Area3D" parent="Target" unique_id=1444565315]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6, 0, 2.9)
+script = ExtResource("7")
+isi = "melee/Baseballbat"
+rak = true
+
+[node name="Sasaran" type="StaticBody3D" parent="Target" unique_id=357475030]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -8)
+script = ExtResource("8")
+
+[node name="Sasaran2" type="StaticBody3D" parent="Target" unique_id=187331096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -10)
+script = ExtResource("8")
+gender = "Male"
+outfit = "Lemon"
+
+[node name="Sasaran3" type="StaticBody3D" parent="Target" unique_id=281148773]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -12)
+script = ExtResource("8")
+outfit = "Tshirt"
+bergerak = true
+
+[node name="Sasaran4" type="StaticBody3D" parent="Target" unique_id=1046497150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -16)
+script = ExtResource("8")
+gender = "Male"
+outfit = "Tshirt"
+bergerak = true
+
+[node name="Sasaran5" type="StaticBody3D" parent="Target" unique_id=909101680]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0.75, 5.6)
+script = ExtResource("8")
+outfit = "Lemon"

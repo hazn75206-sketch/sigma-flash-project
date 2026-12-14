@@ -1,0 +1,1137 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" uid="uid://c4vpg36xlhl5j" path="res://sigma_ui/atlas/SG_UI_Common_Icon.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bot5a6ogjh1nf" path="res://sigma_ui/atlas/SG_UI_Common_assets.png" id="2"]
+[ext_resource type="FontFile" uid="uid://coi33gw081rmf" path="res://sigma_ui/font/roboto-condensed.bold-italic.ttf" id="3"]
+[ext_resource type="Texture2D" uid="uid://dvixl7ske8vr3" path="res://sigma_ui/bg/Lobby_ShowBG_Sky.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://diwqcxe6wl47o" path="res://sigma_ui/bg/Lobby_ShowBG_OutsideL2_A.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://bo0jm0tx55lui" path="res://sigma_ui/atlas/SG_UI_Pack_Extra.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://bbcg4hod41fcy" path="res://sigma_ui/atlas/SG_UI_Pack_Hud.png" id="7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_g4o14"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rj0nx"]
+atlas = ExtResource("1")
+region = Rect2(655, 117, 34, 32)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4ryth"]
+content_margin_left = 0.0
+content_margin_top = 4.0
+content_margin_right = 0.0
+content_margin_bottom = 4.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.23, 0.78, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kp8hg"]
+content_margin_left = 0.0
+content_margin_top = 4.0
+content_margin_right = 0.0
+content_margin_bottom = 4.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.23, 0.78, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_f6ri1"]
+content_margin_left = 0.0
+content_margin_top = 4.0
+content_margin_right = 0.0
+content_margin_bottom = 4.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.2, 0.25, 0.45, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_og5ky"]
+content_margin_left = 12.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+texture = ExtResource("2")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 4.0
+region_rect = Rect2(345, 372, 12, 12)
+modulate_color = Color(0.23, 0.78, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7vldq"]
+content_margin_left = 12.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+texture = ExtResource("2")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 4.0
+region_rect = Rect2(345, 372, 12, 12)
+modulate_color = Color(0.12, 0.15, 0.3, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_atr1x"]
+bg_color = Color(0.3, 0.4, 0.7, 0.6)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bs3sr"]
+
+[sub_resource type="Theme" id="Theme_2auji"]
+default_font = ExtResource("3")
+default_font_size = 20
+Button/colors/font_color = Color(1, 1, 1, 1)
+Button/colors/font_focus_color = Color(1, 1, 1, 1)
+Button/colors/font_hover_color = Color(1, 1, 1, 1)
+Button/colors/font_outline_color = Color(0.02, 0.03, 0.1, 0.85)
+Button/colors/font_pressed_color = Color(1, 1, 1, 1)
+Button/constants/outline_size = 3
+Button/styles/focus = SubResource("StyleBoxEmpty_g4o14")
+CheckBox/colors/font_outline_color = Color(0.02, 0.03, 0.1, 0.85)
+CheckBox/constants/outline_size = 3
+HSlider/icons/grabber = SubResource("AtlasTexture_rj0nx")
+HSlider/icons/grabber_highlight = SubResource("AtlasTexture_rj0nx")
+HSlider/styles/grabber_area = SubResource("StyleBoxTexture_4ryth")
+HSlider/styles/grabber_area_highlight = SubResource("StyleBoxTexture_kp8hg")
+HSlider/styles/slider = SubResource("StyleBoxTexture_f6ri1")
+Label/colors/font_outline_color = Color(0.02, 0.03, 0.1, 0.85)
+Label/constants/outline_size = 3
+LineEdit/colors/font_outline_color = Color(0.02, 0.03, 0.1, 0.85)
+LineEdit/constants/outline_size = 3
+LineEdit/styles/focus = SubResource("StyleBoxTexture_og5ky")
+LineEdit/styles/normal = SubResource("StyleBoxTexture_7vldq")
+VScrollBar/styles/grabber = SubResource("StyleBoxFlat_atr1x")
+VScrollBar/styles/scroll = SubResource("StyleBoxEmpty_bs3sr")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0lp6p"]
+atlas = ExtResource("6")
+region = Rect2(500, 880, 74, 74)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mon4w"]
+atlas = ExtResource("6")
+region = Rect2(0, 0, 215, 213)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2wl0e"]
+atlas = ExtResource("6")
+region = Rect2(800, 791, 82, 82)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5r0h3"]
+atlas = ExtResource("6")
+region = Rect2(809, 586, 96, 96)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bp6nb"]
+atlas = ExtResource("6")
+region = Rect2(897, 1036, 60, 58)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lprta"]
+atlas = ExtResource("6")
+region = Rect2(450, 1036, 44, 62)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xsl2p"]
+atlas = ExtResource("6")
+region = Rect2(424, 1100, 53, 52)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lmah2"]
+atlas = ExtResource("6")
+region = Rect2(282, 1197, 62, 37)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_him04"]
+atlas = ExtResource("7")
+region = Rect2(190, 361, 43, 48)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_agtxj"]
+atlas = ExtResource("6")
+region = Rect2(380, 1100, 42, 52)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e5fqs"]
+atlas = ExtResource("6")
+region = Rect2(579, 1100, 50, 47)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kq8oc"]
+atlas = ExtResource("7")
+region = Rect2(455, 461, 42, 39)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u0m1h"]
+atlas = ExtResource("6")
+region = Rect2(0, 1100, 55, 55)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sxkki"]
+atlas = ExtResource("6")
+region = Rect2(479, 1100, 43, 51)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yme3b"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.06, 0.08, 0.2, 0.92)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2tjdr"]
+content_margin_left = 8.0
+content_margin_top = 2.0
+content_margin_right = 8.0
+content_margin_bottom = 2.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.3, 0.75, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7pll6"]
+content_margin_left = 8.0
+content_margin_top = 2.0
+content_margin_right = 8.0
+content_margin_bottom = 2.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.85, 0.87, 0.92, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fuvot"]
+content_margin_left = 6.0
+content_margin_top = 2.0
+content_margin_right = 6.0
+content_margin_bottom = 2.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.3, 0.7, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j3fmx"]
+content_margin_left = 6.0
+content_margin_top = 2.0
+content_margin_right = 6.0
+content_margin_bottom = 2.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.2, 0.5, 0.85, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tcwyf"]
+atlas = ExtResource("6")
+region = Rect2(654, 1236, 23, 22)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3gy0u"]
+content_margin_left = 6.0
+content_margin_top = 2.0
+content_margin_right = 6.0
+content_margin_bottom = 2.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.3, 0.7, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_80s8l"]
+content_margin_left = 6.0
+content_margin_top = 2.0
+content_margin_right = 6.0
+content_margin_bottom = 2.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.2, 0.5, 0.85, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xg8q1"]
+atlas = ExtResource("6")
+region = Rect2(679, 1236, 20, 22)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1kxxv"]
+content_margin_left = 6.0
+content_margin_top = 2.0
+content_margin_right = 6.0
+content_margin_bottom = 2.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.3, 0.7, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ffffl"]
+content_margin_left = 6.0
+content_margin_top = 2.0
+content_margin_right = 6.0
+content_margin_bottom = 2.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.2, 0.5, 0.85, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_shrvs"]
+atlas = ExtResource("6")
+region = Rect2(701, 1236, 20, 20)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pdvl0"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+texture = ExtResource("2")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(431, 390, 12, 12)
+modulate_color = Color(0.06, 0.08, 0.2, 0.92)
+
+[node name="_Control_1327" type="Control" unique_id=1716256772]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = SubResource("Theme_2auji")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=616167893]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=498376938]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("5")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=836953941]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0, 0, 0.05, 0.35)
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=1389225022]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_0lp6p")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Control" type="Control" parent="." unique_id=909604926]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Control" type="Control" parent="Control" unique_id=1735118832]
+anchors_preset = 0
+offset_left = 134.09233
+offset_top = 446.23334
+offset_right = 346.09235
+offset_bottom = 658.23334
+scale = Vector2(0.51666665, 0.51666665)
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="Control/Control" unique_id=1271245302]
+layout_mode = 0
+offset_right = 212.0
+offset_bottom = 212.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_mon4w")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control/Control" unique_id=1132885591]
+layout_mode = 0
+offset_left = 68.0
+offset_top = 68.0
+offset_right = 144.0
+offset_bottom = 144.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_2wl0e")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Pilih" type="ReferenceRect" parent="Control/Control" unique_id=599232883]
+visible = false
+layout_mode = 0
+offset_right = 212.0
+offset_bottom = 212.0
+mouse_filter = 2
+border_color = Color(1, 0.85, 0.25, 1)
+border_width = 3.0
+editor_only = false
+
+[node name="Label" type="Label" parent="Control/Control" unique_id=775041125]
+layout_mode = 0
+offset_top = 214.0
+offset_right = 212.0
+offset_bottom = 237.0
+theme_override_colors/font_color = Color(1, 1, 1, 0.85)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 13
+text = "Joystick"
+horizontal_alignment = 1
+
+[node name="Control2" type="Control" parent="Control" unique_id=777270741]
+anchors_preset = 0
+offset_left = 777.1113
+offset_top = 331.78336
+offset_right = 901.1113
+offset_bottom = 455.78336
+scale = Vector2(0.9583333, 0.9583333)
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="Control/Control2" unique_id=1936433335]
+layout_mode = 0
+offset_right = 124.0
+offset_bottom = 124.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_5r0h3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control/Control2" unique_id=1598347434]
+layout_mode = 0
+offset_left = 26.039999
+offset_top = 26.039999
+offset_right = 97.96
+offset_bottom = 97.96
+mouse_filter = 2
+texture = SubResource("AtlasTexture_bp6nb")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Pilih" type="ReferenceRect" parent="Control/Control2" unique_id=216731051]
+visible = false
+layout_mode = 0
+offset_right = 124.0
+offset_bottom = 124.0
+mouse_filter = 2
+border_color = Color(1, 0.85, 0.25, 1)
+border_width = 3.0
+editor_only = false
+
+[node name="Label" type="Label" parent="Control/Control2" unique_id=1993163881]
+layout_mode = 0
+offset_top = 126.0
+offset_right = 124.0
+offset_bottom = 149.0
+theme_override_colors/font_color = Color(1, 1, 1, 0.85)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 13
+text = "Tembak"
+horizontal_alignment = 1
+
+[node name="Control3" type="Control" parent="Control" unique_id=492349374]
+anchors_preset = 0
+offset_left = 299.706
+offset_top = 339.0
+offset_right = 387.706
+offset_bottom = 427.0
+scale = Vector2(0.9, 0.9)
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="Control/Control3" unique_id=1815854294]
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 88.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_5r0h3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control/Control3" unique_id=375606199]
+layout_mode = 0
+offset_left = 18.48
+offset_top = 18.48
+offset_right = 69.52
+offset_bottom = 69.52
+mouse_filter = 2
+texture = SubResource("AtlasTexture_bp6nb")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Pilih" type="ReferenceRect" parent="Control/Control3" unique_id=1505326734]
+visible = false
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 88.0
+mouse_filter = 2
+border_color = Color(1, 0.85, 0.25, 1)
+border_width = 3.0
+editor_only = false
+
+[node name="Label" type="Label" parent="Control/Control3" unique_id=1473594989]
+layout_mode = 0
+offset_top = 90.0
+offset_right = 93.0
+offset_bottom = 113.0
+theme_override_colors/font_color = Color(1, 1, 1, 0.85)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 13
+text = "Tembak Kiri"
+horizontal_alignment = 1
+
+[node name="Control4" type="Control" parent="Control" unique_id=1381134844]
+anchors_preset = 0
+offset_left = 920.5027
+offset_top = 306.86667
+offset_right = 1000.5027
+offset_bottom = 386.86667
+scale = Vector2(1.2083334, 1.2083334)
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="Control/Control4" unique_id=492100614]
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 80.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_5r0h3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control/Control4" unique_id=564879553]
+layout_mode = 0
+offset_left = 16.8
+offset_top = 16.8
+offset_right = 63.199997
+offset_bottom = 63.199997
+mouse_filter = 2
+texture = SubResource("AtlasTexture_lprta")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Pilih" type="ReferenceRect" parent="Control/Control4" unique_id=22810118]
+visible = false
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 80.0
+mouse_filter = 2
+border_color = Color(1, 0.85, 0.25, 1)
+border_width = 3.0
+editor_only = false
+
+[node name="Label" type="Label" parent="Control/Control4" unique_id=80416019]
+layout_mode = 0
+offset_top = 82.0
+offset_right = 80.0
+offset_bottom = 105.0
+theme_override_colors/font_color = Color(1, 1, 1, 0.85)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 13
+text = "Lompat"
+horizontal_alignment = 1
+
+[node name="Control5" type="Control" parent="Control" unique_id=918809046]
+anchors_preset = 0
+offset_left = 872.8177
+offset_top = 498.46664
+offset_right = 952.8177
+offset_bottom = 578.4667
+scale = Vector2(0.93333334, 0.93333334)
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="Control/Control5" unique_id=758097747]
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 80.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_5r0h3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control/Control5" unique_id=1378545369]
+layout_mode = 0
+offset_left = 16.8
+offset_top = 16.8
+offset_right = 63.199997
+offset_bottom = 63.199997
+mouse_filter = 2
+texture = SubResource("AtlasTexture_xsl2p")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Pilih" type="ReferenceRect" parent="Control/Control5" unique_id=475990027]
+visible = false
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 80.0
+mouse_filter = 2
+border_color = Color(1, 0.85, 0.25, 1)
+border_width = 3.0
+editor_only = false
+
+[node name="Label" type="Label" parent="Control/Control5" unique_id=1113303683]
+layout_mode = 0
+offset_top = 82.0
+offset_right = 80.0
+offset_bottom = 105.0
+theme_override_colors/font_color = Color(1, 1, 1, 0.85)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 13
+text = "Jongkok"
+horizontal_alignment = 1
+
+[node name="Control6" type="Control" parent="Control" unique_id=1002599923]
+anchors_preset = 0
+offset_left = 747.9787
+offset_top = 514.6667
+offset_right = 827.9787
+offset_bottom = 594.6667
+scale = Vector2(0.93333334, 0.93333334)
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="Control/Control6" unique_id=1145471911]
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 80.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_5r0h3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control/Control6" unique_id=666549300]
+layout_mode = 0
+offset_left = 16.8
+offset_top = 16.8
+offset_right = 63.199997
+offset_bottom = 63.199997
+mouse_filter = 2
+texture = SubResource("AtlasTexture_lmah2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Pilih" type="ReferenceRect" parent="Control/Control6" unique_id=1618532709]
+visible = false
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 80.0
+mouse_filter = 2
+border_color = Color(1, 0.85, 0.25, 1)
+border_width = 3.0
+editor_only = false
+
+[node name="Label" type="Label" parent="Control/Control6" unique_id=520816608]
+layout_mode = 0
+offset_top = 82.0
+offset_right = 80.0
+offset_bottom = 105.0
+theme_override_colors/font_color = Color(1, 1, 1, 0.85)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 13
+text = "Tiarap"
+horizontal_alignment = 1
+
+[node name="Control7" type="Control" parent="Control" unique_id=1695060626]
+anchors_preset = 0
+offset_left = 645.6137
+offset_top = 523.26666
+offset_right = 725.6137
+offset_bottom = 603.26666
+scale = Vector2(0.9583333, 0.9583333)
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="Control/Control7" unique_id=299419568]
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 80.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_5r0h3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control/Control7" unique_id=2058738929]
+layout_mode = 0
+offset_left = 16.8
+offset_top = 16.8
+offset_right = 63.199997
+offset_bottom = 63.199997
+mouse_filter = 2
+texture = SubResource("AtlasTexture_him04")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Pilih" type="ReferenceRect" parent="Control/Control7" unique_id=328489971]
+visible = false
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 80.0
+mouse_filter = 2
+border_color = Color(1, 0.85, 0.25, 1)
+border_width = 3.0
+editor_only = false
+
+[node name="Label" type="Label" parent="Control/Control7" unique_id=1817027257]
+layout_mode = 0
+offset_top = 82.0
+offset_right = 80.0
+offset_bottom = 105.0
+theme_override_colors/font_color = Color(1, 1, 1, 0.85)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 13
+text = "Tas"
+horizontal_alignment = 1
+
+[node name="Control8" type="Control" parent="Control" unique_id=843532999]
+anchors_preset = 0
+offset_left = 57.031662
+offset_top = 186.06665
+offset_right = 137.03166
+offset_bottom = 266.06665
+scale = Vector2(1.1083333, 1.1083333)
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="Control/Control8" unique_id=308852553]
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 80.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_5r0h3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control/Control8" unique_id=1734756816]
+layout_mode = 0
+offset_left = 16.8
+offset_top = 16.8
+offset_right = 63.199997
+offset_bottom = 63.199997
+mouse_filter = 2
+texture = SubResource("AtlasTexture_agtxj")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Pilih" type="ReferenceRect" parent="Control/Control8" unique_id=177605123]
+visible = false
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 80.0
+mouse_filter = 2
+border_color = Color(1, 0.85, 0.25, 1)
+border_width = 3.0
+editor_only = false
+
+[node name="Label" type="Label" parent="Control/Control8" unique_id=1497172981]
+layout_mode = 0
+offset_top = 82.0
+offset_right = 104.0
+offset_bottom = 105.0
+theme_override_colors/font_color = Color(1, 1, 1, 0.85)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 13
+text = "Ganti Senjata"
+horizontal_alignment = 1
+
+[node name="Control9" type="Control" parent="Control" unique_id=891086557]
+anchors_preset = 0
+offset_left = 177.90399
+offset_top = 264.90002
+offset_right = 261.904
+offset_bottom = 348.90002
+scale = Vector2(1.15, 1.15)
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="Control/Control9" unique_id=1036204383]
+layout_mode = 0
+offset_right = 84.0
+offset_bottom = 84.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_5r0h3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control/Control9" unique_id=1337607204]
+layout_mode = 0
+offset_left = 17.64
+offset_top = 17.64
+offset_right = 66.36
+offset_bottom = 66.36
+mouse_filter = 2
+texture = SubResource("AtlasTexture_e5fqs")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Pilih" type="ReferenceRect" parent="Control/Control9" unique_id=1821075201]
+visible = false
+layout_mode = 0
+offset_right = 84.0
+offset_bottom = 84.0
+mouse_filter = 2
+border_color = Color(1, 0.85, 0.25, 1)
+border_width = 3.0
+editor_only = false
+
+[node name="Label" type="Label" parent="Control/Control9" unique_id=1260630516]
+layout_mode = 0
+offset_top = 86.0
+offset_right = 106.0
+offset_bottom = 109.0
+theme_override_colors/font_color = Color(1, 1, 1, 0.85)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 13
+text = "Lari Otomatis"
+horizontal_alignment = 1
+
+[node name="Control10" type="Control" parent="Control" unique_id=42340436]
+anchors_preset = 0
+offset_left = 41.425335
+offset_top = 356.33334
+offset_right = 121.42534
+offset_bottom = 436.33334
+scale = Vector2(0.9916667, 0.9916667)
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="Control/Control10" unique_id=1066112672]
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 80.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_5r0h3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control/Control10" unique_id=1114633820]
+layout_mode = 0
+offset_left = 16.8
+offset_top = 16.8
+offset_right = 63.199997
+offset_bottom = 63.199997
+mouse_filter = 2
+texture = SubResource("AtlasTexture_kq8oc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Pilih" type="ReferenceRect" parent="Control/Control10" unique_id=1470883361]
+visible = false
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 80.0
+mouse_filter = 2
+border_color = Color(1, 0.85, 0.25, 1)
+border_width = 3.0
+editor_only = false
+
+[node name="Label" type="Label" parent="Control/Control10" unique_id=298925705]
+layout_mode = 0
+offset_top = 82.0
+offset_right = 80.0
+offset_bottom = 105.0
+theme_override_colors/font_color = Color(1, 1, 1, 0.85)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 13
+text = "Kotak P3K"
+horizontal_alignment = 1
+
+[node name="Control11" type="Control" parent="Control" unique_id=24140623]
+anchors_preset = 0
+offset_left = 735.98834
+offset_top = 246.08333
+offset_right = 811.98834
+offset_bottom = 322.0833
+scale = Vector2(0.7083333, 0.7083333)
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="Control/Control11" unique_id=761942514]
+layout_mode = 0
+offset_right = 76.0
+offset_bottom = 76.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_5r0h3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control/Control11" unique_id=182666221]
+layout_mode = 0
+offset_left = 15.959999
+offset_top = 15.959999
+offset_right = 60.039997
+offset_bottom = 60.039997
+mouse_filter = 2
+texture = SubResource("AtlasTexture_u0m1h")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Pilih" type="ReferenceRect" parent="Control/Control11" unique_id=845341815]
+visible = false
+layout_mode = 0
+offset_right = 76.0
+offset_bottom = 76.0
+mouse_filter = 2
+border_color = Color(1, 0.85, 0.25, 1)
+border_width = 3.0
+editor_only = false
+
+[node name="Label" type="Label" parent="Control/Control11" unique_id=335380669]
+layout_mode = 0
+offset_top = 78.0
+offset_right = 76.0
+offset_bottom = 101.0
+theme_override_colors/font_color = Color(1, 1, 1, 0.85)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 13
+text = "Bidik"
+horizontal_alignment = 1
+
+[node name="Control12" type="Control" parent="Control" unique_id=591002576]
+modulate = Color(1, 1, 1, 0.35)
+anchors_preset = 0
+offset_left = 614.7
+offset_top = 442.5
+offset_right = 682.7
+offset_bottom = 510.5
+scale = Vector2(0.75, 0.75)
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="Control/Control12" unique_id=207396465]
+layout_mode = 0
+offset_right = 68.0
+offset_bottom = 68.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_5r0h3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Control/Control12" unique_id=1619237503]
+layout_mode = 0
+offset_left = 14.28
+offset_top = 14.28
+offset_right = 53.719997
+offset_bottom = 53.719997
+mouse_filter = 2
+texture = SubResource("AtlasTexture_sxkki")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Pilih" type="ReferenceRect" parent="Control/Control12" unique_id=1694981624]
+visible = false
+layout_mode = 0
+offset_right = 68.0
+offset_bottom = 68.0
+mouse_filter = 2
+border_color = Color(1, 0.85, 0.25, 1)
+border_width = 3.0
+editor_only = false
+
+[node name="Label" type="Label" parent="Control/Control12" unique_id=483025692]
+layout_mode = 0
+offset_top = 70.0
+offset_right = 73.0
+offset_bottom = 93.0
+theme_override_colors/font_color = Color(1, 1, 1, 0.85)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 13
+text = "Isi Peluru"
+horizontal_alignment = 1
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=518462289]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -170.0
+offset_top = 6.0
+offset_right = 170.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_yme3b")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=1989172573]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/VBoxContainer" unique_id=1633869747]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/HBoxContainer" unique_id=805475789]
+custom_minimum_size = Vector2(160, 40)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxTexture_2tjdr")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_2tjdr")
+theme_override_styles/hover = SubResource("StyleBoxTexture_2tjdr")
+theme_override_styles/focus = SubResource("StyleBoxTexture_2tjdr")
+text = "PRESET 1"
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/HBoxContainer" unique_id=1017797491]
+custom_minimum_size = Vector2(160, 40)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.25, 0.28, 0.4, 1)
+theme_override_colors/font_pressed_color = Color(0.25, 0.28, 0.4, 1)
+theme_override_colors/font_hover_color = Color(0.25, 0.28, 0.4, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxTexture_7pll6")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_7pll6")
+theme_override_styles/hover = SubResource("StyleBoxTexture_7pll6")
+theme_override_styles/focus = SubResource("StyleBoxTexture_7pll6")
+text = "PRESET 2"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="PanelContainer/VBoxContainer" unique_id=1079089676]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/HBoxContainer2" unique_id=895872838]
+custom_minimum_size = Vector2(98, 34)
+layout_mode = 2
+tooltip_text = "Keluar"
+theme_override_styles/normal = SubResource("StyleBoxTexture_fuvot")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_j3fmx")
+theme_override_styles/hover = SubResource("StyleBoxTexture_fuvot")
+icon = SubResource("AtlasTexture_tcwyf")
+icon_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/HBoxContainer2" unique_id=1611288733]
+custom_minimum_size = Vector2(98, 34)
+layout_mode = 2
+tooltip_text = "Reset"
+theme_override_styles/normal = SubResource("StyleBoxTexture_3gy0u")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_80s8l")
+theme_override_styles/hover = SubResource("StyleBoxTexture_3gy0u")
+icon = SubResource("AtlasTexture_xg8q1")
+icon_alignment = 1
+
+[node name="Button3" type="Button" parent="PanelContainer/VBoxContainer/HBoxContainer2" unique_id=395702064]
+custom_minimum_size = Vector2(98, 34)
+layout_mode = 2
+tooltip_text = "Simpan"
+theme_override_styles/normal = SubResource("StyleBoxTexture_1kxxv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ffffl")
+theme_override_styles/hover = SubResource("StyleBoxTexture_1kxxv")
+icon = SubResource("AtlasTexture_shrvs")
+icon_alignment = 1
+
+[node name="PanelContainer2" type="PanelContainer" parent="." unique_id=805130616]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -230.0
+offset_top = -118.0
+offset_right = 230.0
+offset_bottom = -10.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_pdvl0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer2" unique_id=443268893]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="PanelContainer2/VBoxContainer" unique_id=754458883]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.85, 0.25, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 17
+text = "Ketuk tombol untuk memilih, geser untuk memindah"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer2/VBoxContainer" unique_id=765537387]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="PanelContainer2/VBoxContainer/HBoxContainer" unique_id=1367826323]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 16
+text = "Ukuran"
+
+[node name="HSlider" type="HSlider" parent="PanelContainer2/VBoxContainer/HBoxContainer" unique_id=1014226032]
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 50.0
+max_value = 160.0
+value = 50.0
+editable = false
+
+[node name="Label2" type="Label" parent="PanelContainer2/VBoxContainer/HBoxContainer" unique_id=108379828]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 16
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="PanelContainer2/VBoxContainer" unique_id=2025685106]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="PanelContainer2/VBoxContainer/HBoxContainer2" unique_id=1590940016]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 16
+text = "Transparansi"
+
+[node name="HSlider" type="HSlider" parent="PanelContainer2/VBoxContainer/HBoxContainer2" unique_id=582061253]
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 20.0
+value = 20.0
+editable = false
+
+[node name="Label2" type="Label" parent="PanelContainer2/VBoxContainer/HBoxContainer2" unique_id=104673333]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 16

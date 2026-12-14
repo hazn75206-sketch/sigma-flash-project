@@ -1,0 +1,78 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function masuk() {
+      return request.auth != null;
+    }
+
+    function admin() {
+      return masuk()
+        && exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+        && get(/databases/$(database)/documents/admins/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    function dihapus(uid) {
+      return exists(/databases/$(database)/documents/config/akun_kontrol)
+        && get(/databases/$(database)/documents/config/akun_kontrol).data.dihapus is list
+        && uid in get(/databases/$(database)/documents/config/akun_kontrol).data.dihapus;
+    }
+
+    match /players/{uid} {
+      allow get: if masuk() && (request.auth.uid == uid || admin());
+      allow list: if admin();
+
+      allow create: if (masuk()
+        && request.auth.uid == uid
+        && request.resource.data.uid == uid
+        && request.resource.data.get('verifikasi', false) == false
+        && request.resource.data.get('banned', false) == false
+        && request.resource.data.get('pemilik', false) == false
+        && request.resource.data.get('unlocks', {}) == {}
+        && !dihapus(uid)) || admin();
+
+      allow update: if masuk() && (
+        (
+          request.auth.uid == uid
+          && request.resource.data.uid == uid
+          && request.resource.data.get('banned', false) == resource.data.get('banned', false)
+          && request.resource.data.get('verifikasi', false) == resource.data.get('verifikasi', false)
+          && request.resource.data.get('admin_rev', 0) == resource.data.get('admin_rev', 0)
+          && request.resource.data.get('pemilik', false) == resource.data.get('pemilik', false)
+          && request.resource.data.get('unlocks', {}) == resource.data.get('unlocks', {})
+          && !dihapus(uid)
+        )
+        || admin()
+      );
+
+      allow delete: if admin();
+    }
+
+    match /admins/{uid} {
+      allow read: if masuk() && (request.auth.uid == uid || admin());
+      allow write: if false;
+    }
+
+    match /config/{doc} {
+      allow read: if masuk();
+      allow write: if admin();
+    }
+
+    match /config/pengaturan {
+      allow read: if true;
+      allow write: if admin();
+    }
+
+    match /config/id_pemain {
+      allow read: if masuk();
+      allow create: if (masuk() && request.resource.data.nilai == 1) || admin();
+      allow update: if (masuk() && request.resource.data.nilai == resource.data.nilai + 1) || admin();
+      allow delete: if admin();
+    }
+
+    match /logs/{doc} {
+      allow read, write: if admin();
+    }
+  }
+}

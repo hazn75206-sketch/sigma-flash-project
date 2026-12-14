@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512" height="512" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="borderGold" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#FFF500"/>
+      <stop offset="0.48" stop-color="#FFD900"/>
+      <stop offset="1" stop-color="#F28A00"/>
+    </linearGradient>
+    <linearGradient id="innerRed" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#A51B08"/>
+      <stop offset="0.55" stop-color="#7D1008"/>
+      <stop offset="1" stop-color="#4B0807"/>
+    </linearGradient>
+    <linearGradient id="letterGold" x1="0.15" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#FFF400"/>
+      <stop offset="0.58" stop-color="#FFE000"/>
+      <stop offset="1" stop-color="#F59A00"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer gold hexagonal frame -->
+  <path d="M300 91
+           L510 211
+           Q518 216 518 226
+           L518 445
+           Q518 455 509 461
+           L309 574
+           Q300 580 291 574
+           L91 461
+           Q82 456 82 445
+           L82 226
+           Q82 216 91 211
+           L291 91
+           Q296 88 300 91 Z"
+        fill="url(#borderGold)"/>
+
+  <!-- Dark red inset -->
+  <path d="M300 124
+           L480 227
+           L480 430
+           L300 536
+           L120 430
+           L120 227 Z"
+        fill="url(#innerRed)"/>
+
+  <!-- Central V mark -->
+  <path d="M198 207
+           L256 207
+           L300 388
+           L344 207
+           L402 207
+           L328 457
+           L272 457 Z"
+        fill="url(#letterGold)"/>
+</svg>

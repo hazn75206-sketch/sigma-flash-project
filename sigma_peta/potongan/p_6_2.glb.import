@@ -1,0 +1,1301 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://ctul1875r8l36"
+path="res://.godot/imported/p_6_2.glb-d377d766f03e06189b1b97d3c4bf03b4.scn"
+
+[deps]
+
+source_file="res://sigma_peta/potongan/p_6_2.glb"
+dest_files=["res://.godot/imported/p_6_2.glb-d377d766f03e06189b1b97d3c4bf03b4.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="p_6_2"
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"nodes": {
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (1)5/cap50": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (1)5/cap50/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (13)5/cap59": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (13)5/cap59/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (14)5/cap60": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (14)5/cap60/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (2)5/cap51": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (2)5/cap51/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (3)5/cap52": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (3)5/cap52/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (4)5/cap53": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (4)5/cap53/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (5)5/cap54": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (5)5/cap54/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (6)5/cap55": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (6)5/cap55/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (7)5/cap56": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (7)5/cap56/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (8)5/cap57": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (8)5/cap57/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (9)5/cap58": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule (9)5/cap58/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule5/cap49": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn5/Capsule5/cap49/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (1)6/cap62": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (1)6/cap62/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (13)6/cap71": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (13)6/cap71/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (14)6/cap72": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (14)6/cap72/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (2)6/cap63": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (2)6/cap63/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (3)6/cap64": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (3)6/cap64/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (4)6/cap65": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (4)6/cap65/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (5)6/cap66": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (5)6/cap66/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (6)6/cap67": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (6)6/cap67/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (7)6/cap68": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (7)6/cap68/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (8)6/cap69": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (8)6/cap69/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (9)6/cap70": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule (9)6/cap70/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule6/cap61": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z8/L_Col_Dyn6/Capsule6/cap61/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (1)2/cap14": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (1)2/cap14/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (13)2/cap23": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (13)2/cap23/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (14)2/cap24": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (14)2/cap24/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (2)2/cap15": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (2)2/cap15/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (3)2/cap16": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (3)2/cap16/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (4)2/cap17": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (4)2/cap17/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (5)2/cap18": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (5)2/cap18/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (6)2/cap19": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (6)2/cap19/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (7)2/cap20": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (7)2/cap20/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (8)2/cap21": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (8)2/cap21/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (9)2/cap22": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule (9)2/cap22/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule2/cap13": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x24_z9/L_Col_Dyn2/Capsule2/cap13/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (1)/cap2": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (1)/cap2/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (13)/cap11": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (13)/cap11/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (14)/cap12": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (14)/cap12/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (2)/cap3": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (2)/cap3/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (3)/cap4": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (3)/cap4/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (4)/cap5": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (4)/cap5/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (5)/cap6": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (5)/cap6/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (6)/cap7": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (6)/cap7/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (7)/cap8": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (7)/cap8/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (8)/cap9": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (8)/cap9/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (9)/cap10": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule (9)/cap10/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule/cap": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z8/L_Col_Dyn/Capsule/cap/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (1)3/cap26": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (1)3/cap26/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (13)3/cap35": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (13)3/cap35/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (14)3/cap36": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (14)3/cap36/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (2)3/cap27": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (2)3/cap27/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (3)3/cap28": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (3)3/cap28/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (4)3/cap29": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (4)3/cap29/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (5)3/cap30": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (5)3/cap30/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (6)3/cap31": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (6)3/cap31/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (7)3/cap32": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (7)3/cap32/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (8)3/cap33": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (8)3/cap33/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (9)3/cap34": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule (9)3/cap34/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule3/cap25": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn3/Capsule3/cap25/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (1)4/cap38": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (1)4/cap38/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (13)4/cap47": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (13)4/cap47/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (14)4/cap48": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (14)4/cap48/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (2)4/cap39": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (2)4/cap39/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (3)4/cap40": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (3)4/cap40/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (4)4/cap41": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (4)4/cap41/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (5)4/cap42": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (5)4/cap42/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (6)4/cap43": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (6)4/cap43/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (7)4/cap44": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (7)4/cap44/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (8)4/cap45": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (8)4/cap45/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (9)4/cap46": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule (9)4/cap46/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule4/cap37": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_Col_Dyn4/Capsule4/cap37/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (10)3/box94": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (10)3/box94/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (11)3/box95": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (11)3/box95/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (12)3/box96": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (12)3/box96/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (13)3/box97": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (13)3/box97/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (14)3/box98": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (14)3/box98/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (15)3/box99": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (15)3/box99/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (16)3/box100": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (16)3/box100/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (17)3/box101": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (17)3/box101/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (18)3/box102": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (18)3/box102/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (19)3/box103": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (19)3/box103/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (20)3/box104": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (20)3/box104/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (21)3/box105": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (21)3/box105/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (22)3/box106": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (22)3/box106/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (23)3/box107": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (23)3/box107/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (24)3/box108": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (24)3/box108/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (25)3/box109": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (25)3/box109/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (26)3/box110": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (26)3/box110/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (27)3/box111": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (27)3/box111/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (28)3/box112": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (28)3/box112/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (29)3/box113": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (29)3/box113/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (30)3/box128": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (30)3/box128/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (31)3/box114": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (31)3/box114/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (32)3/box115": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (32)3/box115/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (33)3/box116": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (33)3/box116/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (34)3/box117": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (34)3/box117/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (35)3/box118": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (35)3/box118/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (36)3/box119": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (36)3/box119/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (37)3/box120": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (37)3/box120/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (38)3/box121": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (38)3/box121/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (39)3/box122": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (39)3/box122/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (40)3/box123": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (40)3/box123/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (41)3/box124": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (41)3/box124/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (42)3/box125": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (42)3/box125/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (43)3/box126": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (43)3/box126/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (44)3/box127": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (44)3/box127/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (45)3/box129": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (45)3/box129/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (46)3/box130": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (46)3/box130/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (47)3/box131": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (47)3/box131/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (48)3/box132": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (48)3/box132/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (49)3/box133": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (49)3/box133/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (50)3/box134": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (50)3/box134/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (51)3/box135": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (51)3/box135/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (52)3/box136": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (52)3/box136/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (53)3/box137": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (53)3/box137/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (54)3/box138": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (54)3/box138/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (9)3/box93": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(16)/CommonBuilding_House_H_LOD03/Col3/col (9)3/box93/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (10)/box2": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (10)/box2/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (11)/box3": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (11)/box3/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (12)/box4": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (12)/box4/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (13)/box5": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (13)/box5/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (14)/box6": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (14)/box6/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (15)/box7": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (15)/box7/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (16)/box8": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (16)/box8/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (17)/box9": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (17)/box9/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (18)/box10": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (18)/box10/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (19)/box11": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (19)/box11/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (20)/box12": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (20)/box12/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (21)/box13": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (21)/box13/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (22)/box14": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (22)/box14/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (23)/box15": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (23)/box15/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (24)/box16": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (24)/box16/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (25)/box17": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (25)/box17/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (26)/box18": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (26)/box18/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (27)/box19": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (27)/box19/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (28)/box20": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (28)/box20/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (29)/box21": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (29)/box21/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (30)/box36": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (30)/box36/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (31)/box22": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (31)/box22/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (32)/box23": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (32)/box23/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (33)/box24": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (33)/box24/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (34)/box25": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (34)/box25/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (35)/box26": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (35)/box26/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (36)/box27": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (36)/box27/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (37)/box28": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (37)/box28/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (38)/box29": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (38)/box29/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (39)/box30": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (39)/box30/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (40)/box31": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (40)/box31/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (41)/box32": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (41)/box32/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (42)/box33": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (42)/box33/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (43)/box34": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (43)/box34/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (44)/box35": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (44)/box35/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (45)/box37": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (45)/box37/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (46)/box38": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (46)/box38/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (47)/box39": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (47)/box39/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (48)/box40": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (48)/box40/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (49)/box41": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (49)/box41/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (50)/box42": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (50)/box42/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (51)/box43": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (51)/box43/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (52)/box44": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (52)/box44/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (53)/box45": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (53)/box45/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (54)/box46": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (54)/box46/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (9)/box": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(4)/CommonBuilding_House_H_LOD0/Col/col (9)/box/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (10)2/box48": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (10)2/box48/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (11)2/box49": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (11)2/box49/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (12)2/box50": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (12)2/box50/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (13)2/box51": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (13)2/box51/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (14)2/box52": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (14)2/box52/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (15)2/box53": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (15)2/box53/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (16)2/box54": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (16)2/box54/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (17)2/box55": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (17)2/box55/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (18)2/box56": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (18)2/box56/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (19)2/box57": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (19)2/box57/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (20)2/box58": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (20)2/box58/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (21)2/box59": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (21)2/box59/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (22)2/box60": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (22)2/box60/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (23)2/box61": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (23)2/box61/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (24)2/box62": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (24)2/box62/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (25)2/box63": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (25)2/box63/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (26)2/box64": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (26)2/box64/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (27)2/box65": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (27)2/box65/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (28)2/box66": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (28)2/box66/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (29)2/box67": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (29)2/box67/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (30)2/box82": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (30)2/box82/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (31)2/box68": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (31)2/box68/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (32)2/box69": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (32)2/box69/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (33)2/box70": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (33)2/box70/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (34)2/box71": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (34)2/box71/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (35)2/box72": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (35)2/box72/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (36)2/box73": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (36)2/box73/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (37)2/box74": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (37)2/box74/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (38)2/box75": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (38)2/box75/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (39)2/box76": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (39)2/box76/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (40)2/box77": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (40)2/box77/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (41)2/box78": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (41)2/box78/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (42)2/box79": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (42)2/box79/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (43)2/box80": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (43)2/box80/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (44)2/box81": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (44)2/box81/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (45)2/box83": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (45)2/box83/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (46)2/box84": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (46)2/box84/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (47)2/box85": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (47)2/box85/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (48)2/box86": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (48)2/box86/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (49)2/box87": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (49)2/box87/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (50)2/box88": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (50)2/box88/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (51)2/box89": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (51)2/box89/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (52)2/box90": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (52)2/box90/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (53)2/box91": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (53)2/box91/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (54)2/box92": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (54)2/box92/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (9)2/box47": {
+"node/node_type": "StaticBody3D"
+},
+"PATH:LS_x25_z9/L_CommonBuilding_House_H(7)/CommonBuilding_House_H_LOD02/Col2/col (9)2/box47/CollisionShape3D": {
+"node/node_type": "CollisionShape3D"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

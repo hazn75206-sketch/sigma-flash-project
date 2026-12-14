@@ -1,0 +1,2409 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" uid="uid://bot5a6ogjh1nf" path="res://sigma_ui/atlas/SG_UI_Common_assets.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://c4vpg36xlhl5j" path="res://sigma_ui/atlas/SG_UI_Common_Icon.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bo0jm0tx55lui" path="res://sigma_ui/atlas/SG_UI_Pack_Extra.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://d3hl21xpikcm2" path="res://sigma_ui/atlas/SG_UI_Pack_Vault.png" id="4"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rfo1x"]
+content_margin_left = 18.0
+content_margin_top = 10.0
+content_margin_right = 18.0
+content_margin_bottom = 18.0
+texture = ExtResource("1")
+texture_margin_left = 7.0
+texture_margin_top = 7.0
+texture_margin_right = 9.0
+texture_margin_bottom = 9.0
+region_rect = Rect2(260, 467, 18, 18)
+modulate_color = Color(0.06, 0.07, 0.16, 0.96)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xgv47"]
+content_margin_left = 16.0
+content_margin_top = 6.0
+content_margin_right = 8.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 6.0
+texture_margin_right = 6.0
+region_rect = Rect2(285, 425, 18, 56)
+modulate_color = Color(0.16, 0.42, 0.85, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_326lf"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 14.0
+texture_margin_top = 13.0
+texture_margin_right = 15.0
+texture_margin_bottom = 16.0
+region_rect = Rect2(927, 321, 31, 33)
+modulate_color = Color(0.9, 0.25, 0.3, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qn38a"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 14.0
+texture_margin_top = 13.0
+texture_margin_right = 15.0
+texture_margin_bottom = 16.0
+region_rect = Rect2(927, 321, 31, 33)
+modulate_color = Color(0.7, 0.2, 0.25, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bbljh"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1")
+texture_margin_left = 14.0
+texture_margin_top = 13.0
+texture_margin_right = 15.0
+texture_margin_bottom = 16.0
+region_rect = Rect2(927, 321, 31, 33)
+modulate_color = Color(1, 0.35, 0.4, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c1ch4"]
+atlas = ExtResource("1")
+region = Rect2(196, 369, 20, 20)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ehq2"]
+atlas = ExtResource("2")
+region = Rect2(982, 95, 35, 38)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tayjx"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lscih"]
+atlas = ExtResource("3")
+region = Rect2(884, 791, 118, 81)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5pw1j"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ubhpg"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iwm4k"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yswt4"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_87j1y"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_38x7g"]
+atlas = ExtResource("3")
+region = Rect2(227, 470, 86, 112)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kjywi"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_n45yt"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rqyeh"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_p3f5f"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_eouiv"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lvrjw"]
+atlas = ExtResource("3")
+region = Rect2(222, 215, 120, 126)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l3q55"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fgw1x"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8tovt"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rhguo"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_81703"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_stbxe"]
+atlas = ExtResource("3")
+region = Rect2(115, 343, 117, 124)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5p2vm"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_v6ghm"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r5nlq"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qiqib"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_olskm"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lx0vx"]
+atlas = ExtResource("3")
+region = Rect2(470, 215, 110, 126)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vag1q"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5u7ng"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_y5foi"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_y3tfm"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5kfge"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m3f88"]
+atlas = ExtResource("3")
+region = Rect2(0, 343, 113, 125)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_oynmm"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nfrio"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7pnl3"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3babv"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r2mq0"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_knaay"]
+atlas = ExtResource("4")
+region = Rect2(70, 1050, 39, 37)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3l0ij"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ftt6m"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gmwl4"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fdhex"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_m2t1a"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y48ea"]
+atlas = ExtResource("3")
+region = Rect2(604, 0, 113, 126)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0boqh"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_14won"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_30okb"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_o38au"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ke3mj"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vl7ot"]
+atlas = ExtResource("3")
+region = Rect2(314, 0, 92, 128)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gr565"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_01ahs"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qkgoi"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_w2wm2"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5mqdl"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_67a7b"]
+atlas = ExtResource("3")
+region = Rect2(0, 215, 117, 126)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ujnw3"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ieb7e"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cnkx3"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jcnv4"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_m80xw"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bvsqv"]
+atlas = ExtResource("3")
+region = Rect2(569, 343, 113, 124)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4vhdf"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_k45el"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ldtll"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3xyq4"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1ym7p"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_75cjs"]
+atlas = ExtResource("3")
+region = Rect2(344, 215, 124, 126)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1kf6m"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_q6lki"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_73ekr"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_w0mw6"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_n6p7n"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pxvu0"]
+atlas = ExtResource("3")
+region = Rect2(828, 0, 116, 126)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_srsca"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_t34xt"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_34vtj"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_55u3t"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_357mn"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_om7ns"]
+atlas = ExtResource("3")
+region = Rect2(704, 215, 107, 125)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5771m"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tn7ht"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ws2aw"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ujoii"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_adfi8"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lxuyv"]
+atlas = ExtResource("3")
+region = Rect2(119, 215, 101, 126)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gml4w"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_posyy"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2t4nc"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4imrw"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rf1y1"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vc6bm"]
+atlas = ExtResource("4")
+region = Rect2(230, 1050, 36, 36)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xydh1"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_h4dl3"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_g7sys"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8rrla"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_a0n26"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kapy3"]
+atlas = ExtResource("3")
+region = Rect2(787, 343, 106, 122)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ecynm"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ubamh"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ds37g"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vqwpg"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nfbim"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 15.0
+texture_margin_top = 15.0
+texture_margin_right = 23.0
+texture_margin_bottom = 22.0
+region_rect = Rect2(265, 355, 44, 44)
+modulate_color = Color(0.35, 0.45, 0.75, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2mt2a"]
+atlas = ExtResource("3")
+region = Rect2(459, 343, 108, 124)
+filter_clip = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ierx0"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_c2coa"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+texture = ExtResource("1")
+texture_margin_left = 13.0
+texture_margin_top = 14.0
+texture_margin_right = 10.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(443, 288, 32, 45)
+modulate_color = Color(0.9, 0.9, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jxbr6"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 167, 40, 46)
+modulate_color = Color(1.08, 1.08, 1.08, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_at1s0"]
+content_margin_left = 14.0
+content_margin_top = 4.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+texture = ExtResource("1")
+texture_margin_left = 29.0
+texture_margin_right = 9.0
+region_rect = Rect2(445, 69, 40, 46)
+modulate_color = Color(0.6, 0.6, 0.6, 1)
+
+[node name="_Control_108" type="Control" unique_id=1291892736]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1776730372]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0.03, 0.6)
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=2105785488]
+custom_minimum_size = Vector2(700, 470)
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -350.0
+offset_top = -235.0
+offset_right = 350.0
+offset_bottom = 235.0
+scale = Vector2(0.85, 0.85)
+pivot_offset = Vector2(350, 235)
+theme_override_styles/panel = SubResource("StyleBoxTexture_rfo1x")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=107423632]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="PanelContainer" type="PanelContainer" parent="PanelContainer/VBoxContainer" unique_id=1001455982]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_xgv47")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/VBoxContainer/PanelContainer" unique_id=2042155596]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/PanelContainer/HBoxContainer" unique_id=1047995691]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 24
+text = "TOKO"
+vertical_alignment = 1
+
+[node name="Tutup" type="Button" parent="PanelContainer/VBoxContainer/PanelContainer/HBoxContainer" unique_id=1968441083]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_326lf")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_qn38a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_bbljh")
+icon = SubResource("AtlasTexture_c1ch4")
+icon_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer" unique_id=897877034]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer" unique_id=844259156]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/HBoxContainer" unique_id=1641594751]
+custom_minimum_size = Vector2(26, 26)
+layout_mode = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_4ehq2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/HBoxContainer" unique_id=471724781]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.85, 0.25, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 22
+text = "1.200"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="PanelContainer/VBoxContainer/VBoxContainer" unique_id=1015250744]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="GridContainer" type="GridContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer" unique_id=1215447829]
+layout_mode = 2
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
+columns = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=83243544]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer" unique_id=164408377]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_tayjx")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_tayjx")
+theme_override_styles/hover = SubResource("StyleBoxTexture_tayjx")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer/Button" unique_id=520349420]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer/Button/VBoxContainer" unique_id=1397204381]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_lscih")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer/Button/VBoxContainer" unique_id=249149422]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "Sigma"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer/Button/VBoxContainer" unique_id=1787626583]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Pria & Wanita"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer" unique_id=195513038]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_5pw1j")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ubhpg")
+theme_override_styles/hover = SubResource("StyleBoxTexture_iwm4k")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_yswt4")
+disabled = true
+text = "DIMILIKI"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=155434245]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer2" unique_id=304541055]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_87j1y")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_87j1y")
+theme_override_styles/hover = SubResource("StyleBoxTexture_87j1y")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer2/Button" unique_id=2061600838]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer2/Button/VBoxContainer" unique_id=17070597]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_38x7g")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer2/Button/VBoxContainer" unique_id=833954100]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "VR Lemon"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer2/Button/VBoxContainer" unique_id=943858957]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Pria & Wanita"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer2" unique_id=566369828]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_kjywi")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_n45yt")
+theme_override_styles/hover = SubResource("StyleBoxTexture_rqyeh")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_p3f5f")
+disabled = true
+text = "DIMILIKI"
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=2059744194]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer3" unique_id=1955640477]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_eouiv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_eouiv")
+theme_override_styles/hover = SubResource("StyleBoxTexture_eouiv")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer3/Button" unique_id=227978283]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer3/Button/VBoxContainer" unique_id=1411116641]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_lvrjw")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer3/Button/VBoxContainer" unique_id=983296276]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "DJ Musik"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer3/Button/VBoxContainer" unique_id=480484342]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Pria"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer3" unique_id=1627064539]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_l3q55")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_fgw1x")
+theme_override_styles/hover = SubResource("StyleBoxTexture_8tovt")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_rhguo")
+text = "2.500"
+icon = SubResource("AtlasTexture_4ehq2")
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=1833323090]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer4" unique_id=1192003860]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_81703")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_81703")
+theme_override_styles/hover = SubResource("StyleBoxTexture_81703")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer4/Button" unique_id=1107841683]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer4/Button/VBoxContainer" unique_id=250694305]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_stbxe")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer4/Button/VBoxContainer" unique_id=985155220]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "Cyber"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer4/Button/VBoxContainer" unique_id=1485193592]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Pria"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer4" unique_id=544219125]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_5p2vm")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_v6ghm")
+theme_override_styles/hover = SubResource("StyleBoxTexture_r5nlq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_qiqib")
+text = "1.800"
+icon = SubResource("AtlasTexture_4ehq2")
+
+[node name="VBoxContainer5" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=1094438596]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer5" unique_id=304068293]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_olskm")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_olskm")
+theme_override_styles/hover = SubResource("StyleBoxTexture_olskm")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer5/Button" unique_id=2025428674]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer5/Button/VBoxContainer" unique_id=1895271137]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_lx0vx")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer5/Button/VBoxContainer" unique_id=1358351079]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "Thief"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer5/Button/VBoxContainer" unique_id=117043772]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Pria"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer5" unique_id=22099753]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_vag1q")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_5u7ng")
+theme_override_styles/hover = SubResource("StyleBoxTexture_y5foi")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_y3tfm")
+text = "1.800"
+icon = SubResource("AtlasTexture_4ehq2")
+
+[node name="VBoxContainer6" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=952275248]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer6" unique_id=1738502823]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_5kfge")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_5kfge")
+theme_override_styles/hover = SubResource("StyleBoxTexture_5kfge")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer6/Button" unique_id=1797164157]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer6/Button/VBoxContainer" unique_id=1476647670]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_m3f88")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer6/Button/VBoxContainer" unique_id=1156948089]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "Walker"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer6/Button/VBoxContainer" unique_id=184732184]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Pria"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer6" unique_id=123677919]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_oynmm")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_nfrio")
+theme_override_styles/hover = SubResource("StyleBoxTexture_7pnl3")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_3babv")
+text = "1.800"
+icon = SubResource("AtlasTexture_4ehq2")
+
+[node name="VBoxContainer7" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=1875611290]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer7" unique_id=472353208]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_r2mq0")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_r2mq0")
+theme_override_styles/hover = SubResource("StyleBoxTexture_r2mq0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer7/Button" unique_id=520398558]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer7/Button/VBoxContainer" unique_id=2097117253]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_knaay")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer7/Button/VBoxContainer" unique_id=383944911]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "Wolf"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer7/Button/VBoxContainer" unique_id=186061560]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Pria"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer7" unique_id=1590375044]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_3l0ij")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ftt6m")
+theme_override_styles/hover = SubResource("StyleBoxTexture_gmwl4")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_fdhex")
+text = "2.500"
+icon = SubResource("AtlasTexture_4ehq2")
+
+[node name="VBoxContainer8" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=1256190266]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer8" unique_id=338052223]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_m2t1a")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_m2t1a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_m2t1a")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer8/Button" unique_id=179721221]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer8/Button/VBoxContainer" unique_id=54654171]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_y48ea")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer8/Button/VBoxContainer" unique_id=1978602524]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "Aegis"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer8/Button/VBoxContainer" unique_id=1905982591]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Pria"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer8" unique_id=1029941294]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_0boqh")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_14won")
+theme_override_styles/hover = SubResource("StyleBoxTexture_30okb")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_o38au")
+text = "2.800"
+icon = SubResource("AtlasTexture_4ehq2")
+
+[node name="VBoxContainer9" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=1453705191]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer9" unique_id=673236117]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_ke3mj")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ke3mj")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ke3mj")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer9/Button" unique_id=1918209242]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer9/Button/VBoxContainer" unique_id=346303642]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_vl7ot")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer9/Button/VBoxContainer" unique_id=1585579640]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "Fire Dragon"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer9/Button/VBoxContainer" unique_id=1115267045]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Pria"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer9" unique_id=1732813612]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_gr565")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_01ahs")
+theme_override_styles/hover = SubResource("StyleBoxTexture_qkgoi")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_w2wm2")
+text = "3.200"
+icon = SubResource("AtlasTexture_4ehq2")
+
+[node name="VBoxContainer10" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=1146010892]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer10" unique_id=1926952196]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_5mqdl")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_5mqdl")
+theme_override_styles/hover = SubResource("StyleBoxTexture_5mqdl")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer10/Button" unique_id=82299872]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer10/Button/VBoxContainer" unique_id=1602955557]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_67a7b")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer10/Button/VBoxContainer" unique_id=425874176]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "KYLE"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer10/Button/VBoxContainer" unique_id=1405352914]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Pria"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer10" unique_id=1541151966]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_ujnw3")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ieb7e")
+theme_override_styles/hover = SubResource("StyleBoxTexture_cnkx3")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_jcnv4")
+disabled = true
+text = "DIMILIKI"
+
+[node name="VBoxContainer11" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=1072711256]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer11" unique_id=986364291]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_m80xw")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_m80xw")
+theme_override_styles/hover = SubResource("StyleBoxTexture_m80xw")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer11/Button" unique_id=396736133]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer11/Button/VBoxContainer" unique_id=1411816691]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_bvsqv")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer11/Button/VBoxContainer" unique_id=1534145587]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "ZERO"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer11/Button/VBoxContainer" unique_id=360013678]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Pria"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer11" unique_id=2050041246]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_4vhdf")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_k45el")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ldtll")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_3xyq4")
+text = "3.000"
+icon = SubResource("AtlasTexture_4ehq2")
+
+[node name="VBoxContainer12" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=2104783778]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer12" unique_id=312934872]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_1ym7p")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_1ym7p")
+theme_override_styles/hover = SubResource("StyleBoxTexture_1ym7p")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer12/Button" unique_id=490215633]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer12/Button/VBoxContainer" unique_id=265184736]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_75cjs")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer12/Button/VBoxContainer" unique_id=641114840]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "SMASH"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer12/Button/VBoxContainer" unique_id=946850905]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Pria"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer12" unique_id=2133953942]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_1kf6m")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_q6lki")
+theme_override_styles/hover = SubResource("StyleBoxTexture_73ekr")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_w0mw6")
+text = "3.000"
+icon = SubResource("AtlasTexture_4ehq2")
+
+[node name="VBoxContainer13" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=1198099556]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer13" unique_id=1198682194]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_n6p7n")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_n6p7n")
+theme_override_styles/hover = SubResource("StyleBoxTexture_n6p7n")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer13/Button" unique_id=190673425]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer13/Button/VBoxContainer" unique_id=1023061630]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_pxvu0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer13/Button/VBoxContainer" unique_id=1086798038]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "HOTLINE"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer13/Button/VBoxContainer" unique_id=163278821]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Pria"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer13" unique_id=457672649]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_srsca")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_t34xt")
+theme_override_styles/hover = SubResource("StyleBoxTexture_34vtj")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_55u3t")
+text = "2.200"
+icon = SubResource("AtlasTexture_4ehq2")
+
+[node name="VBoxContainer14" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=1526277493]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer14" unique_id=600861956]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_357mn")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_357mn")
+theme_override_styles/hover = SubResource("StyleBoxTexture_357mn")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer14/Button" unique_id=1390690220]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer14/Button/VBoxContainer" unique_id=1068567739]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_om7ns")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer14/Button/VBoxContainer" unique_id=1368890843]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "Cat"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer14/Button/VBoxContainer" unique_id=363021453]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Wanita"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer14" unique_id=2131195090]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_5771m")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_tn7ht")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ws2aw")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ujoii")
+text = "2.500"
+icon = SubResource("AtlasTexture_4ehq2")
+
+[node name="VBoxContainer15" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=1296425090]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer15" unique_id=1349579548]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_adfi8")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_adfi8")
+theme_override_styles/hover = SubResource("StyleBoxTexture_adfi8")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer15/Button" unique_id=2031631286]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer15/Button/VBoxContainer" unique_id=1831087946]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_lxuyv")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer15/Button/VBoxContainer" unique_id=950970087]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "Mini Skirt"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer15/Button/VBoxContainer" unique_id=2047648126]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Wanita"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer15" unique_id=1416056836]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_gml4w")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_posyy")
+theme_override_styles/hover = SubResource("StyleBoxTexture_2t4nc")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_4imrw")
+text = "1.800"
+icon = SubResource("AtlasTexture_4ehq2")
+
+[node name="VBoxContainer16" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=1701599538]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer16" unique_id=356459237]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_rf1y1")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_rf1y1")
+theme_override_styles/hover = SubResource("StyleBoxTexture_rf1y1")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer16/Button" unique_id=1340392000]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer16/Button/VBoxContainer" unique_id=901553160]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_vc6bm")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer16/Button/VBoxContainer" unique_id=433625437]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "Saturn"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer16/Button/VBoxContainer" unique_id=2008217578]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Wanita"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer16" unique_id=343634152]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_xydh1")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_h4dl3")
+theme_override_styles/hover = SubResource("StyleBoxTexture_g7sys")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_8rrla")
+text = "2.200"
+icon = SubResource("AtlasTexture_4ehq2")
+
+[node name="VBoxContainer17" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=1825105338]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer17" unique_id=1481955703]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_a0n26")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_a0n26")
+theme_override_styles/hover = SubResource("StyleBoxTexture_a0n26")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer17/Button" unique_id=1339856659]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer17/Button/VBoxContainer" unique_id=500788234]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_kapy3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer17/Button/VBoxContainer" unique_id=1415802930]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "TANYA"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer17/Button/VBoxContainer" unique_id=1410242080]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Wanita"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer17" unique_id=2131397748]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_ecynm")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ubamh")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ds37g")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_vqwpg")
+text = "2.200"
+icon = SubResource("AtlasTexture_4ehq2")
+
+[node name="VBoxContainer18" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer" unique_id=629026100]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer18" unique_id=593452255]
+custom_minimum_size = Vector2(150, 180)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_nfbim")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_nfbim")
+theme_override_styles/hover = SubResource("StyleBoxTexture_nfbim")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer18/Button" unique_id=1506063547]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = -4.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer18/Button/VBoxContainer" unique_id=1460677082]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_2mt2a")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer18/Button/VBoxContainer" unique_id=1877839682]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "TUTU"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer18/Button/VBoxContainer" unique_id=1395949873]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "Wanita"
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer/VBoxContainer/ScrollContainer/GridContainer/VBoxContainer18" unique_id=1580213308]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_ierx0")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_c2coa")
+theme_override_styles/hover = SubResource("StyleBoxTexture_jxbr6")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_at1s0")
+text = "3.000"
+icon = SubResource("AtlasTexture_4ehq2")
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/VBoxContainer" unique_id=590737354]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.74, 0.85, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 15
+text = "Pakaian yang dibeli bisa dipakai di menu Karakter."
