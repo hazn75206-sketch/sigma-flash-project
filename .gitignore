@@ -4,3 +4,5 @@
 *.pem
 *.b64
 build/
+/android/
+.godot/export_credentials.cfg

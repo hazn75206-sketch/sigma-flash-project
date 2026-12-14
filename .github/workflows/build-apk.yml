@@ -16,7 +16,7 @@ env:
 jobs:
   build-apk:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 180
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -28,6 +28,16 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
+
+      - name: Restore Gradle cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: godot-gradle-${{ hashFiles('export_presets.cfg') }}
+          restore-keys: |
+            godot-gradle-
 
       - name: Ensure Android build-tools
         shell: bash
@@ -49,8 +59,10 @@ jobs:
         shell: bash
         run: |
           DIR="$HOME/.local/share/godot/export_templates/4.8.stable"
+          BASE="https://github.com/${TEMPLATES_REPO}/releases/download/${TEMPLATES_TAG}"
           mkdir -p "$DIR"
-          curl -fL -o "$DIR/android_release.apk" "https://github.com/${TEMPLATES_REPO}/releases/download/${TEMPLATES_TAG}/android_release.apk"
+          curl -fL -o "$DIR/android_release.apk" "$BASE/android_release.apk"
+          curl -fL -o "$DIR/android_source.zip" "$BASE/android_source.zip"
           ls -lh "$DIR"
 
       - name: Restore release keystore
@@ -76,7 +88,7 @@ jobs:
         run: |
           mkdir -p build
           NAME="SigmaFlash-${GITHUB_REF_NAME}-${GITHUB_RUN_NUMBER}.apk"
-          "godot/Godot_v${GODOT_VERSION}_linux.x86_64" --headless --path . --export-release "Android" "build/$NAME"
+          "godot/Godot_v${GODOT_VERSION}_linux.x86_64" --headless --path . --install-android-build-template --export-release "Android" "build/$NAME"
           ls -lh build
           echo "APK_NAME=$NAME" >> "$GITHUB_ENV"
 

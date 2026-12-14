@@ -23,7 +23,6 @@ boot_splash/image="uid://c8kgf1xqn2d3u"
 
 ServerSigma="*res://sigma_server/server_sigma.gd"
 
-
 [display]
 
 window/size/viewport_width=1280
