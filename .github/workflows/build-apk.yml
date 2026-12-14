@@ -1,0 +1,104 @@
+name: Build Sigma Flash APK
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+env:
+  GODOT_VERSION: 4.8-stable
+  TEMPLATES_REPO: hazn75206-sketch/godot-master
+  TEMPLATES_TAG: templates-4.8-stable-enc
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Ensure Android build-tools
+        shell: bash
+        run: |
+          SDK="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          echo "Android SDK: $SDK"
+          SDKMGR="$SDK/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKMGR" --licenses >/dev/null 2>&1 || true
+          "$SDKMGR" "build-tools;35.0.0" "platforms;android-35" >/dev/null
+
+      - name: Download Godot editor
+        shell: bash
+        run: |
+          curl -fL -o editor.zip "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_linux.x86_64.zip"
+          unzip -q editor.zip -d godot
+          chmod +x "godot/Godot_v${GODOT_VERSION}_linux.x86_64"
+
+      - name: Download encrypted export template
+        shell: bash
+        run: |
+          DIR="$HOME/.local/share/godot/export_templates/4.8.stable"
+          mkdir -p "$DIR"
+          curl -fL -o "$DIR/android_release.apk" "https://github.com/${TEMPLATES_REPO}/releases/download/${TEMPLATES_TAG}/android_release.apk"
+          ls -lh "$DIR"
+
+      - name: Restore release keystore
+        shell: bash
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+        run: |
+          printf '%s' "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.keystore"
+          ls -l "$RUNNER_TEMP/release.keystore"
+
+      - name: Import resources
+        shell: bash
+        run: |
+          "godot/Godot_v${GODOT_VERSION}_linux.x86_64" --headless --path . --import
+
+      - name: Export release APK
+        shell: bash
+        env:
+          GODOT_SCRIPT_ENCRYPTION_KEY: ${{ secrets.GODOT_SCRIPT_ENCRYPTION_KEY }}
+          GODOT_ANDROID_KEYSTORE_RELEASE_PATH: ${{ runner.temp }}/release.keystore
+          GODOT_ANDROID_KEYSTORE_RELEASE_USER: ${{ secrets.ANDROID_KEY_ALIAS }}
+          GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          mkdir -p build
+          NAME="SigmaFlash-${GITHUB_REF_NAME}.apk"
+          "godot/Godot_v${GODOT_VERSION}_linux.x86_64" --headless --path . --export-release "Android" "build/$NAME"
+          ls -lh build
+          echo "APK_NAME=$NAME" >> "$GITHUB_ENV"
+
+      - name: Verify APK signature
+        shell: bash
+        run: |
+          SDK="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          APKSIGNER=$(find "$SDK/build-tools" -name apksigner | sort -V | tail -1)
+          echo "apksigner: $APKSIGNER"
+          "$APKSIGNER" verify --print-certs "build/$APK_NAME"
+          du -h "build/$APK_NAME"
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: sigma-flash-apk
+          path: build/*.apk
+          if-no-files-found: error
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: build/*.apk
+          generate_release_notes: true
