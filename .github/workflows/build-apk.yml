@@ -75,10 +75,14 @@ jobs:
           GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: |
           mkdir -p build
-          NAME="SigmaFlash-${GITHUB_REF_NAME}.apk"
+          NAME="SigmaFlash-${GITHUB_REF_NAME}-${GITHUB_RUN_NUMBER}.apk"
           "godot/Godot_v${GODOT_VERSION}_linux.x86_64" --headless --path . --export-release "Android" "build/$NAME"
           ls -lh build
           echo "APK_NAME=$NAME" >> "$GITHUB_ENV"
+
+      - name: Remove apksigner idsig
+        shell: bash
+        run: rm -f build/*.idsig build/*.apk.idsig
 
       - name: Verify APK signature
         shell: bash
@@ -96,9 +100,20 @@ jobs:
           path: build/*.apk
           if-no-files-found: error
 
-      - name: Publish GitHub Release
-        if: startsWith(github.ref, 'refs/tags/')
-        uses: softprops/action-gh-release@v2
-        with:
-          files: build/*.apk
-          generate_release_notes: true
+      - name: Publish APK release + direct link
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/* ]]; then
+            TAG="${GITHUB_REF_NAME}"
+          else
+            TAG="apk-$(date -u +%Y%m%d-%H%M)-${GITHUB_SHA:0:7}"
+          fi
+          gh release create "$TAG" "build/$APK_NAME" \
+            --title "Sigma Flash APK $TAG" \
+            --notes "Build otomatis dari ${GITHUB_REF_NAME} (${GITHUB_SHA:0:7}). APK release, release-signed, PCK terenkripsi."
+          URL="https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/${APK_NAME}"
+          echo "### Download APK" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "[⬇ ${APK_NAME}](${URL})" >> "$GITHUB_STEP_SUMMARY"
